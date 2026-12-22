@@ -1,0 +1,278 @@
+{
+  "checkpoint": "resnet34_augmented_best_road_iou.pth",
+  "number_of_alternative_road_images": 30,
+  "dark_group_mean_per_image_iou": 0.6510314506325596,
+  "bright_group_mean_per_image_iou": 0.764375827855837,
+  "records": [
+    {
+      "image_number": 1,
+      "alternative_iou": 0.8137707629747054,
+      "alternative_brightness": 0.5728618502616882,
+      "probability_background": 0.10963382571935654,
+      "probability_direct": 0.05543059483170509,
+      "probability_alternative": 0.8349356055259705,
+      "alternative_pixel_count": 14024
+    },
+    {
+      "image_number": 2,
+      "alternative_iou": 0.8878225298930145,
+      "alternative_brightness": 0.42339542508125305,
+      "probability_background": 0.03446510061621666,
+      "probability_direct": 0.0012526233913376927,
+      "probability_alternative": 0.9642822742462158,
+      "alternative_pixel_count": 5799
+    },
+    {
+      "image_number": 3,
+      "alternative_iou": 0.0467155612244898,
+      "alternative_brightness": 0.17681340873241425,
+      "probability_background": 0.07427031546831131,
+      "probability_direct": 0.8871099352836609,
+      "probability_alternative": 0.03861972689628601,
+      "alternative_pixel_count": 6266
+    },
+    {
+      "image_number": 6,
+      "alternative_iou": 0.8149683081423695,
+      "alternative_brightness": 0.29932427406311035,
+      "probability_background": 0.13539257645606995,
+      "probability_direct": 0.0015677474439144135,
+      "probability_alternative": 0.8630397319793701,
+      "alternative_pixel_count": 3755
+    },
+    {
+      "image_number": 9,
+      "alternative_iou": 0.9084148727984345,
+      "alternative_brightness": 0.10563535243272781,
+      "probability_background": 0.0585147999227047,
+      "probability_direct": 0.006343252025544643,
+      "probability_alternative": 0.9351419806480408,
+      "alternative_pixel_count": 14558
+    },
+    {
+      "image_number": 11,
+      "alternative_iou": 0.8728813559322034,
+      "alternative_brightness": 0.37203675508499146,
+      "probability_background": 0.06367743760347366,
+      "probability_direct": 0.02913995459675789,
+      "probability_alternative": 0.9071825742721558,
+      "alternative_pixel_count": 5927
+    },
+    {
+      "image_number": 12,
+      "alternative_iou": 0.8915338439246533,
+      "alternative_brightness": 0.5470112562179565,
+      "probability_background": 0.07565807551145554,
+      "probability_direct": 0.0014545503072440624,
+      "probability_alternative": 0.92288738489151,
+      "alternative_pixel_count": 9245
+    },
+    {
+      "image_number": 13,
+      "alternative_iou": 0.46656909567092897,
+      "alternative_brightness": 0.04196399077773094,
+      "probability_background": 0.45199525356292725,
+      "probability_direct": 0.001921257353387773,
+      "probability_alternative": 0.5460835099220276,
+      "alternative_pixel_count": 11014
+    },
+    {
+      "image_number": 15,
+      "alternative_iou": 0.9183060109289618,
+      "alternative_brightness": 0.545492947101593,
+      "probability_background": 0.07696332782506943,
+      "probability_direct": 0.0011982906144112349,
+      "probability_alternative": 0.9218384027481079,
+      "alternative_pixel_count": 3613
+    },
+    {
+      "image_number": 16,
+      "alternative_iou": 0.8977133623855457,
+      "alternative_brightness": 0.42857879400253296,
+      "probability_background": 0.09095855802297592,
+      "probability_direct": 0.00455747963860631,
+      "probability_alternative": 0.9044839143753052,
+      "alternative_pixel_count": 19975
+    },
+    {
+      "image_number": 18,
+      "alternative_iou": 0.7209412657747415,
+      "alternative_brightness": 0.5940359830856323,
+      "probability_background": 0.2350902110338211,
+      "probability_direct": 0.007930343970656395,
+      "probability_alternative": 0.7569794654846191,
+      "alternative_pixel_count": 9918
+    },
+    {
+      "image_number": 19,
+      "alternative_iou": 0.5748160261651676,
+      "alternative_brightness": 0.633539617061615,
+      "probability_background": 0.41775888204574585,
+      "probability_direct": 0.016420144587755203,
+      "probability_alternative": 0.5658209919929504,
+      "alternative_pixel_count": 1172
+    },
+    {
+      "image_number": 20,
+      "alternative_iou": 0.9492982456140351,
+      "alternative_brightness": 0.1328602284193039,
+      "probability_background": 0.040030337870121,
+      "probability_direct": 0.000440904957940802,
+      "probability_alternative": 0.9595287442207336,
+      "alternative_pixel_count": 11194
+    },
+    {
+      "image_number": 21,
+      "alternative_iou": 0.9195896433805569,
+      "alternative_brightness": 0.04194163903594017,
+      "probability_background": 0.0352022722363472,
+      "probability_direct": 0.0006566771189682186,
+      "probability_alternative": 0.9641409516334534,
+      "alternative_pixel_count": 9599
+    },
+    {
+      "image_number": 22,
+      "alternative_iou": 0.0,
+      "alternative_brightness": 0.08536329120397568,
+      "probability_background": 0.2832418978214264,
+      "probability_direct": 0.6991117000579834,
+      "probability_alternative": 0.017646510154008865,
+      "alternative_pixel_count": 10009
+    },
+    {
+      "image_number": 23,
+      "alternative_iou": 0.9517426273458445,
+      "alternative_brightness": 0.05355151742696762,
+      "probability_background": 0.03699895367026329,
+      "probability_direct": 0.0011035159695893526,
+      "probability_alternative": 0.9618974924087524,
+      "alternative_pixel_count": 5797
+    },
+    {
+      "image_number": 24,
+      "alternative_iou": 0.6253642849964828,
+      "alternative_brightness": 0.6563218832015991,
+      "probability_background": 0.14419357478618622,
+      "probability_direct": 0.03087349608540535,
+      "probability_alternative": 0.8249329328536987,
+      "alternative_pixel_count": 7113
+    },
+    {
+      "image_number": 25,
+      "alternative_iou": 0.8047267671906748,
+      "alternative_brightness": 0.36062923073768616,
+      "probability_background": 0.24206432700157166,
+      "probability_direct": 0.00530867138877511,
+      "probability_alternative": 0.7526270747184753,
+      "alternative_pixel_count": 9310
+    },
+    {
+      "image_number": 27,
+      "alternative_iou": 0.782448377581121,
+      "alternative_brightness": 0.2592101991176605,
+      "probability_background": 0.03631698340177536,
+      "probability_direct": 0.009324217215180397,
+      "probability_alternative": 0.9543588161468506,
+      "alternative_pixel_count": 7710
+    },
+    {
+      "image_number": 31,
+      "alternative_iou": 0.9674853965796326,
+      "alternative_brightness": 0.14374923706054688,
+      "probability_background": 0.03132154420018196,
+      "probability_direct": 0.0005894326604902744,
+      "probability_alternative": 0.9680890440940857,
+      "alternative_pixel_count": 14100
+    },
+    {
+      "image_number": 32,
+      "alternative_iou": 0.1678382044641756,
+      "alternative_brightness": 0.1373467892408371,
+      "probability_background": 0.6303604245185852,
+      "probability_direct": 0.15407495200634003,
+      "probability_alternative": 0.21556460857391357,
+      "alternative_pixel_count": 6903
+    },
+    {
+      "image_number": 34,
+      "alternative_iou": 0.0,
+      "alternative_brightness": 0.10594041645526886,
+      "probability_background": 0.07626554369926453,
+      "probability_direct": 0.9219015836715698,
+      "probability_alternative": 0.001832885085605085,
+      "alternative_pixel_count": 11506
+    },
+    {
+      "image_number": 37,
+      "alternative_iou": 0.00193756727664155,
+      "alternative_brightness": 0.23672282695770264,
+      "probability_background": 0.04483003169298172,
+      "probability_direct": 0.8969025015830994,
+      "probability_alternative": 0.05826748535037041,
+      "alternative_pixel_count": 8396
+    },
+    {
+      "image_number": 39,
+      "alternative_iou": 0.8834932635456043,
+      "alternative_brightness": 0.15944541990756989,
+      "probability_background": 0.016764694824814796,
+      "probability_direct": 0.0005388075951486826,
+      "probability_alternative": 0.982696533203125,
+      "alternative_pixel_count": 9174
+    },
+    {
+      "image_number": 41,
+      "alternative_iou": 0.8199857414448669,
+      "alternative_brightness": 0.13327641785144806,
+      "probability_background": 0.05760026350617409,
+      "probability_direct": 0.0013503809459507465,
+      "probability_alternative": 0.941049337387085,
+      "alternative_pixel_count": 7236
+    },
+    {
+      "image_number": 43,
+      "alternative_iou": 0.9383785695340818,
+      "alternative_brightness": 0.08161313086748123,
+      "probability_background": 0.029556158930063248,
+      "probability_direct": 0.0006896528648212552,
+      "probability_alternative": 0.9697542190551758,
+      "alternative_pixel_count": 10796
+    },
+    {
+      "image_number": 45,
+      "alternative_iou": 0.8964043248679909,
+      "alternative_brightness": 0.0808185562491417,
+      "probability_background": 0.06481939554214478,
+      "probability_direct": 0.00048117636470124125,
+      "probability_alternative": 0.9346993565559387,
+      "alternative_pixel_count": 18909
+    },
+    {
+      "image_number": 48,
+      "alternative_iou": 0.9263910158244002,
+      "alternative_brightness": 0.371249794960022,
+      "probability_background": 0.030389344319701195,
+      "probability_direct": 0.0052456120029091835,
+      "probability_alternative": 0.9643650054931641,
+      "alternative_pixel_count": 9294
+    },
+    {
+      "image_number": 49,
+      "alternative_iou": 0.9320159388468732,
+      "alternative_brightness": 0.4828990399837494,
+      "probability_background": 0.06070932000875473,
+      "probability_direct": 0.008832573890686035,
+      "probability_alternative": 0.930458128452301,
+      "alternative_pixel_count": 12067
+    },
+    {
+      "image_number": 50,
+      "alternative_iou": 0.8495562130177515,
+      "alternative_brightness": 0.14377838373184204,
+      "probability_background": 0.09626579284667969,
+      "probability_direct": 0.015426446683704853,
+      "probability_alternative": 0.8883077502250671,
+      "alternative_pixel_count": 6295
+    }
+  ]
+}

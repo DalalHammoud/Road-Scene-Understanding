@@ -1,0 +1,13 @@
+{
+  "method": "inverse_square_root_frequency",
+  "class_names": [
+    "Background",
+    "Direct road",
+    "Alternative road"
+  ],
+  "weights": [
+    1.0,
+    2.6690381750753307,
+    3.8567175029188996
+  ]
+}

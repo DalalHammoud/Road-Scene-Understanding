@@ -1,0 +1,23 @@
+{
+  "brightness_factor": 0.5,
+  "baseline": {
+    "normal_road_miou": 0.5179687738418579,
+    "low_light_road_miou": 0.482513964176178,
+    "change_percentage_points": -3.545480966567993,
+    "class_iou": [
+      0.9322269558906555,
+      0.5806530714035034,
+      0.38437482714653015
+    ]
+  },
+  "augmented": {
+    "normal_road_miou": 0.4444894790649414,
+    "low_light_road_miou": 0.44369903206825256,
+    "change_percentage_points": -0.07904469966888428,
+    "class_iou": [
+      0.9244437217712402,
+      0.5594125986099243,
+      0.3279854655265808
+    ]
+  }
+}

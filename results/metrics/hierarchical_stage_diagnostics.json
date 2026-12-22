@@ -1,0 +1,65 @@
+{
+  "validation_images": 50,
+  "methods": {
+    "Original ensemble": {
+      "background_iou": 0.9674508226627856,
+      "direct_iou": 0.8058954233277543,
+      "alternative_iou": 0.6807443857700446,
+      "road_miou": 0.7433199045488994
+    },
+    "Ensemble road + Ensemble type": {
+      "background_iou": 0.9676878807309588,
+      "direct_iou": 0.8058973675873391,
+      "alternative_iou": 0.681223801642666,
+      "road_miou": 0.7435605846150026
+    },
+    "Binary road + Ensemble type": {
+      "background_iou": 0.9707904505221122,
+      "direct_iou": 0.7954813693765218,
+      "alternative_iou": 0.6845965693499326,
+      "road_miou": 0.7400389693632272
+    },
+    "Ensemble road + Stage 2 type": {
+      "background_iou": 0.9676878807309588,
+      "direct_iou": 0.7967756122738276,
+      "alternative_iou": 0.6719297719986818,
+      "road_miou": 0.7343526921362546
+    },
+    "Binary road + Stage 2 type": {
+      "background_iou": 0.9707904505221122,
+      "direct_iou": 0.7831381506981533,
+      "alternative_iou": 0.6708068338451866,
+      "road_miou": 0.7269724922716699
+    },
+    "Oracle road + Stage 2 type": {
+      "background_iou": 1.0,
+      "direct_iou": 0.8657849887006074,
+      "alternative_iou": 0.7690561162696811,
+      "road_miou": 0.8174205524851442
+    },
+    "Binary road + Oracle type": {
+      "background_iou": 0.9707904505221122,
+      "direct_iou": 0.8878315689306531,
+      "alternative_iou": 0.849635699193019,
+      "road_miou": 0.868733634061836
+    }
+  },
+  "road_detection_counts": {
+    "Ensemble road": [
+      715427,
+      60387,
+      55464
+    ],
+    "Binary U-Net": [
+      722929,
+      56546,
+      47962
+    ]
+  },
+  "road_type_correct": {
+    "Ensemble type": 706853,
+    "Stage 2 type": 699385
+  },
+  "total_road_pixels": 770891,
+  "oracle_results_are_diagnostic_only": true
+}

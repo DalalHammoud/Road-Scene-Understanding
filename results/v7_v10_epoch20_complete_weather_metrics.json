@@ -1,0 +1,496 @@
+{
+  "validation_images": 650,
+  "weather_type": "synthetic",
+  "results": {
+    "V7": {
+      "Original": {
+        "overall_pixel_accuracy": 96.3145497081044,
+        "three_class_miou": 81.36958108174358,
+        "three_class_macro_dice": 89.22078256119491,
+        "three_class_macro_precision": 88.98937524963321,
+        "three_class_macro_recall": 89.48137677352527,
+        "road_only_miou": 73.70203406606859,
+        "binary_road_precision": 90.93719808150898,
+        "binary_road_recall": 93.00359198786423,
+        "binary_road_f1": 91.95878808286638,
+        "per_class": {
+          "Background": {
+            "precision": 98.55539762492883,
+            "recall": 98.09514924122084,
+            "dice": 98.32473484170532,
+            "iou": 96.70467511309359
+          },
+          "Direct Road": {
+            "precision": 87.63077412456632,
+            "recall": 91.17612324662501,
+            "dice": 89.36830043185915,
+            "iou": 80.78001222137509
+          },
+          "Alternative Road": {
+            "precision": 80.7819539994045,
+            "recall": 79.17285783272993,
+            "dice": 79.96931241002025,
+            "iou": 66.62405591076208
+          }
+        }
+      },
+      "Mild fog": {
+        "overall_pixel_accuracy": 92.85676546760531,
+        "three_class_miou": 65.21689861959403,
+        "three_class_macro_dice": 76.46159024581866,
+        "three_class_macro_precision": 84.38178206359672,
+        "three_class_macro_recall": 74.01116098832384,
+        "road_only_miou": 50.96629386397239,
+        "binary_road_precision": 85.62978457745116,
+        "binary_road_recall": 82.08256189928733,
+        "binary_road_f1": 83.81866023174564,
+        "per_class": {
+          "Background": {
+            "precision": 96.3488090499988,
+            "recall": 97.16906665484521,
+            "dice": 96.75719945348635,
+            "iou": 93.71810813083732
+          },
+          "Direct Road": {
+            "precision": 73.5751766593657,
+            "recall": 85.31850976625431,
+            "dice": 79.01288678709669,
+            "iou": 65.30686177134933
+          },
+          "Alternative Road": {
+            "precision": 83.22136048142563,
+            "recall": 39.545906543872036,
+            "dice": 53.61468449687293,
+            "iou": 36.62572595659544
+          }
+        }
+      },
+      "Dense fog": {
+        "overall_pixel_accuracy": 84.93039935325092,
+        "three_class_miou": 37.619023591528375,
+        "three_class_macro_dice": 45.15718679961356,
+        "three_class_macro_precision": 57.0762848029203,
+        "three_class_macro_recall": 44.173722179973204,
+        "road_only_miou": 13.76290400481601,
+        "binary_road_precision": 70.71755986165213,
+        "binary_road_recall": 31.771545501118347,
+        "binary_road_f1": 43.84478063145824,
+        "per_class": {
+          "Background": {
+            "precision": 87.40379255495708,
+            "recall": 97.29629905697006,
+            "dice": 92.0851252960756,
+            "iou": 85.33126276495308
+          },
+          "Direct Road": {
+            "precision": 55.28655667723308,
+            "recall": 34.93737116193091,
+            "dice": 42.81717715373451,
+            "iou": 27.24036658612014
+          },
+          "Alternative Road": {
+            "precision": 28.5385051765707,
+            "recall": 0.2874963210186278,
+            "dice": 0.5692579490305852,
+            "iou": 0.2854414235118764
+          }
+        }
+      },
+      "Light rain": {
+        "overall_pixel_accuracy": 93.03380766369048,
+        "three_class_miou": 65.50728980837225,
+        "three_class_macro_dice": 76.65889737688873,
+        "three_class_macro_precision": 82.3386023675142,
+        "three_class_macro_recall": 73.92570453528204,
+        "road_only_miou": 51.26115962740745,
+        "binary_road_precision": 87.91339558525372,
+        "binary_road_recall": 80.74915036902411,
+        "binary_road_f1": 84.1791158718733,
+        "per_class": {
+          "Background": {
+            "precision": 96.10885864154136,
+            "recall": 97.71846293322682,
+            "dice": 96.9069774520453,
+            "iou": 93.99955017030186
+          },
+          "Direct Road": {
+            "precision": 77.05500236390237,
+            "recall": 81.92949199493805,
+            "dice": 79.41752086960334,
+            "iou": 65.86157577977978
+          },
+          "Alternative Road": {
+            "precision": 73.85194609709885,
+            "recall": 42.129158677681225,
+            "dice": 53.65219380901759,
+            "iou": 36.660743475035105
+          }
+        }
+      },
+      "Heavy rain": {
+        "overall_pixel_accuracy": 87.92514093978937,
+        "three_class_miou": 46.05424586882478,
+        "three_class_macro_dice": 56.02136074313595,
+        "three_class_macro_precision": 71.39637784091178,
+        "three_class_macro_recall": 52.58426211497118,
+        "road_only_miou": 24.769041359472908,
+        "binary_road_precision": 84.12470863462829,
+        "binary_road_recall": 47.70198072893317,
+        "binary_road_f1": 60.88168108430669,
+        "per_class": {
+          "Background": {
+            "precision": 90.13025546397024,
+            "recall": 98.1499866674311,
+            "dice": 93.96932223984491,
+            "iou": 88.62465488752852
+          },
+          "Direct Road": {
+            "precision": 68.45809869641381,
+            "recall": 50.092954294711234,
+            "dice": 57.85302319261575,
+            "iou": 40.699439757350085
+          },
+          "Alternative Road": {
+            "precision": 55.60077936235128,
+            "recall": 9.509845382771223,
+            "dice": 16.24173679694718,
+            "iou": 8.838642961595728
+          }
+        }
+      }
+    },
+    "V10 epoch 20": {
+      "Original": {
+        "overall_pixel_accuracy": 96.16890775240384,
+        "three_class_miou": 80.56896851219092,
+        "three_class_macro_dice": 88.66480013970131,
+        "three_class_macro_precision": 88.2279137151645,
+        "three_class_macro_recall": 89.11528584243632,
+        "road_only_miou": 72.53890874443375,
+        "binary_road_precision": 90.74495472690498,
+        "binary_road_recall": 92.82261295740614,
+        "binary_road_f1": 91.7720261450383,
+        "per_class": {
+          "Background": {
+            "precision": 98.51797677157269,
+            "recall": 98.05441520843019,
+            "dice": 98.28564939919929,
+            "iou": 96.62908804770522
+          },
+          "Direct Road": {
+            "precision": 87.73921921986044,
+            "recall": 90.33868043969795,
+            "dice": 89.0199772378788,
+            "iou": 80.21261396628799
+          },
+          "Alternative Road": {
+            "precision": 78.42654515406036,
+            "recall": 78.95276187918083,
+            "dice": 78.68877378202582,
+            "iou": 64.86520352257955
+          }
+        }
+      },
+      "Mild fog": {
+        "overall_pixel_accuracy": 95.46174951350733,
+        "three_class_miou": 77.58605393169283,
+        "three_class_macro_dice": 86.60731296400898,
+        "three_class_macro_precision": 86.53832035606538,
+        "three_class_macro_recall": 86.7470958261055,
+        "road_only_miou": 68.37317411952493,
+        "binary_road_precision": 89.12072835340541,
+        "binary_road_recall": 91.41022112909722,
+        "binary_road_f1": 90.25095707216197,
+        "per_class": {
+          "Background": {
+            "precision": 98.22531502601538,
+            "recall": 97.70672483908581,
+            "dice": 97.96533363391826,
+            "iou": 96.01181355602864
+          },
+          "Direct Road": {
+            "precision": 84.49860462969386,
+            "recall": 89.19556915138486,
+            "dice": 86.78358022466284,
+            "iou": 76.65282155792707
+          },
+          "Alternative Road": {
+            "precision": 76.89104141248689,
+            "recall": 73.3389934878458,
+            "dice": 75.07302503344582,
+            "iou": 60.093526681122775
+          }
+        }
+      },
+      "Dense fog": {
+        "overall_pixel_accuracy": 93.41879328353937,
+        "three_class_miou": 69.66007777223872,
+        "three_class_macro_dice": 80.59318431164702,
+        "three_class_macro_precision": 81.20446890814884,
+        "three_class_macro_recall": 80.31631007818318,
+        "road_only_miou": 57.393251603435324,
+        "binary_road_precision": 84.58607345686669,
+        "binary_road_recall": 86.79794168614333,
+        "binary_road_f1": 85.67773447532507,
+        "per_class": {
+          "Background": {
+            "precision": 97.27213942385492,
+            "recall": 96.74939529086379,
+            "dice": 97.01006315349618,
+            "iou": 94.19373010984552
+          },
+          "Direct Road": {
+            "precision": 77.27756151455388,
+            "recall": 84.49320338102586,
+            "dice": 80.72445878652515,
+            "iou": 67.67897086465327
+          },
+          "Alternative Road": {
+            "precision": 69.0637057860377,
+            "recall": 59.70633156265984,
+            "dice": 64.04503099491978,
+            "iou": 47.107532342217375
+          }
+        }
+      },
+      "Light rain": {
+        "overall_pixel_accuracy": 95.63602657108517,
+        "three_class_miou": 78.00348782911216,
+        "three_class_macro_dice": 86.87271326141915,
+        "three_class_macro_precision": 86.55452746791842,
+        "three_class_macro_recall": 87.2177607690991,
+        "road_only_miou": 68.86695776086017,
+        "binary_road_precision": 89.78983883680381,
+        "binary_road_recall": 92.05395042601414,
+        "binary_road_f1": 90.90779956302865,
+        "per_class": {
+          "Background": {
+            "precision": 98.35847303966925,
+            "recall": 97.84876354034115,
+            "dice": 98.10295622529691,
+            "iou": 96.27654796561613
+          },
+          "Direct Road": {
+            "precision": 85.54837870420717,
+            "recall": 89.09405102912251,
+            "dice": 87.28522191737163,
+            "iou": 77.43902210709675
+          },
+          "Alternative Road": {
+            "precision": 75.75673065987884,
+            "recall": 74.71046773783364,
+            "dice": 75.22996164158894,
+            "iou": 60.294893414623594
+          }
+        }
+      },
+      "Heavy rain": {
+        "overall_pixel_accuracy": 94.0508062900641,
+        "three_class_miou": 71.85384238597669,
+        "three_class_macro_dice": 82.29612723337758,
+        "three_class_macro_precision": 82.32644695425826,
+        "three_class_macro_recall": 82.47424551905863,
+        "road_only_miou": 60.3605127256606,
+        "binary_road_precision": 85.72377596604115,
+        "binary_road_recall": 89.19043201110928,
+        "binary_road_f1": 87.42275084975994,
+        "per_class": {
+          "Background": {
+            "precision": 97.75987049636213,
+            "recall": 96.9473947737753,
+            "dice": 97.3519374831213,
+            "iou": 94.84050170660889
+          },
+          "Direct Road": {
+            "precision": 79.2226132385589,
+            "recall": 86.67594699369545,
+            "dice": 82.78185194801141,
+            "iou": 70.62204387608651
+          },
+          "Alternative Road": {
+            "precision": 69.99685712785376,
+            "recall": 63.79939478970515,
+            "dice": 66.75459226900003,
+            "iou": 50.09898157523469
+          }
+        }
+      }
+    }
+  },
+  "confusion_matrices": {
+    "V7": {
+      "Original": [
+        [
+          45495460,
+          561831,
+          321618
+        ],
+        [
+          388296,
+          6137797,
+          205710
+        ],
+        [
+          278566,
+          304529,
+          2216593
+        ]
+      ],
+      "Mild fog": [
+        [
+          45065953,
+          1150919,
+          162037
+        ],
+        [
+          927146,
+          5743474,
+          61183
+        ],
+        [
+          780653,
+          911873,
+          1107162
+        ]
+      ],
+      "Dense fog": [
+        [
+          45124962,
+          1241106,
+          12841
+        ],
+        [
+          4372574,
+          2351915,
+          7314
+        ],
+        [
+          2130615,
+          661024,
+          8049
+        ]
+      ],
+      "Light rain": [
+        [
+          45320757,
+          884473,
+          173679
+        ],
+        [
+          972541,
+          5515332,
+          243930
+        ],
+        [
+          862352,
+          757851,
+          1179485
+        ]
+      ],
+      "Heavy rain": [
+        [
+          45520893,
+          779801,
+          78215
+        ],
+        [
+          3225252,
+          3372159,
+          134392
+        ],
+        [
+          1759529,
+          773913,
+          266246
+        ]
+      ]
+    },
+    "V10 epoch 20": {
+      "Original": [
+        [
+          45476568,
+          541910,
+          360431
+        ],
+        [
+          402770,
+          6081422,
+          247611
+        ],
+        [
+          281342,
+          307915,
+          2210431
+        ]
+      ],
+      "Mild fog": [
+        [
+          45315313,
+          690230,
+          373366
+        ],
+        [
+          483608,
+          6004470,
+          243725
+        ],
+        [
+          335126,
+          411299,
+          2053263
+        ]
+      ],
+      "Dense fog": [
+        [
+          44871314,
+          1037269,
+          470326
+        ],
+        [
+          765443,
+          5687916,
+          278444
+        ],
+        [
+          492910,
+          635187,
+          1671591
+        ]
+      ],
+      "Light rain": [
+        [
+          45381189,
+          619286,
+          378434
+        ],
+        [
+          443239,
+          5997636,
+          290928
+        ],
+        [
+          314138,
+          393890,
+          2091660
+        ]
+      ],
+      "Heavy rain": [
+        [
+          44963144,
+          930948,
+          484817
+        ],
+        [
+          616144,
+          5834854,
+          280805
+        ],
+        [
+          414169,
+          599335,
+          1786184
+        ]
+      ]
+    }
+  }
+}

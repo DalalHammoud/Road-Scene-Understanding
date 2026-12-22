@@ -1,0 +1,23 @@
+{
+  "source_dataset": "dronefreak/BDD100K-Weather-Classification",
+  "checked_archive_count": 2,
+  "checked_split_files": [
+    "/content/drive/MyDrive/Colab Notebooks/Deep Learning Project: Robust Road Scene Understanding for Driver Assistance/data/splits/expanded_validation_split_seed2028.json"
+  ],
+  "excluded_id_count": 9050,
+  "selected_images": [
+    {
+      "id": "0010bf16-9ee17cd9",
+      "weather": "rainy",
+      "path": "/content/drive/MyDrive/Colab Notebooks/Deep Learning Project: Robust Road Scene Understanding for Driver Assistance/results/live_demo_unseen_images/BDD100K_real_rainy_0010bf16-9ee17cd9.jpg",
+      "source": "https://huggingface.co/datasets/dronefreak/BDD100K-Weather-Classification/blob/main/data/images/train/shard_000/0010bf16-9ee17cd9.jpg"
+    },
+    {
+      "id": "1458e4ad-24fdf5c9",
+      "weather": "foggy",
+      "path": "/content/drive/MyDrive/Colab Notebooks/Deep Learning Project: Robust Road Scene Understanding for Driver Assistance/results/live_demo_unseen_images/BDD100K_real_foggy_1458e4ad-24fdf5c9.jpg",
+      "source": "https://huggingface.co/datasets/dronefreak/BDD100K-Weather-Classification/blob/main/data/images/train/shard_001/1458e4ad-24fdf5c9.jpg"
+    }
+  ],
+  "note": "Verified against available project image IDs; near-duplicate scenes were not independently checked."
+}

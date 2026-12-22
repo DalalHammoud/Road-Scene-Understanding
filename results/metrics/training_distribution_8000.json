@@ -1,0 +1,29 @@
+{
+  "training_images": 8000,
+  "class_names": [
+    "Background",
+    "Direct road",
+    "Alternative road"
+  ],
+  "class_counts": [
+    571131662,
+    82464305,
+    34532033
+  ],
+  "class_percentages": [
+    82.99788149879093,
+    11.983861287434895,
+    5.018257213774182
+  ],
+  "class_presence": [
+    8000,
+    7325,
+    4226
+  ],
+  "empty_road_masks": 352,
+  "proposed_class_weights": [
+    1.0,
+    2.631692343156385,
+    4.066839610146482
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "dataset": "650 validation images",
+  "weather": "synthetic",
+  "v10_checkpoint": "v10_weather_robust_final.pth",
+  "v10_epoch": 6,
+  "results": {
+    "V7": {
+      "Original": 73.70202405348736,
+      "Mild fog": 50.96623790123063,
+      "Dense fog": 13.762899740616827,
+      "Light rain": 51.26115975652783,
+      "Heavy rain": 24.769027823125985,
+      "average_weather": 35.18983130537532
+    },
+    "25% V10 + 75% V7": {
+      "Original": 73.75742797651785,
+      "Mild fog": 51.99562148860799,
+      "Dense fog": 14.562343820193863,
+      "Light rain": 52.26725941356209,
+      "Heavy rain": 26.022272200580076,
+      "average_weather": 36.211874230736
+    },
+    "50% V10 + 50% V7": {
+      "Original": 73.67359664915315,
+      "Mild fog": 58.82207524741856,
+      "Dense fog": 26.375848165809824,
+      "Light rain": 59.36654489501089,
+      "Heavy rain": 36.751056322362835,
+      "average_weather": 45.32888115765053
+    },
+    "75% V10 + 25% V7": {
+      "Original": 73.26247447431082,
+      "Mild fog": 66.60361813506685,
+      "Dense fog": 51.50538521477437,
+      "Light rain": 65.87295366632664,
+      "Heavy rain": 54.17778637638637,
+      "average_weather": 59.53993584813856
+    },
+    "V10 epoch 6": {
+      "Original": 72.82005162974532,
+      "Mild fog": 66.90314349902341,
+      "Dense fog": 52.63930420417293,
+      "Light rain": 66.41783294419214,
+      "Heavy rain": 54.75535333237638,
+      "average_weather": 60.17890849494122
+    }
+  },
+  "clean_guardrail": 71.70202405348736,
+  "selected_configuration": "V10 epoch 6",
+  "test_set_used": false
+}

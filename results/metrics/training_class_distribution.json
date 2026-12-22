@@ -1,0 +1,19 @@
+{
+  "class_names": [
+    "Background",
+    "Direct road",
+    "Alternative road"
+  ],
+  "class_counts": [
+    14245713,
+    1999745,
+    957742
+  ],
+  "class_percentages": [
+    82.80850655691965,
+    11.624261765252976,
+    5.567231677827381
+  ],
+  "total_pixels": 17203200,
+  "training_masks": 200
+}

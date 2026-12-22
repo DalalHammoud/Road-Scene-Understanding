@@ -1,0 +1,1518 @@
+{
+  "evaluation": "expanded_validation_650",
+  "configurations": [
+    {
+      "name": "Ensemble_w0.5_r0.55_t0.7",
+      "kind": "Ensemble",
+      "v2_weight": 0.5,
+      "road_threshold": 0.55,
+      "type_threshold": 0.7,
+      "all650": {
+        "background_iou": 96.73904067799869,
+        "direct_iou": 80.88438466058982,
+        "alternative_iou": 66.76409333235115,
+        "road_miou": 73.82423899647048,
+        "binary_road_iou": 85.12069865078267,
+        "road_precision": 91.70237439250617,
+        "road_recall": 92.2238608838848,
+        "road_dice": 91.96237835225217
+      },
+      "new600": {
+        "background_iou": 96.72360527688343,
+        "direct_iou": 80.98144171241698,
+        "alternative_iou": 66.24376392389496,
+        "road_miou": 73.61260281815596,
+        "binary_road_iou": 85.01776949027591,
+        "road_precision": 91.4599115405171,
+        "road_recall": 92.3489380430371,
+        "road_dice": 91.90227481879165
+      }
+    },
+    {
+      "name": "Ensemble_w0.5_r0.45_t0.7",
+      "kind": "Ensemble",
+      "v2_weight": 0.5,
+      "road_threshold": 0.45,
+      "type_threshold": 0.7,
+      "all650": {
+        "background_iou": 96.7169085415836,
+        "direct_iou": 80.86715758979479,
+        "alternative_iou": 66.75947808196841,
+        "road_miou": 73.8133178358816,
+        "binary_road_iou": 85.17613131694095,
+        "road_precision": 90.92146990312014,
+        "road_recall": 93.09360938388338,
+        "road_dice": 91.9947195258729
+      },
+      "new600": {
+        "background_iou": 96.69243992878795,
+        "direct_iou": 80.93880126504955,
+        "alternative_iou": 66.20472093565604,
+        "road_miou": 73.5717611003528,
+        "binary_road_iou": 85.03420914963655,
+        "road_precision": 90.66853274024086,
+        "road_recall": 93.18979949715637,
+        "road_dice": 91.91187893355404
+      }
+    },
+    {
+      "name": "Ensemble_w0.25_r0.55_t0.7",
+      "kind": "Ensemble",
+      "v2_weight": 0.25,
+      "road_threshold": 0.55,
+      "type_threshold": 0.7,
+      "all650": {
+        "background_iou": 96.73288818210823,
+        "direct_iou": 80.84422278012981,
+        "alternative_iou": 66.74790778281987,
+        "road_miou": 73.79606528147484,
+        "binary_road_iou": 85.13122533700239,
+        "road_precision": 91.50654965367946,
+        "road_recall": 92.43518144223187,
+        "road_dice": 91.9685214442181
+      },
+      "new600": {
+        "background_iou": 96.71203191478479,
+        "direct_iou": 80.92716325424388,
+        "alternative_iou": 66.19122252850386,
+        "road_miou": 73.55919289137387,
+        "binary_road_iou": 85.00357523296678,
+        "road_precision": 91.25990139771925,
+        "road_recall": 92.53693371312164,
+        "road_dice": 91.8939811037982
+      }
+    },
+    {
+      "name": "Ensemble_w0.75_r0.45_t0.7",
+      "kind": "Ensemble",
+      "v2_weight": 0.75,
+      "road_threshold": 0.45,
+      "type_threshold": 0.7,
+      "all650": {
+        "background_iou": 96.71827252497678,
+        "direct_iou": 80.88650417014316,
+        "alternative_iou": 66.69794330036137,
+        "road_miou": 73.79222373525226,
+        "binary_road_iou": 85.14541502794452,
+        "road_precision": 91.09973814435281,
+        "road_recall": 92.87091599834694,
+        "road_dice": 91.97680106212005
+      },
+      "new600": {
+        "background_iou": 96.69904964173385,
+        "direct_iou": 80.97880476895189,
+        "alternative_iou": 66.17404558467904,
+        "road_miou": 73.57642517681546,
+        "binary_road_iou": 85.02751923236276,
+        "road_precision": 90.84909890295654,
+        "road_recall": 92.9918168067741,
+        "road_dice": 91.90797086306152
+      }
+    },
+    {
+      "name": "Ensemble_w0.75_r0.55_t0.7",
+      "kind": "Ensemble",
+      "v2_weight": 0.75,
+      "road_threshold": 0.55,
+      "type_threshold": 0.7,
+      "all650": {
+        "background_iou": 96.73065689199063,
+        "direct_iou": 80.86426825618548,
+        "alternative_iou": 66.69524414445353,
+        "road_miou": 73.77975620031951,
+        "binary_road_iou": 85.04921870316541,
+        "road_precision": 91.85549284223755,
+        "road_recall": 91.9858918190239,
+        "road_dice": 91.92064608453337
+      },
+      "new600": {
+        "background_iou": 96.72127818911265,
+        "direct_iou": 80.98339707849085,
+        "alternative_iou": 66.2044702472011,
+        "road_miou": 73.59393366284598,
+        "binary_road_iou": 84.97451845264862,
+        "road_precision": 91.61518145642694,
+        "road_recall": 92.14031774932054,
+        "road_dice": 91.87699923587165
+      }
+    },
+    {
+      "name": "Ensemble_w0.5_r0.55_t0.55",
+      "kind": "Ensemble",
+      "v2_weight": 0.5,
+      "road_threshold": 0.55,
+      "type_threshold": 0.55,
+      "all650": {
+        "background_iou": 96.73904067799869,
+        "direct_iou": 80.87412913498969,
+        "alternative_iou": 66.67828893897943,
+        "road_miou": 73.77620903698457,
+        "binary_road_iou": 85.12069865078267,
+        "road_precision": 91.70237439250617,
+        "road_recall": 92.2238608838848,
+        "road_dice": 91.96237835225217
+      },
+      "new600": {
+        "background_iou": 96.72360527688343,
+        "direct_iou": 80.97916561895146,
+        "alternative_iou": 66.16529528845354,
+        "road_miou": 73.57223045370249,
+        "binary_road_iou": 85.01776949027591,
+        "road_precision": 91.4599115405171,
+        "road_recall": 92.3489380430371,
+        "road_dice": 91.90227481879165
+      }
+    },
+    {
+      "name": "Ensemble_w0.25_r0.45_t0.7",
+      "kind": "Ensemble",
+      "v2_weight": 0.25,
+      "road_threshold": 0.45,
+      "type_threshold": 0.7,
+      "all650": {
+        "background_iou": 96.70277221033237,
+        "direct_iou": 80.80090188393359,
+        "alternative_iou": 66.73637169377797,
+        "road_miou": 73.76863678885577,
+        "binary_road_iou": 85.14776338201735,
+        "road_precision": 90.73639977635763,
+        "road_recall": 93.25440269523415,
+        "road_dice": 91.97817119327665
+      },
+      "new600": {
+        "background_iou": 96.67538327231388,
+        "direct_iou": 80.86463191426638,
+        "alternative_iou": 66.1557554661083,
+        "road_miou": 73.51019369018734,
+        "binary_road_iou": 84.99248298473056,
+        "road_precision": 90.4828214380911,
+        "road_recall": 93.33647743755202,
+        "road_dice": 91.88749900907695
+      }
+    },
+    {
+      "name": "Ensemble_w0.25_r0.55_t0.55",
+      "kind": "Ensemble",
+      "v2_weight": 0.25,
+      "road_threshold": 0.55,
+      "type_threshold": 0.55,
+      "all650": {
+        "background_iou": 96.73288818210823,
+        "direct_iou": 80.84569132278638,
+        "alternative_iou": 66.68441336853601,
+        "road_miou": 73.7650523456612,
+        "binary_road_iou": 85.13122533700239,
+        "road_precision": 91.50654965367946,
+        "road_recall": 92.43518144223187,
+        "road_dice": 91.9685214442181
+      },
+      "new600": {
+        "background_iou": 96.71203191478479,
+        "direct_iou": 80.9344148624321,
+        "alternative_iou": 66.13267040304929,
+        "road_miou": 73.5335426327407,
+        "binary_road_iou": 85.00357523296678,
+        "road_precision": 91.25990139771925,
+        "road_recall": 92.53693371312164,
+        "road_dice": 91.8939811037982
+      }
+    },
+    {
+      "name": "Ensemble_w0.5_r0.45_t0.55",
+      "kind": "Ensemble",
+      "v2_weight": 0.5,
+      "road_threshold": 0.45,
+      "type_threshold": 0.55,
+      "all650": {
+        "background_iou": 96.7169085415836,
+        "direct_iou": 80.86096844363408,
+        "alternative_iou": 66.65388459921773,
+        "road_miou": 73.7574265214259,
+        "binary_road_iou": 85.17613131694095,
+        "road_precision": 90.92146990312014,
+        "road_recall": 93.09360938388338,
+        "road_dice": 91.9947195258729
+      },
+      "new600": {
+        "background_iou": 96.69243992878795,
+        "direct_iou": 80.94048243496584,
+        "alternative_iou": 66.10499563201043,
+        "road_miou": 73.52273903348814,
+        "binary_road_iou": 85.03420914963655,
+        "road_precision": 90.66853274024086,
+        "road_recall": 93.18979949715637,
+        "road_dice": 91.91187893355404
+      }
+    },
+    {
+      "name": "Ensemble_w0.5_r0.55_t0.45",
+      "kind": "Ensemble",
+      "v2_weight": 0.5,
+      "road_threshold": 0.55,
+      "type_threshold": 0.45,
+      "all650": {
+        "background_iou": 96.73904067799869,
+        "direct_iou": 80.8604890686036,
+        "alternative_iou": 66.63726567119846,
+        "road_miou": 73.74887736990104,
+        "binary_road_iou": 85.12069865078267,
+        "road_precision": 91.70237439250617,
+        "road_recall": 92.2238608838848,
+        "road_dice": 91.96237835225217
+      },
+      "new600": {
+        "background_iou": 96.72360527688343,
+        "direct_iou": 80.97043383148758,
+        "alternative_iou": 66.13136903765857,
+        "road_miou": 73.55090143457308,
+        "binary_road_iou": 85.01776949027591,
+        "road_precision": 91.4599115405171,
+        "road_recall": 92.3489380430371,
+        "road_dice": 91.90227481879165
+      }
+    },
+    {
+      "name": "V7_r0.6_t0.75",
+      "kind": "V7",
+      "v2_weight": 0.0,
+      "road_threshold": 0.6,
+      "type_threshold": 0.75,
+      "all650": {
+        "background_iou": 96.72878364519359,
+        "direct_iou": 80.7842872498716,
+        "alternative_iou": 66.71029905650175,
+        "road_miou": 73.74729315318666,
+        "binary_road_iou": 85.07391714385861,
+        "road_precision": 91.69020601644492,
+        "road_recall": 92.18124425653866,
+        "road_dice": 91.93506946495367
+      },
+      "new600": {
+        "background_iou": 96.70809064552067,
+        "direct_iou": 80.86749053275395,
+        "alternative_iou": 66.13906283521833,
+        "road_miou": 73.50327668398614,
+        "binary_road_iou": 84.94598055577386,
+        "road_precision": 91.44559755562649,
+        "road_recall": 92.27881203994077,
+        "road_dice": 91.86031542886853
+      }
+    },
+    {
+      "name": "V7_r0.5_t0.75",
+      "kind": "V7",
+      "v2_weight": 0.0,
+      "road_threshold": 0.5,
+      "type_threshold": 0.75,
+      "all650": {
+        "background_iou": 96.70467716863811,
+        "direct_iou": 80.76256590147413,
+        "alternative_iou": 66.72428715818337,
+        "road_miou": 73.74342652982875,
+        "binary_road_iou": 85.11455658890019,
+        "road_precision": 90.93719901121031,
+        "road_recall": 93.00360247940222,
+        "road_dice": 91.95879368678865
+      },
+      "new600": {
+        "background_iou": 96.67844366675705,
+        "direct_iou": 80.83021282680374,
+        "alternative_iou": 66.1331991410896,
+        "road_miou": 73.48170598394668,
+        "binary_road_iou": 84.963640631109,
+        "road_precision": 90.68571701788876,
+        "road_recall": 93.08693889495846,
+        "road_dice": 91.8706404579917
+      }
+    },
+    {
+      "name": "Ensemble_w0.25_r0.55_t0.45",
+      "kind": "Ensemble",
+      "v2_weight": 0.25,
+      "road_threshold": 0.55,
+      "type_threshold": 0.45,
+      "all650": {
+        "background_iou": 96.73288818210823,
+        "direct_iou": 80.84857211830303,
+        "alternative_iou": 66.63416175066304,
+        "road_miou": 73.74136693448304,
+        "binary_road_iou": 85.13122533700239,
+        "road_precision": 91.50654965367946,
+        "road_recall": 92.43518144223187,
+        "road_dice": 91.9685214442181
+      },
+      "new600": {
+        "background_iou": 96.71203191478479,
+        "direct_iou": 80.9416314919526,
+        "alternative_iou": 66.08541175209628,
+        "road_miou": 73.51352162202444,
+        "binary_road_iou": 85.00357523296678,
+        "road_precision": 91.25990139771925,
+        "road_recall": 92.53693371312164,
+        "road_dice": 91.8939811037982
+      }
+    },
+    {
+      "name": "Ensemble_w0.75_r0.45_t0.55",
+      "kind": "Ensemble",
+      "v2_weight": 0.75,
+      "road_threshold": 0.45,
+      "type_threshold": 0.55,
+      "all650": {
+        "background_iou": 96.71827252497678,
+        "direct_iou": 80.8640897954945,
+        "alternative_iou": 66.60750411350578,
+        "road_miou": 73.73579695450015,
+        "binary_road_iou": 85.14541502794452,
+        "road_precision": 91.09973814435281,
+        "road_recall": 92.87091599834694,
+        "road_dice": 91.97680106212005
+      },
+      "new600": {
+        "background_iou": 96.69904964173385,
+        "direct_iou": 80.96673284741259,
+        "alternative_iou": 66.09635043632461,
+        "road_miou": 73.53154164186859,
+        "binary_road_iou": 85.02751923236276,
+        "road_precision": 90.84909890295654,
+        "road_recall": 92.9918168067741,
+        "road_dice": 91.90797086306152
+      }
+    },
+    {
+      "name": "Ensemble_w0.75_r0.55_t0.55",
+      "kind": "Ensemble",
+      "v2_weight": 0.75,
+      "road_threshold": 0.55,
+      "type_threshold": 0.55,
+      "all650": {
+        "background_iou": 96.73065689199063,
+        "direct_iou": 80.84063577993167,
+        "alternative_iou": 66.62440058321143,
+        "road_miou": 73.73251818157156,
+        "binary_road_iou": 85.04921870316541,
+        "road_precision": 91.85549284223755,
+        "road_recall": 91.9858918190239,
+        "road_dice": 91.92064608453337
+      },
+      "new600": {
+        "background_iou": 96.72127818911265,
+        "direct_iou": 80.96980431790666,
+        "alternative_iou": 66.14723191787058,
+        "road_miou": 73.55851811788862,
+        "binary_road_iou": 84.97451845264862,
+        "road_precision": 91.61518145642694,
+        "road_recall": 92.14031774932054,
+        "road_dice": 91.87699923587165
+      }
+    },
+    {
+      "name": "V7_r0.6_t0.6",
+      "kind": "V7",
+      "v2_weight": 0.0,
+      "road_threshold": 0.6,
+      "type_threshold": 0.6,
+      "all650": {
+        "background_iou": 96.72878364519359,
+        "direct_iou": 80.79298653451107,
+        "alternative_iou": 66.67192205788133,
+        "road_miou": 73.73245429619621,
+        "binary_road_iou": 85.07391714385861,
+        "road_precision": 91.69020601644492,
+        "road_recall": 92.18124425653866,
+        "road_dice": 91.93506946495367
+      },
+      "new600": {
+        "background_iou": 96.70809064552067,
+        "direct_iou": 80.88164757971877,
+        "alternative_iou": 66.10677699372197,
+        "road_miou": 73.49421228672037,
+        "binary_road_iou": 84.94598055577386,
+        "road_precision": 91.44559755562649,
+        "road_recall": 92.27881203994077,
+        "road_dice": 91.86031542886853
+      }
+    },
+    {
+      "name": "Ensemble_w0.25_r0.45_t0.55",
+      "kind": "Ensemble",
+      "v2_weight": 0.25,
+      "road_threshold": 0.45,
+      "type_threshold": 0.55,
+      "all650": {
+        "background_iou": 96.70277221033237,
+        "direct_iou": 80.80620431941135,
+        "alternative_iou": 66.65683448816466,
+        "road_miou": 73.731519403788,
+        "binary_road_iou": 85.14776338201735,
+        "road_precision": 90.73639977635763,
+        "road_recall": 93.25440269523415,
+        "road_dice": 91.97817119327665
+      },
+      "new600": {
+        "background_iou": 96.67538327231388,
+        "direct_iou": 80.87541483871388,
+        "alternative_iou": 66.08002167212325,
+        "road_miou": 73.47771825541855,
+        "binary_road_iou": 84.99248298473056,
+        "road_precision": 90.4828214380911,
+        "road_recall": 93.33647743755202,
+        "road_dice": 91.88749900907695
+      }
+    },
+    {
+      "name": "V7_r0.5_t0.9",
+      "kind": "V7",
+      "v2_weight": 0.0,
+      "road_threshold": 0.5,
+      "type_threshold": 0.9,
+      "all650": {
+        "background_iou": 96.70467716863811,
+        "direct_iou": 80.71075973326116,
+        "alternative_iou": 66.74818337454822,
+        "road_miou": 73.72947155390469,
+        "binary_road_iou": 85.11455658890019,
+        "road_precision": 90.93719901121031,
+        "road_recall": 93.00360247940222,
+        "road_dice": 91.95879368678865
+      },
+      "new600": {
+        "background_iou": 96.67844366675705,
+        "direct_iou": 80.77404448139399,
+        "alternative_iou": 66.15380382316751,
+        "road_miou": 73.46392415228074,
+        "binary_road_iou": 84.963640631109,
+        "road_precision": 90.68571701788876,
+        "road_recall": 93.08693889495846,
+        "road_dice": 91.8706404579917
+      }
+    },
+    {
+      "name": "Ensemble_w0.5_r0.45_t0.45",
+      "kind": "Ensemble",
+      "v2_weight": 0.5,
+      "road_threshold": 0.45,
+      "type_threshold": 0.45,
+      "all650": {
+        "background_iou": 96.7169085415836,
+        "direct_iou": 80.85088536296439,
+        "alternative_iou": 66.60016211976672,
+        "road_miou": 73.72552374136556,
+        "binary_road_iou": 85.17613131694095,
+        "road_precision": 90.92146990312014,
+        "road_recall": 93.09360938388338,
+        "road_dice": 91.9947195258729
+      },
+      "new600": {
+        "background_iou": 96.69243992878795,
+        "direct_iou": 80.93523455609729,
+        "alternative_iou": 66.05706789672463,
+        "road_miou": 73.49615122641096,
+        "binary_road_iou": 85.03420914963655,
+        "road_precision": 90.66853274024086,
+        "road_recall": 93.18979949715637,
+        "road_dice": 91.91187893355404
+      }
+    },
+    {
+      "name": "V7_r0.6_t0.9",
+      "kind": "V7",
+      "v2_weight": 0.0,
+      "road_threshold": 0.6,
+      "type_threshold": 0.9,
+      "all650": {
+        "background_iou": 96.72878364519359,
+        "direct_iou": 80.73994899489949,
+        "alternative_iou": 66.7094240379361,
+        "road_miou": 73.72468651641779,
+        "binary_road_iou": 85.07391714385861,
+        "road_precision": 91.69020601644492,
+        "road_recall": 92.18124425653866,
+        "road_dice": 91.93506946495367
+      },
+      "new600": {
+        "background_iou": 96.70809064552067,
+        "direct_iou": 80.8186446463458,
+        "alternative_iou": 66.13275574176373,
+        "road_miou": 73.47570019405477,
+        "binary_road_iou": 84.94598055577386,
+        "road_precision": 91.44559755562649,
+        "road_recall": 92.27881203994077,
+        "road_dice": 91.86031542886853
+      }
+    },
+    {
+      "name": "V7_r0.5_t0.6",
+      "kind": "V7",
+      "v2_weight": 0.0,
+      "road_threshold": 0.5,
+      "type_threshold": 0.6,
+      "all650": {
+        "background_iou": 96.70467716863811,
+        "direct_iou": 80.77575319274831,
+        "alternative_iou": 66.66972002694992,
+        "road_miou": 73.72273660984912,
+        "binary_road_iou": 85.11455658890019,
+        "road_precision": 90.93719901121031,
+        "road_recall": 93.00360247940222,
+        "road_dice": 91.95879368678865
+      },
+      "new600": {
+        "background_iou": 96.67844366675705,
+        "direct_iou": 80.84858027345234,
+        "alternative_iou": 66.08333812142989,
+        "road_miou": 73.46595919744112,
+        "binary_road_iou": 84.963640631109,
+        "road_precision": 90.68571701788876,
+        "road_recall": 93.08693889495846,
+        "road_dice": 91.8706404579917
+      }
+    },
+    {
+      "name": "V7_r0.6_t0.5",
+      "kind": "V7",
+      "v2_weight": 0.0,
+      "road_threshold": 0.6,
+      "type_threshold": 0.5,
+      "all650": {
+        "background_iou": 96.72878364519359,
+        "direct_iou": 80.79531476609986,
+        "alternative_iou": 66.63488278732879,
+        "road_miou": 73.71509877671433,
+        "binary_road_iou": 85.07391714385861,
+        "road_precision": 91.69020601644492,
+        "road_recall": 92.18124425653866,
+        "road_dice": 91.93506946495367
+      },
+      "new600": {
+        "background_iou": 96.70809064552067,
+        "direct_iou": 80.8864437951095,
+        "alternative_iou": 66.07151644468487,
+        "road_miou": 73.47898011989719,
+        "binary_road_iou": 84.94598055577386,
+        "road_precision": 91.44559755562649,
+        "road_recall": 92.27881203994077,
+        "road_dice": 91.86031542886853
+      }
+    },
+    {
+      "name": "Ensemble_w0.25_r0.65_t0.7",
+      "kind": "Ensemble",
+      "v2_weight": 0.25,
+      "road_threshold": 0.65,
+      "type_threshold": 0.7,
+      "all650": {
+        "background_iou": 96.72989444694036,
+        "direct_iou": 80.77298008524225,
+        "alternative_iou": 66.6489568998531,
+        "road_miou": 73.71096849254768,
+        "binary_road_iou": 84.95985973933074,
+        "road_precision": 92.27902563404476,
+        "road_recall": 91.46147229221535,
+        "road_dice": 91.86843011134104
+      },
+      "new600": {
+        "background_iou": 96.71826090080859,
+        "direct_iou": 80.88058138822292,
+        "alternative_iou": 66.12970349298088,
+        "road_miou": 73.5051424406019,
+        "binary_road_iou": 84.87215381774406,
+        "road_precision": 92.04365778719902,
+        "road_recall": 91.59171645719415,
+        "road_dice": 91.81713099033308
+      }
+    },
+    {
+      "name": "Ensemble_w0.25_r0.45_t0.45",
+      "kind": "Ensemble",
+      "v2_weight": 0.25,
+      "road_threshold": 0.45,
+      "type_threshold": 0.45,
+      "all650": {
+        "background_iou": 96.70277221033237,
+        "direct_iou": 80.81087647483241,
+        "alternative_iou": 66.59599762590275,
+        "road_miou": 73.70343705036758,
+        "binary_road_iou": 85.14776338201735,
+        "road_precision": 90.73639977635763,
+        "road_recall": 93.25440269523415,
+        "road_dice": 91.97817119327665
+      },
+      "new600": {
+        "background_iou": 96.67538327231388,
+        "direct_iou": 80.88444963173808,
+        "alternative_iou": 66.02188401157697,
+        "road_miou": 73.45316682165752,
+        "binary_road_iou": 84.99248298473056,
+        "road_precision": 90.4828214380911,
+        "road_recall": 93.33647743755202,
+        "road_dice": 91.88749900907695
+      }
+    },
+    {
+      "name": "V7_default",
+      "kind": "V7",
+      "v2_weight": 0.0,
+      "road_threshold": 0.5,
+      "type_threshold": 0.5,
+      "all650": {
+        "background_iou": 96.70467716863811,
+        "direct_iou": 80.77998842878358,
+        "alternative_iou": 66.62408596772603,
+        "road_miou": 73.70203719825481,
+        "binary_road_iou": 85.11455658890019,
+        "road_precision": 90.93719901121031,
+        "road_recall": 93.00360247940222,
+        "road_dice": 91.95879368678865
+      },
+      "new600": {
+        "background_iou": 96.67844366675705,
+        "direct_iou": 80.85507467291833,
+        "alternative_iou": 66.03903596401113,
+        "road_miou": 73.44705531846473,
+        "binary_road_iou": 84.963640631109,
+        "road_precision": 90.68571701788876,
+        "road_recall": 93.08693889495846,
+        "road_dice": 91.8706404579917
+      }
+    },
+    {
+      "name": "Ensemble_w0.75_r0.55_t0.45",
+      "kind": "Ensemble",
+      "v2_weight": 0.75,
+      "road_threshold": 0.55,
+      "type_threshold": 0.45,
+      "all650": {
+        "background_iou": 96.73065689199063,
+        "direct_iou": 80.81957074295781,
+        "alternative_iou": 66.57287976001497,
+        "road_miou": 73.69622525148638,
+        "binary_road_iou": 85.04921870316541,
+        "road_precision": 91.85549284223755,
+        "road_recall": 91.9858918190239,
+        "road_dice": 91.92064608453337
+      },
+      "new600": {
+        "background_iou": 96.72127818911265,
+        "direct_iou": 80.95362495385857,
+        "alternative_iou": 66.10205682861712,
+        "road_miou": 73.52784089123784,
+        "binary_road_iou": 84.97451845264862,
+        "road_precision": 91.61518145642694,
+        "road_recall": 92.14031774932054,
+        "road_dice": 91.87699923587165
+      }
+    },
+    {
+      "name": "Ensemble_w0.5_r0.65_t0.7",
+      "kind": "Ensemble",
+      "v2_weight": 0.5,
+      "road_threshold": 0.65,
+      "type_threshold": 0.7,
+      "all650": {
+        "background_iou": 96.72032409328236,
+        "direct_iou": 80.75222887510152,
+        "alternative_iou": 66.63531167933317,
+        "road_miou": 73.69377027721734,
+        "binary_road_iou": 84.87713850541651,
+        "road_precision": 92.46013134081434,
+        "road_recall": 91.1887657450445,
+        "road_dice": 91.82004783455666
+      },
+      "new600": {
+        "background_iou": 96.71594241000025,
+        "direct_iou": 80.88190293250601,
+        "alternative_iou": 66.15011366290095,
+        "road_miou": 73.51600829770348,
+        "binary_road_iou": 84.82320250697904,
+        "road_precision": 92.2290607938661,
+        "road_recall": 91.35208503873594,
+        "road_dice": 91.78847823911727
+      }
+    },
+    {
+      "name": "Ensemble_w0.75_r0.45_t0.45",
+      "kind": "Ensemble",
+      "v2_weight": 0.75,
+      "road_threshold": 0.45,
+      "type_threshold": 0.45,
+      "all650": {
+        "background_iou": 96.71827252497678,
+        "direct_iou": 80.84445018704828,
+        "alternative_iou": 66.54277803158398,
+        "road_miou": 73.69361410931613,
+        "binary_road_iou": 85.14541502794452,
+        "road_precision": 91.09973814435281,
+        "road_recall": 92.87091599834694,
+        "road_dice": 91.97680106212005
+      },
+      "new600": {
+        "background_iou": 96.69904964173385,
+        "direct_iou": 80.95330806731197,
+        "alternative_iou": 66.03966048945729,
+        "road_miou": 73.49648427838463,
+        "binary_road_iou": 85.02751923236276,
+        "road_precision": 90.84909890295654,
+        "road_recall": 92.9918168067741,
+        "road_dice": 91.90797086306152
+      }
+    },
+    {
+      "name": "V2_default",
+      "kind": "V2",
+      "v2_weight": 1.0,
+      "road_threshold": null,
+      "type_threshold": null,
+      "all650": {
+        "background_iou": 96.70956500057434,
+        "direct_iou": 80.817768749851,
+        "alternative_iou": 66.56750612750082,
+        "road_miou": 73.69263743867592,
+        "binary_road_iou": 84.98495896354474,
+        "road_precision": 91.67372140117158,
+        "road_recall": 92.093440575037,
+        "road_dice": 91.88310167454517
+      },
+      "new600": {
+        "background_iou": 96.70209631379194,
+        "direct_iou": 80.9529842014806,
+        "alternative_iou": 66.09909844119287,
+        "road_miou": 73.52604132133673,
+        "binary_road_iou": 84.91996857615482,
+        "road_precision": 91.43175693016666,
+        "road_recall": 92.26220505190284,
+        "road_dice": 91.84510383602253
+      }
+    },
+    {
+      "name": "V7_r0.6_t0.4",
+      "kind": "V7",
+      "v2_weight": 0.0,
+      "road_threshold": 0.6,
+      "type_threshold": 0.4,
+      "all650": {
+        "background_iou": 96.72878364519359,
+        "direct_iou": 80.79606931810636,
+        "alternative_iou": 66.58873189175205,
+        "road_miou": 73.6924006049292,
+        "binary_road_iou": 85.07391714385861,
+        "road_precision": 91.69020601644492,
+        "road_recall": 92.18124425653866,
+        "road_dice": 91.93506946495367
+      },
+      "new600": {
+        "background_iou": 96.70809064552067,
+        "direct_iou": 80.89087431277645,
+        "alternative_iou": 66.02874999499106,
+        "road_miou": 73.45981215388375,
+        "binary_road_iou": 84.94598055577386,
+        "road_precision": 91.44559755562649,
+        "road_recall": 92.27881203994077,
+        "road_dice": 91.86031542886853
+      }
+    },
+    {
+      "name": "Ensemble_w0.25_r0.65_t0.55",
+      "kind": "Ensemble",
+      "v2_weight": 0.25,
+      "road_threshold": 0.65,
+      "type_threshold": 0.55,
+      "all650": {
+        "background_iou": 96.72989444694036,
+        "direct_iou": 80.77101902163206,
+        "alternative_iou": 66.60032515906813,
+        "road_miou": 73.68567209035011,
+        "binary_road_iou": 84.95985973933074,
+        "road_precision": 92.27902563404476,
+        "road_recall": 91.46147229221535,
+        "road_dice": 91.86843011134104
+      },
+      "new600": {
+        "background_iou": 96.71826090080859,
+        "direct_iou": 80.88463893730274,
+        "alternative_iou": 66.08728098867128,
+        "road_miou": 73.48595996298701,
+        "binary_road_iou": 84.87215381774406,
+        "road_precision": 92.04365778719902,
+        "road_recall": 91.59171645719415,
+        "road_dice": 91.81713099033308
+      }
+    },
+    {
+      "name": "V7_r0.5_t0.4",
+      "kind": "V7",
+      "v2_weight": 0.0,
+      "road_threshold": 0.5,
+      "type_threshold": 0.4,
+      "all650": {
+        "background_iou": 96.70467716863811,
+        "direct_iou": 80.78295701353323,
+        "alternative_iou": 66.56848778744677,
+        "road_miou": 73.67572240049,
+        "binary_road_iou": 85.11455658890019,
+        "road_precision": 90.93719901121031,
+        "road_recall": 93.00360247940222,
+        "road_dice": 91.95879368678865
+      },
+      "new600": {
+        "background_iou": 96.67844366675705,
+        "direct_iou": 80.86172479922216,
+        "alternative_iou": 65.98672338018564,
+        "road_miou": 73.4242240897039,
+        "binary_road_iou": 84.963640631109,
+        "road_precision": 90.68571701788876,
+        "road_recall": 93.08693889495846,
+        "road_dice": 91.8706404579917
+      }
+    },
+    {
+      "name": "Ensemble_w0.25_r0.65_t0.45",
+      "kind": "Ensemble",
+      "v2_weight": 0.25,
+      "road_threshold": 0.65,
+      "type_threshold": 0.45,
+      "all650": {
+        "background_iou": 96.72989444694036,
+        "direct_iou": 80.77125825227506,
+        "alternative_iou": 66.5622793788407,
+        "road_miou": 73.66676881555787,
+        "binary_road_iou": 84.95985973933074,
+        "road_precision": 92.27902563404476,
+        "road_recall": 91.46147229221535,
+        "road_dice": 91.86843011134104
+      },
+      "new600": {
+        "background_iou": 96.71826090080859,
+        "direct_iou": 80.889401257225,
+        "alternative_iou": 66.05392371294705,
+        "road_miou": 73.47166248508603,
+        "binary_road_iou": 84.87215381774406,
+        "road_precision": 92.04365778719902,
+        "road_recall": 91.59171645719415,
+        "road_dice": 91.81713099033308
+      }
+    },
+    {
+      "name": "Ensemble_w0.5_r0.65_t0.55",
+      "kind": "Ensemble",
+      "v2_weight": 0.5,
+      "road_threshold": 0.65,
+      "type_threshold": 0.55,
+      "all650": {
+        "background_iou": 96.72032409328236,
+        "direct_iou": 80.74069846072919,
+        "alternative_iou": 66.56732113519563,
+        "road_miou": 73.6540097979624,
+        "binary_road_iou": 84.87713850541651,
+        "road_precision": 92.46013134081434,
+        "road_recall": 91.1887657450445,
+        "road_dice": 91.82004783455666
+      },
+      "new600": {
+        "background_iou": 96.71594241000025,
+        "direct_iou": 80.87876935989252,
+        "alternative_iou": 66.09143995851214,
+        "road_miou": 73.48510465920232,
+        "binary_road_iou": 84.82320250697904,
+        "road_precision": 92.2290607938661,
+        "road_recall": 91.35208503873594,
+        "road_dice": 91.78847823911727
+      }
+    },
+    {
+      "name": "Ensemble_w0.75_r0.65_t0.7",
+      "kind": "Ensemble",
+      "v2_weight": 0.75,
+      "road_threshold": 0.65,
+      "type_threshold": 0.7,
+      "all650": {
+        "background_iou": 96.70499239541658,
+        "direct_iou": 80.69510624748784,
+        "alternative_iou": 66.58670860222836,
+        "road_miou": 73.6409074248581,
+        "binary_road_iou": 84.77878610559814,
+        "road_precision": 92.57957959625453,
+        "road_recall": 90.95965153825357,
+        "road_dice": 91.76246677705568
+      },
+      "new600": {
+        "background_iou": 96.70477533852193,
+        "direct_iou": 80.8361395512155,
+        "alternative_iou": 66.1216921558287,
+        "road_miou": 73.4789158535221,
+        "binary_road_iou": 84.74432174846667,
+        "road_precision": 92.35014204118337,
+        "road_recall": 91.14235761248352,
+        "road_dice": 91.74227488717935
+      }
+    },
+    {
+      "name": "Ensemble_w0.5_r0.65_t0.45",
+      "kind": "Ensemble",
+      "v2_weight": 0.5,
+      "road_threshold": 0.65,
+      "type_threshold": 0.45,
+      "all650": {
+        "background_iou": 96.72032409328236,
+        "direct_iou": 80.7244828356362,
+        "alternative_iou": 66.53980146551882,
+        "road_miou": 73.63214215057752,
+        "binary_road_iou": 84.87713850541651,
+        "road_precision": 92.46013134081434,
+        "road_recall": 91.1887657450445,
+        "road_dice": 91.82004783455666
+      },
+      "new600": {
+        "background_iou": 96.71594241000025,
+        "direct_iou": 80.86725680618024,
+        "alternative_iou": 66.07188253666358,
+        "road_miou": 73.46956967142191,
+        "binary_road_iou": 84.82320250697904,
+        "road_precision": 92.2290607938661,
+        "road_recall": 91.35208503873594,
+        "road_dice": 91.78847823911727
+      }
+    },
+    {
+      "name": "V7_r0.4_t0.75",
+      "kind": "V7",
+      "v2_weight": 0.0,
+      "road_threshold": 0.4,
+      "type_threshold": 0.75,
+      "all650": {
+        "background_iou": 96.64814873906893,
+        "direct_iou": 80.63028325613159,
+        "alternative_iou": 66.62213254181961,
+        "road_miou": 73.62620789897561,
+        "binary_road_iou": 85.01645684678671,
+        "road_precision": 90.14052206536239,
+        "road_recall": 93.73266994639138,
+        "road_dice": 91.90150789363496
+      },
+      "new600": {
+        "background_iou": 96.61769928909446,
+        "direct_iou": 80.6847716845279,
+        "alternative_iou": 66.01559419067391,
+        "road_miou": 73.3501829376009,
+        "binary_road_iou": 84.84842947458229,
+        "road_precision": 89.8851614839391,
+        "road_recall": 93.80497712002183,
+        "road_dice": 91.80324627670092
+      }
+    },
+    {
+      "name": "V7_r0.4_t0.9",
+      "kind": "V7",
+      "v2_weight": 0.0,
+      "road_threshold": 0.4,
+      "type_threshold": 0.9,
+      "all650": {
+        "background_iou": 96.64814873906893,
+        "direct_iou": 80.56823544252936,
+        "alternative_iou": 66.6730966942525,
+        "road_miou": 73.62066606839093,
+        "binary_road_iou": 85.01645684678671,
+        "road_precision": 90.14052206536239,
+        "road_recall": 93.73266994639138,
+        "road_dice": 91.90150789363496
+      },
+      "new600": {
+        "background_iou": 96.61769928909446,
+        "direct_iou": 80.61829141610535,
+        "alternative_iou": 66.06534010678486,
+        "road_miou": 73.34181576144509,
+        "binary_road_iou": 84.84842947458229,
+        "road_precision": 89.8851614839391,
+        "road_recall": 93.80497712002183,
+        "road_dice": 91.80324627670092
+      }
+    },
+    {
+      "name": "V7_r0.7_t0.75",
+      "kind": "V7",
+      "v2_weight": 0.0,
+      "road_threshold": 0.7,
+      "type_threshold": 0.75,
+      "all650": {
+        "background_iou": 96.71505102649652,
+        "direct_iou": 80.67689287396087,
+        "alternative_iou": 66.53439561592437,
+        "road_miou": 73.60564424494262,
+        "binary_road_iou": 84.85212848827427,
+        "road_precision": 92.45741727416288,
+        "road_recall": 91.16253690005058,
+        "road_dice": 91.8054113655031
+      },
+      "new600": {
+        "background_iou": 96.70189809080682,
+        "direct_iou": 80.77906717388791,
+        "alternative_iou": 65.99510483966189,
+        "road_miou": 73.38708600677491,
+        "binary_road_iou": 84.75597044876783,
+        "road_precision": 92.2239486729803,
+        "road_recall": 91.27911701500634,
+        "road_dice": 91.74910044086543
+      }
+    },
+    {
+      "name": "Ensemble_w0.75_r0.65_t0.55",
+      "kind": "Ensemble",
+      "v2_weight": 0.75,
+      "road_threshold": 0.65,
+      "type_threshold": 0.55,
+      "all650": {
+        "background_iou": 96.70499239541658,
+        "direct_iou": 80.66984244297376,
+        "alternative_iou": 66.53346934124453,
+        "road_miou": 73.60165589210914,
+        "binary_road_iou": 84.77878610559814,
+        "road_precision": 92.57957959625453,
+        "road_recall": 90.95965153825357,
+        "road_dice": 91.76246677705568
+      },
+      "new600": {
+        "background_iou": 96.70477533852193,
+        "direct_iou": 80.82030072997651,
+        "alternative_iou": 66.08165373772043,
+        "road_miou": 73.45097723384846,
+        "binary_road_iou": 84.74432174846667,
+        "road_precision": 92.35014204118337,
+        "road_recall": 91.14235761248352,
+        "road_dice": 91.74227488717935
+      }
+    },
+    {
+      "name": "V7_r0.4_t0.6",
+      "kind": "V7",
+      "v2_weight": 0.0,
+      "road_threshold": 0.4,
+      "type_threshold": 0.6,
+      "all650": {
+        "background_iou": 96.64814873906893,
+        "direct_iou": 80.65039690082811,
+        "alternative_iou": 66.55014994137395,
+        "road_miou": 73.60027342110102,
+        "binary_road_iou": 85.01645684678671,
+        "road_precision": 90.14052206536239,
+        "road_recall": 93.73266994639138,
+        "road_dice": 91.90150789363496
+      },
+      "new600": {
+        "background_iou": 96.61769928909446,
+        "direct_iou": 80.70972794942878,
+        "alternative_iou": 65.94846208612476,
+        "road_miou": 73.32909501777678,
+        "binary_road_iou": 84.84842947458229,
+        "road_precision": 89.8851614839391,
+        "road_recall": 93.80497712002183,
+        "road_dice": 91.80324627670092
+      }
+    },
+    {
+      "name": "V7_r0.7_t0.6",
+      "kind": "V7",
+      "v2_weight": 0.0,
+      "road_threshold": 0.7,
+      "type_threshold": 0.6,
+      "all650": {
+        "background_iou": 96.71505102649652,
+        "direct_iou": 80.68213568865026,
+        "alternative_iou": 66.51028043419092,
+        "road_miou": 73.59620806142058,
+        "binary_road_iou": 84.85212848827427,
+        "road_precision": 92.45741727416288,
+        "road_recall": 91.16253690005058,
+        "road_dice": 91.8054113655031
+      },
+      "new600": {
+        "background_iou": 96.70189809080682,
+        "direct_iou": 80.789832706942,
+        "alternative_iou": 65.97810885344815,
+        "road_miou": 73.38397078019507,
+        "binary_road_iou": 84.75597044876783,
+        "road_precision": 92.2239486729803,
+        "road_recall": 91.27911701500634,
+        "road_dice": 91.74910044086543
+      }
+    },
+    {
+      "name": "V7_r0.7_t0.5",
+      "kind": "V7",
+      "v2_weight": 0.0,
+      "road_threshold": 0.7,
+      "type_threshold": 0.5,
+      "all650": {
+        "background_iou": 96.71505102649652,
+        "direct_iou": 80.68275380238997,
+        "alternative_iou": 66.48380163660877,
+        "road_miou": 73.58327771949938,
+        "binary_road_iou": 84.85212848827427,
+        "road_precision": 92.45741727416288,
+        "road_recall": 91.16253690005058,
+        "road_dice": 91.8054113655031
+      },
+      "new600": {
+        "background_iou": 96.70189809080682,
+        "direct_iou": 80.79321072319472,
+        "alternative_iou": 65.9542038980662,
+        "road_miou": 73.37370731063046,
+        "binary_road_iou": 84.75597044876783,
+        "road_precision": 92.2239486729803,
+        "road_recall": 91.27911701500634,
+        "road_dice": 91.74910044086543
+      }
+    },
+    {
+      "name": "V7_r0.4_t0.5",
+      "kind": "V7",
+      "v2_weight": 0.0,
+      "road_threshold": 0.4,
+      "type_threshold": 0.5,
+      "all650": {
+        "background_iou": 96.64814873906893,
+        "direct_iou": 80.65735292064123,
+        "alternative_iou": 66.49375477571601,
+        "road_miou": 73.57555384817861,
+        "binary_road_iou": 85.01645684678671,
+        "road_precision": 90.14052206536239,
+        "road_recall": 93.73266994639138,
+        "road_dice": 91.90150789363496
+      },
+      "new600": {
+        "background_iou": 96.61769928909446,
+        "direct_iou": 80.7188189000867,
+        "alternative_iou": 65.893098897412,
+        "road_miou": 73.30595889874935,
+        "binary_road_iou": 84.84842947458229,
+        "road_precision": 89.8851614839391,
+        "road_recall": 93.80497712002183,
+        "road_dice": 91.80324627670092
+      }
+    },
+    {
+      "name": "V7_r0.7_t0.9",
+      "kind": "V7",
+      "v2_weight": 0.0,
+      "road_threshold": 0.7,
+      "type_threshold": 0.9,
+      "all650": {
+        "background_iou": 96.71505102649652,
+        "direct_iou": 80.63857947207123,
+        "alternative_iou": 66.51114850052001,
+        "road_miou": 73.57486398629563,
+        "binary_road_iou": 84.85212848827427,
+        "road_precision": 92.45741727416288,
+        "road_recall": 91.16253690005058,
+        "road_dice": 91.8054113655031
+      },
+      "new600": {
+        "background_iou": 96.70189809080682,
+        "direct_iou": 80.73550343030638,
+        "alternative_iou": 65.96378661282468,
+        "road_miou": 73.34964502156554,
+        "binary_road_iou": 84.75597044876783,
+        "road_precision": 92.2239486729803,
+        "road_recall": 91.27911701500634,
+        "road_dice": 91.74910044086543
+      }
+    },
+    {
+      "name": "Ensemble_w0.75_r0.65_t0.45",
+      "kind": "Ensemble",
+      "v2_weight": 0.75,
+      "road_threshold": 0.65,
+      "type_threshold": 0.45,
+      "all650": {
+        "background_iou": 96.70499239541658,
+        "direct_iou": 80.64648092528395,
+        "alternative_iou": 66.49251054521207,
+        "road_miou": 73.56949573524801,
+        "binary_road_iou": 84.77878610559814,
+        "road_precision": 92.57957959625453,
+        "road_recall": 90.95965153825357,
+        "road_dice": 91.76246677705568
+      },
+      "new600": {
+        "background_iou": 96.70477533852193,
+        "direct_iou": 80.80098795215325,
+        "alternative_iou": 66.04612963525912,
+        "road_miou": 73.42355879370619,
+        "binary_road_iou": 84.74432174846667,
+        "road_precision": 92.35014204118337,
+        "road_recall": 91.14235761248352,
+        "road_dice": 91.74227488717935
+      }
+    },
+    {
+      "name": "V7_r0.7_t0.4",
+      "kind": "V7",
+      "v2_weight": 0.0,
+      "road_threshold": 0.7,
+      "type_threshold": 0.4,
+      "all650": {
+        "background_iou": 96.71505102649652,
+        "direct_iou": 80.68138286626466,
+        "alternative_iou": 66.44884357466282,
+        "road_miou": 73.56511322046373,
+        "binary_road_iou": 84.85212848827427,
+        "road_precision": 92.45741727416288,
+        "road_recall": 91.16253690005058,
+        "road_dice": 91.8054113655031
+      },
+      "new600": {
+        "background_iou": 96.70189809080682,
+        "direct_iou": 80.79556773357876,
+        "alternative_iou": 65.92338558281628,
+        "road_miou": 73.35947665819754,
+        "binary_road_iou": 84.75597044876783,
+        "road_precision": 92.2239486729803,
+        "road_recall": 91.27911701500634,
+        "road_dice": 91.74910044086543
+      }
+    },
+    {
+      "name": "V7_r0.4_t0.4",
+      "kind": "V7",
+      "v2_weight": 0.0,
+      "road_threshold": 0.4,
+      "type_threshold": 0.4,
+      "all650": {
+        "background_iou": 96.64814873906893,
+        "direct_iou": 80.66301893555995,
+        "alternative_iou": 66.42761336872141,
+        "road_miou": 73.54531615214069,
+        "binary_road_iou": 85.01645684678671,
+        "road_precision": 90.14052206536239,
+        "road_recall": 93.73266994639138,
+        "road_dice": 91.90150789363496
+      },
+      "new600": {
+        "background_iou": 96.61769928909446,
+        "direct_iou": 80.72802535863617,
+        "alternative_iou": 65.8300123951201,
+        "road_miou": 73.27901887687813,
+        "binary_road_iou": 84.84842947458229,
+        "road_precision": 89.8851614839391,
+        "road_recall": 93.80497712002183,
+        "road_dice": 91.80324627670092
+      }
+    },
+    {
+      "name": "V7_r0.8_t0.75",
+      "kind": "V7",
+      "v2_weight": 0.0,
+      "road_threshold": 0.8,
+      "type_threshold": 0.75,
+      "all650": {
+        "background_iou": 96.63416447038543,
+        "direct_iou": 80.32612655318422,
+        "alternative_iou": 66.03425438229628,
+        "road_miou": 73.18019046774025,
+        "binary_road_iou": 84.28643952178919,
+        "road_precision": 93.3104706653964,
+        "road_recall": 89.70706681672364,
+        "road_dice": 91.4732953119142
+      },
+      "new600": {
+        "background_iou": 96.6310448412844,
+        "direct_iou": 80.446695198886,
+        "alternative_iou": 65.53715531681833,
+        "road_miou": 72.99192525785216,
+        "binary_road_iou": 84.2334144688945,
+        "road_precision": 93.09046334375768,
+        "road_recall": 89.85101876738027,
+        "road_dice": 91.44205974982486
+      }
+    },
+    {
+      "name": "V7_r0.8_t0.6",
+      "kind": "V7",
+      "v2_weight": 0.0,
+      "road_threshold": 0.8,
+      "type_threshold": 0.6,
+      "all650": {
+        "background_iou": 96.63416447038543,
+        "direct_iou": 80.32849196155195,
+        "alternative_iou": 66.02595541857174,
+        "road_miou": 73.17722369006184,
+        "binary_road_iou": 84.28643952178919,
+        "road_precision": 93.3104706653964,
+        "road_recall": 89.70706681672364,
+        "road_dice": 91.4732953119142
+      },
+      "new600": {
+        "background_iou": 96.6310448412844,
+        "direct_iou": 80.45507394329185,
+        "alternative_iou": 65.53746661738,
+        "road_miou": 72.99627028033593,
+        "binary_road_iou": 84.2334144688945,
+        "road_precision": 93.09046334375768,
+        "road_recall": 89.85101876738027,
+        "road_dice": 91.44205974982486
+      }
+    },
+    {
+      "name": "V7_r0.8_t0.5",
+      "kind": "V7",
+      "v2_weight": 0.0,
+      "road_threshold": 0.8,
+      "type_threshold": 0.5,
+      "all650": {
+        "background_iou": 96.63416447038543,
+        "direct_iou": 80.32711401324437,
+        "alternative_iou": 66.00838520632658,
+        "road_miou": 73.16774960978547,
+        "binary_road_iou": 84.28643952178919,
+        "road_precision": 93.3104706653964,
+        "road_recall": 89.70706681672364,
+        "road_dice": 91.4732953119142
+      },
+      "new600": {
+        "background_iou": 96.6310448412844,
+        "direct_iou": 80.45671660274411,
+        "alternative_iou": 65.52382714209614,
+        "road_miou": 72.99027187242014,
+        "binary_road_iou": 84.2334144688945,
+        "road_precision": 93.09046334375768,
+        "road_recall": 89.85101876738027,
+        "road_dice": 91.44205974982486
+      }
+    },
+    {
+      "name": "V7_r0.8_t0.4",
+      "kind": "V7",
+      "v2_weight": 0.0,
+      "road_threshold": 0.8,
+      "type_threshold": 0.4,
+      "all650": {
+        "background_iou": 96.63416447038543,
+        "direct_iou": 80.32361094778729,
+        "alternative_iou": 65.98461516521088,
+        "road_miou": 73.15411305649909,
+        "binary_road_iou": 84.28643952178919,
+        "road_precision": 93.3104706653964,
+        "road_recall": 89.70706681672364,
+        "road_dice": 91.4732953119142
+      },
+      "new600": {
+        "background_iou": 96.6310448412844,
+        "direct_iou": 80.45733241324088,
+        "alternative_iou": 65.5055213238869,
+        "road_miou": 72.98142686856389,
+        "binary_road_iou": 84.2334144688945,
+        "road_precision": 93.09046334375768,
+        "road_recall": 89.85101876738027,
+        "road_dice": 91.44205974982486
+      }
+    },
+    {
+      "name": "V7_r0.8_t0.9",
+      "kind": "V7",
+      "v2_weight": 0.0,
+      "road_threshold": 0.8,
+      "type_threshold": 0.9,
+      "all650": {
+        "background_iou": 96.63416447038543,
+        "direct_iou": 80.29343021495609,
+        "alternative_iou": 65.98973523166251,
+        "road_miou": 73.14158272330931,
+        "binary_road_iou": 84.28643952178919,
+        "road_precision": 93.3104706653964,
+        "road_recall": 89.70706681672364,
+        "road_dice": 91.4732953119142
+      },
+      "new600": {
+        "background_iou": 96.6310448412844,
+        "direct_iou": 80.40776237173164,
+        "alternative_iou": 65.48160978552673,
+        "road_miou": 72.94468607862919,
+        "binary_road_iou": 84.2334144688945,
+        "road_precision": 93.09046334375768,
+        "road_recall": 89.85101876738027,
+        "road_dice": 91.44205974982486
+      }
+    }
+  ],
+  "v7_best": {
+    "name": "V7_r0.6_t0.75",
+    "kind": "V7",
+    "v2_weight": 0.0,
+    "road_threshold": 0.6,
+    "type_threshold": 0.75,
+    "all650": {
+      "background_iou": 96.72878364519359,
+      "direct_iou": 80.7842872498716,
+      "alternative_iou": 66.71029905650175,
+      "road_miou": 73.74729315318666,
+      "binary_road_iou": 85.07391714385861,
+      "road_precision": 91.69020601644492,
+      "road_recall": 92.18124425653866,
+      "road_dice": 91.93506946495367
+    },
+    "new600": {
+      "background_iou": 96.70809064552067,
+      "direct_iou": 80.86749053275395,
+      "alternative_iou": 66.13906283521833,
+      "road_miou": 73.50327668398614,
+      "binary_road_iou": 84.94598055577386,
+      "road_precision": 91.44559755562649,
+      "road_recall": 92.27881203994077,
+      "road_dice": 91.86031542886853
+    }
+  },
+  "ensemble_best": {
+    "name": "Ensemble_w0.5_r0.55_t0.7",
+    "kind": "Ensemble",
+    "v2_weight": 0.5,
+    "road_threshold": 0.55,
+    "type_threshold": 0.7,
+    "all650": {
+      "background_iou": 96.73904067799869,
+      "direct_iou": 80.88438466058982,
+      "alternative_iou": 66.76409333235115,
+      "road_miou": 73.82423899647048,
+      "binary_road_iou": 85.12069865078267,
+      "road_precision": 91.70237439250617,
+      "road_recall": 92.2238608838848,
+      "road_dice": 91.96237835225217
+    },
+    "new600": {
+      "background_iou": 96.72360527688343,
+      "direct_iou": 80.98144171241698,
+      "alternative_iou": 66.24376392389496,
+      "road_miou": 73.61260281815596,
+      "binary_road_iou": 85.01776949027591,
+      "road_precision": 91.4599115405171,
+      "road_recall": 92.3489380430371,
+      "road_dice": 91.90227481879165
+    }
+  },
+  "best_overall": {
+    "name": "Ensemble_w0.5_r0.55_t0.7",
+    "kind": "Ensemble",
+    "v2_weight": 0.5,
+    "road_threshold": 0.55,
+    "type_threshold": 0.7,
+    "all650": {
+      "background_iou": 96.73904067799869,
+      "direct_iou": 80.88438466058982,
+      "alternative_iou": 66.76409333235115,
+      "road_miou": 73.82423899647048,
+      "binary_road_iou": 85.12069865078267,
+      "road_precision": 91.70237439250617,
+      "road_recall": 92.2238608838848,
+      "road_dice": 91.96237835225217
+    },
+    "new600": {
+      "background_iou": 96.72360527688343,
+      "direct_iou": 80.98144171241698,
+      "alternative_iou": 66.24376392389496,
+      "road_miou": 73.61260281815596,
+      "binary_road_iou": 85.01776949027591,
+      "road_precision": 91.4599115405171,
+      "road_recall": 92.3489380430371,
+      "road_dice": 91.90227481879165
+    }
+  },
+  "reserved_test_used": false
+}

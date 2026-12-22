@@ -1,0 +1,188 @@
+{
+  "dataset": "400 original test images",
+  "models": [
+    "V7",
+    "V10 epoch 20"
+  ],
+  "summary": [
+    {
+      "Model": "V7",
+      "Stage 1 Road Precision (%)": 90.24267491664733,
+      "Stage 1 Road Recall (%)": 91.4947258166583,
+      "Stage 1 Road F1 (%)": 90.86438746394293,
+      "Stage 1 Road IoU (%)": 83.25823748313361,
+      "Stage 2 Isolated Accuracy (%)": 94.3255460754577,
+      "Stage 2 Isolated Mean F1 (%)": 92.86361189614381,
+      "Stage 2 Isolated mIoU (%)": 86.84777011420718,
+      "Stage 2 Direct Recall (%)": 95.71577312087007,
+      "Stage 2 Alternative Recall (%)": 90.58251826412497,
+      "Stage 2 Gated Accuracy (%)": 95.42393374292452
+    },
+    {
+      "Model": "V10 epoch 20",
+      "Stage 1 Road Precision (%)": 90.41328427167127,
+      "Stage 1 Road Recall (%)": 91.45445261527047,
+      "Stage 1 Road F1 (%)": 90.93088816907404,
+      "Stage 1 Road IoU (%)": 83.36997216043255,
+      "Stage 2 Isolated Accuracy (%)": 94.29565976389465,
+      "Stage 2 Isolated Mean F1 (%)": 92.86675875912967,
+      "Stage 2 Isolated mIoU (%)": 86.84935397929866,
+      "Stage 2 Direct Recall (%)": 95.34940733397127,
+      "Stage 2 Alternative Recall (%)": 91.45856457578371,
+      "Stage 2 Gated Accuracy (%)": 95.00707597501285
+    }
+  ],
+  "weather_diagnostics": [
+    {
+      "Model": "V7",
+      "Condition": "Original",
+      "Stage 1 Road F1 (%)": 90.86438746394293,
+      "Stage 1 Road Recall (%)": 91.4947258166583,
+      "Stage 2 Gated Accuracy (%)": 95.42393374292452,
+      "Stage 2 Gated Mean F1 (%)": 94.0701739011719
+    },
+    {
+      "Model": "V7",
+      "Condition": "Mild fog",
+      "Stage 1 Road F1 (%)": 83.00692563123503,
+      "Stage 1 Road Recall (%)": 81.51592729177123,
+      "Stage 2 Gated Accuracy (%)": 89.60408931247588,
+      "Stage 2 Gated Mean F1 (%)": 83.04702206159618
+    },
+    {
+      "Model": "V7",
+      "Condition": "Dense fog",
+      "Stage 1 Road F1 (%)": 42.42495368079339,
+      "Stage 1 Road Recall (%)": 30.575494795644488,
+      "Stage 2 Gated Accuracy (%)": 82.94281575742558,
+      "Stage 2 Gated Mean F1 (%)": 49.402865755661075
+    },
+    {
+      "Model": "V7",
+      "Condition": "Light rain",
+      "Stage 1 Road F1 (%)": 82.95396593389638,
+      "Stage 1 Road Recall (%)": 79.30947258166583,
+      "Stage 2 Gated Accuracy (%)": 89.27256102822187,
+      "Stage 2 Gated Mean F1 (%)": 83.8832136848753
+    },
+    {
+      "Model": "V7",
+      "Condition": "Heavy rain",
+      "Stage 1 Road F1 (%)": 58.645259977932476,
+      "Stage 1 Road Recall (%)": 45.24660134854998,
+      "Stage 2 Gated Accuracy (%)": 83.44512412732769,
+      "Stage 2 Gated Mean F1 (%)": 67.29297966715431
+    },
+    {
+      "Model": "V10 epoch 20",
+      "Condition": "Original",
+      "Stage 1 Road F1 (%)": 90.93088816907404,
+      "Stage 1 Road Recall (%)": 91.45445261527047,
+      "Stage 2 Gated Accuracy (%)": 95.00707597501285,
+      "Stage 2 Gated Mean F1 (%)": 93.61227575384532
+    },
+    {
+      "Model": "V10 epoch 20",
+      "Condition": "Mild fog",
+      "Stage 1 Road F1 (%)": 89.37675974837082,
+      "Stage 1 Road Recall (%)": 90.42798350317499,
+      "Stage 2 Gated Accuracy (%)": 94.13768659554515,
+      "Stage 2 Gated Mean F1 (%)": 92.4271054654649
+    },
+    {
+      "Model": "V10 epoch 20",
+      "Condition": "Dense fog",
+      "Stage 1 Road F1 (%)": 84.67637279818477,
+      "Stage 1 Road Recall (%)": 86.40335173587623,
+      "Stage 2 Gated Accuracy (%)": 89.72316036260574,
+      "Stage 2 Gated Mean F1 (%)": 85.54288395678508
+    },
+    {
+      "Model": "V10 epoch 20",
+      "Condition": "Light rain",
+      "Stage 1 Road F1 (%)": 90.08626581413363,
+      "Stage 1 Road Recall (%)": 91.12119929299321,
+      "Stage 2 Gated Accuracy (%)": 94.13025186579317,
+      "Stage 2 Gated Mean F1 (%)": 92.37276914794928
+    },
+    {
+      "Model": "V10 epoch 20",
+      "Condition": "Heavy rain",
+      "Stage 1 Road F1 (%)": 86.71345846266937,
+      "Stage 1 Road Recall (%)": 88.2605974643769,
+      "Stage 2 Gated Accuracy (%)": 91.109432983023,
+      "Stage 2 Gated Mean F1 (%)": 88.20607708236868
+    }
+  ],
+  "confusion_matrices": {
+    "V7": {
+      "stage1": [
+        [
+          28111334,
+          566691
+        ],
+        [
+          487214,
+          5241161
+        ]
+      ],
+      "stage2_isolated": [
+        [
+          3998022,
+          178951
+        ],
+        [
+          146103,
+          1405299
+        ]
+      ],
+      "stage2_gated": [
+        [
+          3752785,
+          138616
+        ],
+        [
+          101223,
+          1248537
+        ]
+      ]
+    },
+    "V10 epoch 20": {
+      "stage1": [
+        [
+          28122538,
+          555487
+        ],
+        [
+          489521,
+          5238854
+        ]
+      ],
+      "stage2_isolated": [
+        [
+          3982719,
+          194254
+        ],
+        [
+          132512,
+          1418890
+        ]
+      ],
+      "stage2_gated": [
+        [
+          3712663,
+          156800
+        ],
+        [
+          104772,
+          1264619
+        ]
+      ]
+    }
+  },
+  "methodology": {
+    "stage1": "Background versus road",
+    "stage2_isolated": "Evaluate type head on all ground-truth road pixels",
+    "stage2_gated": "Evaluate road types only where ground truth and Stage 1 both indicate road"
+  }
+}

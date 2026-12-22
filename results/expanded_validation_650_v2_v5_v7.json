@@ -1,0 +1,66 @@
+{
+  "images": 650,
+  "split_manifest": "expanded_validation_split_seed2028.json",
+  "models": {
+    "V2": {
+      "Original 50": {
+        "background": 96.79970674007038,
+        "direct": 79.09437899881924,
+        "alternative": 71.15932172503896,
+        "road_miou": 75.1268503619291
+      },
+      "New 600": {
+        "background": 96.70209631379194,
+        "direct": 80.9529842014806,
+        "alternative": 66.09909844119287,
+        "road_miou": 73.52604132133673
+      },
+      "All 650": {
+        "background": 96.70956500057434,
+        "direct": 80.817768749851,
+        "alternative": 66.56750612750082,
+        "road_miou": 73.69263743867592
+      }
+    },
+    "V5": {
+      "Original 50": {
+        "background": 96.99039461595437,
+        "direct": 79.7229426872348,
+        "alternative": 72.06835553968743,
+        "road_miou": 75.89564911346112
+      },
+      "New 600": {
+        "background": 96.68363608826031,
+        "direct": 80.89789962122451,
+        "alternative": 65.89636820447787,
+        "road_miou": 73.39713391285119
+      },
+      "All 650": {
+        "background": 96.70706101923376,
+        "direct": 80.81239156594961,
+        "alternative": 66.46852996407662,
+        "road_miou": 73.64046076501312
+      }
+    },
+    "V7": {
+      "Original 50": {
+        "background": 97.02204677628295,
+        "direct": 79.82222061299491,
+        "alternative": 72.3502423682376,
+        "road_miou": 76.08623149061626
+      },
+      "New 600": {
+        "background": 96.67844366675705,
+        "direct": 80.85507467291833,
+        "alternative": 66.03903596401113,
+        "road_miou": 73.44705531846473
+      },
+      "All 650": {
+        "background": 96.70467716863811,
+        "direct": 80.77998842878358,
+        "alternative": 66.62408596772603,
+        "road_miou": 73.70203719825481
+      }
+    }
+  }
+}

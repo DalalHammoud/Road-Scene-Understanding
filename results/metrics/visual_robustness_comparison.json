@@ -1,0 +1,50 @@
+{
+  "reduced_contrast": {
+    "baseline_road_miou": 0.5030002593994141,
+    "augmented_road_miou": 0.4257047176361084,
+    "baseline_change_pp": -1.4968514442443848,
+    "augmented_change_pp": -1.8784761428833008,
+    "baseline_class_iou": [
+      0.9292858839035034,
+      0.5777571201324463,
+      0.42824333906173706
+    ],
+    "augmented_class_iou": [
+      0.9187481999397278,
+      0.5140578746795654,
+      0.33735156059265137
+    ]
+  },
+  "gaussian_noise": {
+    "baseline_road_miou": 0.3181518614292145,
+    "augmented_road_miou": 0.3647734224796295,
+    "baseline_change_pp": -19.981691241264343,
+    "augmented_change_pp": -7.971605658531189,
+    "baseline_class_iou": [
+      0.9018112421035767,
+      0.477713942527771,
+      0.15858978033065796
+    ],
+    "augmented_class_iou": [
+      0.9105654358863831,
+      0.4627467393875122,
+      0.2668001055717468
+    ]
+  },
+  "blur": {
+    "baseline_road_miou": 0.4485852122306824,
+    "augmented_road_miou": 0.4351128935813904,
+    "baseline_change_pp": -6.938356161117554,
+    "augmented_change_pp": -0.9376585483551025,
+    "baseline_class_iou": [
+      0.9208602905273438,
+      0.547496497631073,
+      0.34967395663261414
+    ],
+    "augmented_class_iou": [
+      0.9237942099571228,
+      0.5657373666763306,
+      0.3044884204864502
+    ]
+  }
+}

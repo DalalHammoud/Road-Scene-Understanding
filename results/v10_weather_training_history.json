@@ -1,0 +1,714 @@
+{
+  "experiment": "v10_weather_robust_v7",
+  "baseline_v7": {
+    "Original": {
+      "road_miou": 73.70202405348736,
+      "direct_iou": 80.78001222137509,
+      "alternative_iou": 66.62403588559962
+    },
+    "Mild fog": {
+      "road_miou": 50.96623790123063,
+      "direct_iou": 65.3068281233548,
+      "alternative_iou": 36.62564767910645
+    },
+    "Dense fog": {
+      "road_miou": 13.762899740616827,
+      "direct_iou": 27.240358158947743,
+      "alternative_iou": 0.2854413222859137
+    },
+    "Light rain": {
+      "road_miou": 51.26115975652783,
+      "direct_iou": 65.8615874329064,
+      "alternative_iou": 36.660732080149245
+    },
+    "Heavy rain": {
+      "road_miou": 24.769027823125985,
+      "direct_iou": 40.699415618844306,
+      "alternative_iou": 8.838640027407665
+    }
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "training_loss": 0.43729471081867816,
+      "metrics": {
+        "Original": {
+          "road_miou": 72.42493244117284,
+          "direct_iou": 79.90057962708393,
+          "alternative_iou": 64.94928525526174
+        },
+        "Mild fog": {
+          "road_miou": 64.37616538455497,
+          "direct_iou": 74.12731192980554,
+          "alternative_iou": 54.62501883930438
+        },
+        "Dense fog": {
+          "road_miou": 44.28471995566422,
+          "direct_iou": 59.108394594126864,
+          "alternative_iou": 29.461045317201584
+        },
+        "Light rain": {
+          "road_miou": 62.35864550269873,
+          "direct_iou": 73.20887103154033,
+          "alternative_iou": 51.50841997385713
+        },
+        "Heavy rain": {
+          "road_miou": 47.81331694744962,
+          "direct_iou": 61.4280693707891,
+          "alternative_iou": 34.19856452411014
+        }
+      },
+      "mean_adverse_weather_miou": 54.70821194759188
+    },
+    {
+      "epoch": 2,
+      "training_loss": 0.3568740614205599,
+      "metrics": {
+        "Original": {
+          "road_miou": 72.52175392548372,
+          "direct_iou": 79.95709428409879,
+          "alternative_iou": 65.08641356686867
+        },
+        "Mild fog": {
+          "road_miou": 65.98365191543787,
+          "direct_iou": 75.07388067231919,
+          "alternative_iou": 56.89342315855653
+        },
+        "Dense fog": {
+          "road_miou": 48.66051174144663,
+          "direct_iou": 61.53411940012721,
+          "alternative_iou": 35.78690408276605
+        },
+        "Light rain": {
+          "road_miou": 64.3512289276027,
+          "direct_iou": 74.54193526335062,
+          "alternative_iou": 54.160522591854786
+        },
+        "Heavy rain": {
+          "road_miou": 51.13297716424321,
+          "direct_iou": 64.2302919661685,
+          "alternative_iou": 38.035662362317915
+        }
+      },
+      "mean_adverse_weather_miou": 57.532092437182605
+    },
+    {
+      "epoch": 3,
+      "training_loss": 0.3250637722089887,
+      "metrics": {
+        "Original": {
+          "road_miou": 72.53413846311959,
+          "direct_iou": 80.02875697011835,
+          "alternative_iou": 65.03951995612083
+        },
+        "Mild fog": {
+          "road_miou": 66.39215238585966,
+          "direct_iou": 75.25532517701161,
+          "alternative_iou": 57.52897959470771
+        },
+        "Dense fog": {
+          "road_miou": 50.81472030136561,
+          "direct_iou": 62.85211151582707,
+          "alternative_iou": 38.77732908690415
+        },
+        "Light rain": {
+          "road_miou": 65.48785235708519,
+          "direct_iou": 75.31318993140049,
+          "alternative_iou": 55.662514782769904
+        },
+        "Heavy rain": {
+          "road_miou": 52.34025484351269,
+          "direct_iou": 64.77622432542967,
+          "alternative_iou": 39.90428536159572
+        }
+      },
+      "mean_adverse_weather_miou": 58.75874497195579
+    },
+    {
+      "epoch": 4,
+      "training_loss": 0.31918621861189606,
+      "metrics": {
+        "Original": {
+          "road_miou": 72.47153933683754,
+          "direct_iou": 80.00031884725912,
+          "alternative_iou": 64.94275982641595
+        },
+        "Mild fog": {
+          "road_miou": 66.87163577340121,
+          "direct_iou": 75.54260773411926,
+          "alternative_iou": 58.20066381268315
+        },
+        "Dense fog": {
+          "road_miou": 51.750715453496085,
+          "direct_iou": 63.58616251769783,
+          "alternative_iou": 39.91526838929435
+        },
+        "Light rain": {
+          "road_miou": 65.57325930892416,
+          "direct_iou": 75.30844884972302,
+          "alternative_iou": 55.83806976812531
+        },
+        "Heavy rain": {
+          "road_miou": 53.73538956523966,
+          "direct_iou": 65.55582621487152,
+          "alternative_iou": 41.9149529156078
+        }
+      },
+      "mean_adverse_weather_miou": 59.482750025265275
+    },
+    {
+      "epoch": 5,
+      "training_loss": 0.3098498988226056,
+      "metrics": {
+        "Original": {
+          "road_miou": 72.60534599568673,
+          "direct_iou": 80.03547656161777,
+          "alternative_iou": 65.17521542975571
+        },
+        "Mild fog": {
+          "road_miou": 66.76482828519924,
+          "direct_iou": 75.2481367356691,
+          "alternative_iou": 58.281519834729366
+        },
+        "Dense fog": {
+          "road_miou": 52.52316828466276,
+          "direct_iou": 63.85608173303968,
+          "alternative_iou": 41.19025483628583
+        },
+        "Light rain": {
+          "road_miou": 66.11099901988497,
+          "direct_iou": 75.59757543030575,
+          "alternative_iou": 56.62442260946419
+        },
+        "Heavy rain": {
+          "road_miou": 54.40227991494171,
+          "direct_iou": 65.8924390968646,
+          "alternative_iou": 42.91212073301882
+        }
+      },
+      "mean_adverse_weather_miou": 59.95031887617217
+    },
+    {
+      "epoch": 6,
+      "training_loss": 0.30188297777995465,
+      "metrics": {
+        "Original": {
+          "road_miou": 72.82005162974532,
+          "direct_iou": 80.33887249458125,
+          "alternative_iou": 65.30123076490939
+        },
+        "Mild fog": {
+          "road_miou": 66.90314349902341,
+          "direct_iou": 75.54574430163954,
+          "alternative_iou": 58.26054269640729
+        },
+        "Dense fog": {
+          "road_miou": 52.63930420417293,
+          "direct_iou": 64.24892014925774,
+          "alternative_iou": 41.02968825908812
+        },
+        "Light rain": {
+          "road_miou": 66.41783294419214,
+          "direct_iou": 75.86579657026017,
+          "alternative_iou": 56.96986931812411
+        },
+        "Heavy rain": {
+          "road_miou": 54.75535333237638,
+          "direct_iou": 66.34073266207086,
+          "alternative_iou": 43.16997400268189
+        }
+      },
+      "mean_adverse_weather_miou": 60.17890849494122
+    },
+    {
+      "epoch": 7,
+      "training_loss": 0.28551722237467764,
+      "metrics": {
+        "Original": {
+          "road_miou": 72.9384842371914,
+          "direct_iou": 80.34708663248567,
+          "alternative_iou": 65.52988184189714
+        },
+        "Mild fog": {
+          "road_miou": 66.96532977366762,
+          "direct_iou": 75.4438071681829,
+          "alternative_iou": 58.48685237915237
+        },
+        "Dense fog": {
+          "road_miou": 52.93220798288014,
+          "direct_iou": 64.53015711842606,
+          "alternative_iou": 41.334258847334226
+        },
+        "Light rain": {
+          "road_miou": 66.74172087405387,
+          "direct_iou": 76.05197328641532,
+          "alternative_iou": 57.43146846169241
+        },
+        "Heavy rain": {
+          "road_miou": 55.84749031242675,
+          "direct_iou": 67.0727942581171,
+          "alternative_iou": 44.6221863667364
+        }
+      },
+      "mean_adverse_weather_miou": 60.62168723575709
+    },
+    {
+      "epoch": 8,
+      "training_loss": 0.28968624568730594,
+      "metrics": {
+        "Original": {
+          "road_miou": 72.45253183147403,
+          "direct_iou": 80.07285313497088,
+          "alternative_iou": 64.83221052797718
+        },
+        "Mild fog": {
+          "road_miou": 67.54914714122837,
+          "direct_iou": 76.00124597868854,
+          "alternative_iou": 59.0970483037682
+        },
+        "Dense fog": {
+          "road_miou": 53.99284037724783,
+          "direct_iou": 64.96065634407887,
+          "alternative_iou": 43.0250244104168
+        },
+        "Light rain": {
+          "road_miou": 67.10260391534769,
+          "direct_iou": 76.1625925738269,
+          "alternative_iou": 58.04261525686848
+        },
+        "Heavy rain": {
+          "road_miou": 56.361439612607136,
+          "direct_iou": 67.3258757955791,
+          "alternative_iou": 45.39700342963518
+        }
+      },
+      "mean_adverse_weather_miou": 61.25150776160776
+    },
+    {
+      "epoch": 9,
+      "training_loss": 0.28612641440704467,
+      "metrics": {
+        "Original": {
+          "road_miou": 72.30043241429,
+          "direct_iou": 79.9364307016167,
+          "alternative_iou": 64.66443412696331
+        },
+        "Mild fog": {
+          "road_miou": 67.42077172691971,
+          "direct_iou": 75.96701132983733,
+          "alternative_iou": 58.87453212400209
+        },
+        "Dense fog": {
+          "road_miou": 54.0763446224727,
+          "direct_iou": 65.03452524082705,
+          "alternative_iou": 43.11816400411837
+        },
+        "Light rain": {
+          "road_miou": 67.1704234045309,
+          "direct_iou": 76.28862781144974,
+          "alternative_iou": 58.05221899761204
+        },
+        "Heavy rain": {
+          "road_miou": 56.58794386878579,
+          "direct_iou": 67.64933006798695,
+          "alternative_iou": 45.52655766958465
+        }
+      },
+      "mean_adverse_weather_miou": 61.31387090567728
+    },
+    {
+      "epoch": 10,
+      "training_loss": 0.2850528136789799,
+      "metrics": {
+        "Original": {
+          "road_miou": 72.43121021782544,
+          "direct_iou": 79.97829429604883,
+          "alternative_iou": 64.88412613960205
+        },
+        "Mild fog": {
+          "road_miou": 67.28135102106663,
+          "direct_iou": 75.78507368390046,
+          "alternative_iou": 58.77762835823279
+        },
+        "Dense fog": {
+          "road_miou": 54.44940374901308,
+          "direct_iou": 65.23806898805084,
+          "alternative_iou": 43.66073850997533
+        },
+        "Light rain": {
+          "road_miou": 67.47093411239771,
+          "direct_iou": 76.51740361408797,
+          "alternative_iou": 58.424464610707474
+        },
+        "Heavy rain": {
+          "road_miou": 57.23295867421403,
+          "direct_iou": 68.16904706978674,
+          "alternative_iou": 46.2968702786413
+        }
+      },
+      "mean_adverse_weather_miou": 61.608661889172865
+    },
+    {
+      "epoch": 11,
+      "training_loss": 0.2677850120589137,
+      "metrics": {
+        "Original": {
+          "road_miou": 72.76744758913325,
+          "direct_iou": 80.28147257494741,
+          "alternative_iou": 65.2534226033191
+        },
+        "Mild fog": {
+          "road_miou": 67.60434028046437,
+          "direct_iou": 76.01658999243762,
+          "alternative_iou": 59.19209056849113
+        },
+        "Dense fog": {
+          "road_miou": 54.63703572159161,
+          "direct_iou": 66.09217243483609,
+          "alternative_iou": 43.18189900834714
+        },
+        "Light rain": {
+          "road_miou": 67.70702331262464,
+          "direct_iou": 76.61593659980821,
+          "alternative_iou": 58.79811002544106
+        },
+        "Heavy rain": {
+          "road_miou": 57.69502916268016,
+          "direct_iou": 68.53164969694357,
+          "alternative_iou": 46.85840862841674
+        }
+      },
+      "mean_adverse_weather_miou": 61.91085711934019
+    },
+    {
+      "epoch": 12,
+      "training_loss": 0.2777825485691428,
+      "metrics": {
+        "Original": {
+          "road_miou": 72.19704218114194,
+          "direct_iou": 79.85261083847168,
+          "alternative_iou": 64.5414735238122
+        },
+        "Mild fog": {
+          "road_miou": 67.55863467776904,
+          "direct_iou": 76.01943973865227,
+          "alternative_iou": 59.0978296168858
+        },
+        "Dense fog": {
+          "road_miou": 54.72385088705496,
+          "direct_iou": 65.4846684728281,
+          "alternative_iou": 43.963033301281804
+        },
+        "Light rain": {
+          "road_miou": 67.7291033985332,
+          "direct_iou": 76.7486756748381,
+          "alternative_iou": 58.709531122228306
+        },
+        "Heavy rain": {
+          "road_miou": 57.96408419981386,
+          "direct_iou": 68.79000330962475,
+          "alternative_iou": 47.13816509000297
+        }
+      },
+      "mean_adverse_weather_miou": 61.99391829079276
+    },
+    {
+      "epoch": 13,
+      "training_loss": 0.2627780359573662,
+      "metrics": {
+        "Original": {
+          "road_miou": 72.54713268964926,
+          "direct_iou": 80.1146152509915,
+          "alternative_iou": 64.97965012830701
+        },
+        "Mild fog": {
+          "road_miou": 67.76347190155761,
+          "direct_iou": 76.11953343191239,
+          "alternative_iou": 59.40741037120281
+        },
+        "Dense fog": {
+          "road_miou": 55.10117601770749,
+          "direct_iou": 65.98612797390348,
+          "alternative_iou": 44.2162240615115
+        },
+        "Light rain": {
+          "road_miou": 67.8250630793628,
+          "direct_iou": 76.77971507023021,
+          "alternative_iou": 58.87041108849541
+        },
+        "Heavy rain": {
+          "road_miou": 58.05750042333558,
+          "direct_iou": 68.71315512591428,
+          "alternative_iou": 47.40184572075689
+        }
+      },
+      "mean_adverse_weather_miou": 62.18680285549087
+    },
+    {
+      "epoch": 14,
+      "training_loss": 0.26831956750527025,
+      "metrics": {
+        "Original": {
+          "road_miou": 72.43537442834086,
+          "direct_iou": 80.06660237767542,
+          "alternative_iou": 64.8041464790063
+        },
+        "Mild fog": {
+          "road_miou": 67.78052492603283,
+          "direct_iou": 76.297748295482,
+          "alternative_iou": 59.263301556583656
+        },
+        "Dense fog": {
+          "road_miou": 55.869387318982774,
+          "direct_iou": 66.75843727289643,
+          "alternative_iou": 44.980337365069126
+        },
+        "Light rain": {
+          "road_miou": 68.16497181158547,
+          "direct_iou": 76.87662337662337,
+          "alternative_iou": 59.45332024654757
+        },
+        "Heavy rain": {
+          "road_miou": 58.69861065610791,
+          "direct_iou": 69.21728881504244,
+          "alternative_iou": 48.17993249717338
+        }
+      },
+      "mean_adverse_weather_miou": 62.62837367817725
+    },
+    {
+      "epoch": 15,
+      "training_loss": 0.25826239786669614,
+      "metrics": {
+        "Original": {
+          "road_miou": 72.658879026515,
+          "direct_iou": 80.19152047997552,
+          "alternative_iou": 65.1262375730545
+        },
+        "Mild fog": {
+          "road_miou": 68.1284113673845,
+          "direct_iou": 76.2915143887241,
+          "alternative_iou": 59.965308346044885
+        },
+        "Dense fog": {
+          "road_miou": 55.94212105722873,
+          "direct_iou": 66.53190754583176,
+          "alternative_iou": 45.35233456862569
+        },
+        "Light rain": {
+          "road_miou": 68.44261813763876,
+          "direct_iou": 77.02862397647165,
+          "alternative_iou": 59.8566122988059
+        },
+        "Heavy rain": {
+          "road_miou": 58.966950813048314,
+          "direct_iou": 69.4162874534602,
+          "alternative_iou": 48.51761417263643
+        }
+      },
+      "mean_adverse_weather_miou": 62.87002534382508
+    },
+    {
+      "epoch": 16,
+      "training_loss": 0.26771555143594744,
+      "metrics": {
+        "Original": {
+          "road_miou": 72.20456519444434,
+          "direct_iou": 80.00349706713686,
+          "alternative_iou": 64.40563332175184
+        },
+        "Mild fog": {
+          "road_miou": 68.08614329798961,
+          "direct_iou": 76.53184038793538,
+          "alternative_iou": 59.64044620804383
+        },
+        "Dense fog": {
+          "road_miou": 56.47611988297643,
+          "direct_iou": 66.94747001174731,
+          "alternative_iou": 46.00476975420554
+        },
+        "Light rain": {
+          "road_miou": 68.15414749118207,
+          "direct_iou": 76.98759236359727,
+          "alternative_iou": 59.32070261876685
+        },
+        "Heavy rain": {
+          "road_miou": 59.24076050905735,
+          "direct_iou": 69.75319259850903,
+          "alternative_iou": 48.72832841960569
+        }
+      },
+      "mean_adverse_weather_miou": 62.98929279530137
+    },
+    {
+      "epoch": 17,
+      "training_loss": 0.2574230474419892,
+      "metrics": {
+        "Original": {
+          "road_miou": 72.57315450177731,
+          "direct_iou": 80.2517396557202,
+          "alternative_iou": 64.89456934783443
+        },
+        "Mild fog": {
+          "road_miou": 68.13379021250057,
+          "direct_iou": 76.48477926122548,
+          "alternative_iou": 59.782801163775645
+        },
+        "Dense fog": {
+          "road_miou": 56.40503620035256,
+          "direct_iou": 67.26534981552257,
+          "alternative_iou": 45.54472258518257
+        },
+        "Light rain": {
+          "road_miou": 68.73407537807026,
+          "direct_iou": 77.37012997862178,
+          "alternative_iou": 60.098020777518734
+        },
+        "Heavy rain": {
+          "road_miou": 59.6274549825782,
+          "direct_iou": 70.12293921159718,
+          "alternative_iou": 49.13197075355923
+        }
+      },
+      "mean_adverse_weather_miou": 63.225089193375396
+    },
+    {
+      "epoch": 18,
+      "training_loss": 0.2587626529186964,
+      "metrics": {
+        "Original": {
+          "road_miou": 72.4174605983364,
+          "direct_iou": 80.19494259664542,
+          "alternative_iou": 64.6399786000274
+        },
+        "Mild fog": {
+          "road_miou": 68.06532936208593,
+          "direct_iou": 76.43347438840266,
+          "alternative_iou": 59.69718433576921
+        },
+        "Dense fog": {
+          "road_miou": 55.902687932453844,
+          "direct_iou": 66.67574351005698,
+          "alternative_iou": 45.12963235485072
+        },
+        "Light rain": {
+          "road_miou": 68.72887069618706,
+          "direct_iou": 77.52318171113467,
+          "alternative_iou": 59.93455968123945
+        },
+        "Heavy rain": {
+          "road_miou": 59.99349340732743,
+          "direct_iou": 70.47229651585256,
+          "alternative_iou": 49.514690298802286
+        }
+      },
+      "mean_adverse_weather_miou": 63.17259534951357
+    },
+    {
+      "epoch": 19,
+      "training_loss": 0.25628058428689837,
+      "metrics": {
+        "Original": {
+          "road_miou": 71.93985941510222,
+          "direct_iou": 79.8201786973534,
+          "alternative_iou": 64.05954013285104
+        },
+        "Mild fog": {
+          "road_miou": 67.99799815624709,
+          "direct_iou": 76.64510747578119,
+          "alternative_iou": 59.35088883671301
+        },
+        "Dense fog": {
+          "road_miou": 56.347821663717,
+          "direct_iou": 66.97938502380526,
+          "alternative_iou": 45.716258303628734
+        },
+        "Light rain": {
+          "road_miou": 68.54162340956404,
+          "direct_iou": 77.31357208359664,
+          "alternative_iou": 59.76967473553145
+        },
+        "Heavy rain": {
+          "road_miou": 60.2982431011911,
+          "direct_iou": 70.49441187291501,
+          "alternative_iou": 50.102074329467186
+        }
+      },
+      "mean_adverse_weather_miou": 63.296421582679805
+    },
+    {
+      "epoch": 20,
+      "training_loss": 0.24994173449650406,
+      "metrics": {
+        "Original": {
+          "road_miou": 72.5389106044181,
+          "direct_iou": 80.21257961678425,
+          "alternative_iou": 64.86524159205194
+        },
+        "Mild fog": {
+          "road_miou": 68.37320678934466,
+          "direct_iou": 76.6528283629057,
+          "alternative_iou": 60.09358521578364
+        },
+        "Dense fog": {
+          "road_miou": 57.39322311473529,
+          "direct_iou": 67.67895860457467,
+          "alternative_iou": 47.1074876248959
+        },
+        "Light rain": {
+          "road_miou": 68.86699455416027,
+          "direct_iou": 77.43903210570772,
+          "alternative_iou": 60.294957002612826
+        },
+        "Heavy rain": {
+          "road_miou": 60.36051094778272,
+          "direct_iou": 70.62204032033075,
+          "alternative_iou": 50.09898157523469
+        }
+      },
+      "mean_adverse_weather_miou": 63.74848385150574
+    },
+    {
+      "epoch": 21,
+      "training_loss": 0.24263764470815657,
+      "metrics": {
+        "Original": {
+          "road_miou": 72.7470550461347,
+          "direct_iou": 80.44988910850395,
+          "alternative_iou": 65.04422098376544
+        },
+        "Mild fog": {
+          "road_miou": 68.15857602736034,
+          "direct_iou": 76.59726305879089,
+          "alternative_iou": 59.71988899592979
+        },
+        "Dense fog": {
+          "road_miou": 56.93539163666801,
+          "direct_iou": 67.59291132618982,
+          "alternative_iou": 46.27787194714619
+        },
+        "Light rain": {
+          "road_miou": 69.13425289918527,
+          "direct_iou": 77.70482484372357,
+          "alternative_iou": 60.56368095464695
+        },
+        "Heavy rain": {
+          "road_miou": 60.486593008192436,
+          "direct_iou": 70.89617666972336,
+          "alternative_iou": 50.07700934666152
+        }
+      },
+      "mean_adverse_weather_miou": 63.67870339285152
+    }
+  ],
+  "best_epoch": 20,
+  "best_adverse_weather_miou": 63.74848385150574,
+  "selected_checkpoint": "v10_weather_robust_selected_best.pth",
+  "clean_guardrail": 71.70202405348736,
+  "early_stopping": {
+    "patience": 3,
+    "min_delta": 0.15,
+    "max_epochs": 30,
+    "counter": 1
+  }
+}

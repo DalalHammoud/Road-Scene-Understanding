@@ -1,0 +1,140 @@
+{
+  "experiment": "efficientnetb3_hierarchical_v9",
+  "architecture": "EfficientNet-B3 hierarchical U-Net",
+  "best_epoch": 5,
+  "best_road_miou_650": 0.6986504696402996,
+  "history": [
+    {
+      "epoch": 1,
+      "training_loss": 0.757869773209095,
+      "all650": {
+        "background": 0.9457249637557062,
+        "direct": 0.7187907618107431,
+        "alternative": 0.5247010702431848,
+        "road_miou": 0.6217459160269639
+      },
+      "new600": {
+        "background": 0.9454290206375957,
+        "direct": 0.7181524886976426,
+        "alternative": 0.5192174636426973,
+        "road_miou": 0.6186849761701699
+      },
+      "original50": {
+        "background": 0.9493103955545563,
+        "direct": 0.7267311555559142,
+        "alternative": 0.5814663001020078,
+        "road_miou": 0.654098727828961
+      }
+    },
+    {
+      "epoch": 2,
+      "training_loss": 0.5159017936363817,
+      "all650": {
+        "background": 0.9531623772407407,
+        "direct": 0.7584240295193961,
+        "alternative": 0.5612575717035464,
+        "road_miou": 0.6598408006114713
+      },
+      "new600": {
+        "background": 0.9532361967811461,
+        "direct": 0.7582346381370914,
+        "alternative": 0.5591631574882914,
+        "road_miou": 0.6586988978126913
+      },
+      "original50": {
+        "background": 0.952270115935817,
+        "direct": 0.7607821146510504,
+        "alternative": 0.581970106341332,
+        "road_miou": 0.6713761104961912
+      }
+    },
+    {
+      "epoch": 3,
+      "training_loss": 0.4454581908099353,
+      "all650": {
+        "background": 0.9564150048753248,
+        "direct": 0.7705527090134823,
+        "alternative": 0.604204630417161,
+        "road_miou": 0.6873786697153217
+      },
+      "new600": {
+        "background": 0.9565785724547937,
+        "direct": 0.7718039361713223,
+        "alternative": 0.606729264145419,
+        "road_miou": 0.6892666001583706
+      },
+      "original50": {
+        "background": 0.9544447028807794,
+        "direct": 0.7548307574606447,
+        "alternative": 0.5795091879774651,
+        "road_miou": 0.6671699727190549
+      }
+    },
+    {
+      "epoch": 4,
+      "training_loss": 0.39353431591019034,
+      "all650": {
+        "background": 0.9578664167800675,
+        "direct": 0.7766903382816764,
+        "alternative": 0.6203247197209686,
+        "road_miou": 0.6985075290013225
+      },
+      "new600": {
+        "background": 0.9578453795658581,
+        "direct": 0.7777201478291391,
+        "alternative": 0.620717864906952,
+        "road_miou": 0.6992190063680456
+      },
+      "original50": {
+        "background": 0.9581200884828649,
+        "direct": 0.7636372265699158,
+        "alternative": 0.6164810582993169,
+        "road_miou": 0.6900591424346163
+      }
+    },
+    {
+      "epoch": 5,
+      "training_loss": 0.35125995974242685,
+      "all650": {
+        "background": 0.9583843811608913,
+        "direct": 0.7802857199600325,
+        "alternative": 0.6170152193205668,
+        "road_miou": 0.6986504696402996
+      },
+      "new600": {
+        "background": 0.9581912525785339,
+        "direct": 0.7802972147406059,
+        "alternative": 0.6133699684611277,
+        "road_miou": 0.6968335916008668
+      },
+      "original50": {
+        "background": 0.9607201924313383,
+        "direct": 0.7801380862383517,
+        "alternative": 0.6529224520530753,
+        "road_miou": 0.7165302691457135
+      }
+    },
+    {
+      "epoch": 6,
+      "training_loss": 0.3084632140751928,
+      "all650": {
+        "background": 0.9592045346845471,
+        "direct": 0.7796527150081118,
+        "alternative": 0.611790510287339,
+        "road_miou": 0.6957216126477255
+      },
+      "new600": {
+        "background": 0.9594439672640526,
+        "direct": 0.7786984599237066,
+        "alternative": 0.6096586614329854,
+        "road_miou": 0.6941785606783459
+      },
+      "original50": {
+        "background": 0.9563279617351959,
+        "direct": 0.7919787217884691,
+        "alternative": 0.633128594135234,
+        "road_miou": 0.7125536579618515
+      }
+    }
+  ]
+}

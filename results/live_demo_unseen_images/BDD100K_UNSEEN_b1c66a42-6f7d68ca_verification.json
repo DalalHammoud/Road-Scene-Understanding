@@ -1,0 +1,10 @@
+{
+  "selected_image_id": "b1c66a42-6f7d68ca",
+  "source": "https://huggingface.co/datasets/dgural/bdd100k/resolve/main/data/b1c66a42-6f7d68ca.jpg",
+  "in_training_cache": false,
+  "in_extra_archives": false,
+  "in_validation": false,
+  "in_reserved_test": false,
+  "in_checked_image_folders": false,
+  "verified_against": "Available project archives, manifest and image folders"
+}

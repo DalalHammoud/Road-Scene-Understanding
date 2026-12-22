@@ -1,0 +1,18 @@
+{
+  "binary_road_iou": 0.8606350703374803,
+  "binary_road_precision": 0.9221630442348295,
+  "binary_road_recall": 0.9280520851845462,
+  "conditional_road_type_accuracy": 0.9169298902179426,
+  "original_ensemble_road_miou": 0.7433199045488994,
+  "hierarchical_decision_road_miou": 0.7435605846150026,
+  "original_class_iou": [
+    0.9674508226627856,
+    0.8058954233277543,
+    0.6807443857700446
+  ],
+  "hierarchical_class_iou": [
+    0.9676878807309588,
+    0.8058973675873391,
+    0.681223801642666
+  ]
+}

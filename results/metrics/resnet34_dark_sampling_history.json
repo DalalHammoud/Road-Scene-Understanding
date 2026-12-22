@@ -1,0 +1,113 @@
+[
+  {
+    "epoch": 0,
+    "training_loss": null,
+    "validation_loss": 0.1388823679089546,
+    "class_iou": [
+      0.968540855820447,
+      0.8088181435544793,
+      0.7245867123624312
+    ],
+    "class_precision": [
+      0.9799070641317047,
+      0.8833720726601181,
+      0.9143133713548193
+    ],
+    "class_recall": [
+      0.9881657005888821,
+      0.9055132726935214,
+      0.7773751754704746
+    ],
+    "road_miou": 0.7667024279584553,
+    "pixel_accuracy": 0.9649883742559524,
+    "alternative_as_direct_percent": 12.21060732379914,
+    "dark_alt_mean_per_image_iou": 0.6796356103629461,
+    "bright_alt_mean_per_image_iou": 0.7291674260357441,
+    "dark_alt_image_count": 13,
+    "bright_alt_image_count": 17
+  },
+  {
+    "validation_loss": 0.14244166761636734,
+    "class_iou": [
+      0.9682268709780124,
+      0.8039474743630095,
+      0.7174532266345742
+    ],
+    "class_precision": [
+      0.979601815256456,
+      0.8864823636946955,
+      0.8973021832846614
+    ],
+    "class_recall": [
+      0.9881492695704054,
+      0.8962112697030091,
+      0.7816363467937892
+    ],
+    "road_miou": 0.7607003504987919,
+    "pixel_accuracy": 0.9641927083333334,
+    "alternative_as_direct_percent": 11.34091508297883,
+    "dark_alt_mean_per_image_iou": 0.6918477714347605,
+    "bright_alt_mean_per_image_iou": 0.7360662785680049,
+    "dark_alt_image_count": 13,
+    "bright_alt_image_count": 17,
+    "epoch": 1,
+    "training_loss": 0.0531718683578074,
+    "epoch_seconds": 229.4155641060006
+  },
+  {
+    "validation_loss": 0.15190354734659195,
+    "class_iou": [
+      0.9667761656630643,
+      0.7973565462869513,
+      0.7165054996178514
+    ],
+    "class_precision": [
+      0.9773010528248898,
+      0.884909764580315,
+      0.9141236422835921
+    ],
+    "class_recall": [
+      0.9889832854048078,
+      0.8896121513533802,
+      0.7682150822662591
+    ],
+    "road_miou": 0.7569310229524013,
+    "pixel_accuracy": 0.9632491629464286,
+    "alternative_as_direct_percent": 11.563949635520212,
+    "dark_alt_mean_per_image_iou": 0.6745997479310232,
+    "bright_alt_mean_per_image_iou": 0.7329859283848387,
+    "dark_alt_image_count": 13,
+    "bright_alt_image_count": 17,
+    "epoch": 2,
+    "training_loss": 0.050559118427336215,
+    "epoch_seconds": 222.62380343900077
+  },
+  {
+    "validation_loss": 0.14854849502444267,
+    "class_iou": [
+      0.967495567577397,
+      0.7945189195120613,
+      0.7224163046845647
+    ],
+    "class_precision": [
+      0.9782504687000312,
+      0.8847819180135558,
+      0.9059786315071607
+    ],
+    "class_recall": [
+      0.9887642995895928,
+      0.8862095765752718,
+      0.7809665305657096
+    ],
+    "road_miou": 0.758467612098313,
+    "pixel_accuracy": 0.9635137648809524,
+    "alternative_as_direct_percent": 11.66905377769227,
+    "dark_alt_mean_per_image_iou": 0.6948922854118307,
+    "bright_alt_mean_per_image_iou": 0.7366915872416216,
+    "dark_alt_image_count": 13,
+    "bright_alt_image_count": 17,
+    "epoch": 3,
+    "training_loss": 0.04833034016750753,
+    "epoch_seconds": 224.71186612899874
+  }
+]

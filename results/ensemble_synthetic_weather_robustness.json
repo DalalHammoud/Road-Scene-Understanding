@@ -1,0 +1,47 @@
+{
+  "dataset": "650 validation images",
+  "weather_type": "synthetic perturbations",
+  "model": "V2 + V7 ensemble",
+  "thresholds": {
+    "road": 0.55,
+    "alternative": 0.7
+  },
+  "results": {
+    "Original": {
+      "road_miou": 73.82423899647048,
+      "direct_iou": 80.88438466058982,
+      "alternative_iou": 66.76409333235115,
+      "three_class_dice": 89.28157917102574,
+      "binary_road_dice": 91.96237835225217
+    },
+    "Mild fog": {
+      "road_miou": 51.087329658426825,
+      "direct_iou": 65.52144909368157,
+      "alternative_iou": 36.65321022317209,
+      "three_class_dice": 76.53751259727704,
+      "binary_road_dice": 83.79683416826381
+    },
+    "Dense fog": {
+      "road_miou": 13.535268749756781,
+      "direct_iou": 26.78324747430559,
+      "alternative_iou": 0.28729002520797825,
+      "three_class_dice": 44.980705842836464,
+      "binary_road_dice": 43.04201114839144
+    },
+    "Light rain": {
+      "road_miou": 51.26522810411065,
+      "direct_iou": 66.02882615257522,
+      "alternative_iou": 36.501630055646075,
+      "three_class_dice": 76.64831321876774,
+      "binary_road_dice": 83.93679741633687
+    },
+    "Heavy rain": {
+      "road_miou": 24.389557829740774,
+      "direct_iou": 39.99565769182251,
+      "alternative_iou": 8.783457967659036,
+      "three_class_dice": 55.74096804736225,
+      "binary_road_dice": 59.62567467506159
+    }
+  },
+  "test_set_used": false
+}

@@ -1,0 +1,10 @@
+split,mask,original_size,original_road_pixels,originally_empty
+train,05e36850-efef8502_drivable_id.png,"(720, 1280)",0,True
+train,05e673d1-8038b51b_drivable_id.png,"(720, 1280)",0,True
+train,06b49335-a4533ec7_drivable_id.png,"(720, 1280)",0,True
+train,08c67168-a0ae66c2_drivable_id.png,"(720, 1280)",0,True
+train,0a6243ba-dd69f1fd_drivable_id.png,"(720, 1280)",0,True
+train,0e0158e0-41f5e67f_drivable_id.png,"(720, 1280)",0,True
+train,0fdfe87a-1ceea931_drivable_id.png,"(720, 1280)",0,True
+val,03700615-8ffdb01d_drivable_id.png,"(720, 1280)",0,True
+val,0ead45b1-17291835_drivable_id.png,"(720, 1280)",0,True

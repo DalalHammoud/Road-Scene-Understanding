@@ -1,0 +1,43 @@
+{
+  "model": "sampled_8000_best_road_iou.pth",
+  "validation_images": 50,
+  "reference_mask_resolution": [
+    384,
+    224
+  ],
+  "results": {
+    "384 x 224": {
+      "width": 384,
+      "height": 224,
+      "class_iou": [
+        0.9655105946189865,
+        0.7972900339199721,
+        0.6622167437574423
+      ],
+      "road_miou": 0.7297533888387072,
+      "alternative_as_direct_percent": 9.978480372246805
+    },
+    "512 x 288": {
+      "width": 512,
+      "height": 288,
+      "class_iou": [
+        0.9618539287848347,
+        0.7591061506200042,
+        0.6112611511670536
+      ],
+      "road_miou": 0.685183650893529,
+      "alternative_as_direct_percent": 17.54847260522884
+    },
+    "768 x 448": {
+      "width": 768,
+      "height": 448,
+      "class_iou": [
+        0.9026800580474851,
+        0.5061285793580828,
+        0.2930989152389289
+      ],
+      "road_miou": 0.39961374729850585,
+      "alternative_as_direct_percent": 24.10625850630981
+    }
+  }
+}

@@ -1,0 +1,10 @@
+
+# Large files and secrets
+*.pth
+*.pt
+*.ckpt
+*.zip
+*.npy
+*.npz
+.env
+.ipynb_checkpoints/

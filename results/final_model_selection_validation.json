@@ -1,0 +1,57 @@
+{
+  "selection": {
+    "name": "Ensemble_w0.5_r0.55_t0.7",
+    "kind": "Ensemble",
+    "v2_weight": 0.5,
+    "road_threshold": 0.55,
+    "type_threshold": 0.7,
+    "all650": {
+      "background_iou": 96.73904067799869,
+      "direct_iou": 80.88438466058982,
+      "alternative_iou": 66.76409333235115,
+      "road_miou": 73.82423899647048,
+      "binary_road_iou": 85.12069865078267,
+      "road_precision": 91.70237439250617,
+      "road_recall": 92.2238608838848,
+      "road_dice": 91.96237835225217
+    },
+    "new600": {
+      "background_iou": 96.72360527688343,
+      "direct_iou": 80.98144171241698,
+      "alternative_iou": 66.24376392389496,
+      "road_miou": 73.61260281815596,
+      "binary_road_iou": 85.01776949027591,
+      "road_precision": 91.4599115405171,
+      "road_recall": 92.3489380430371,
+      "road_dice": 91.90227481879165
+    }
+  },
+  "metrics": {
+    "V2": {
+      "road_only_miou": 73.69263743867592,
+      "binary_road_dice": 91.88310167454517,
+      "background_dice": 98.32726232737282,
+      "direct_dice": 89.39140141880287,
+      "alternative_dice": 79.92856190876273,
+      "three_class_macro_dice": 89.21574188497948
+    },
+    "V7": {
+      "road_only_miou": 73.70203719825481,
+      "binary_road_dice": 91.95879368678865,
+      "background_dice": 98.32473590420183,
+      "direct_dice": 89.3682858715372,
+      "alternative_dice": 79.96933406210033,
+      "three_class_macro_dice": 89.22078527927978
+    },
+    "Best Ensemble": {
+      "road_only_miou": 73.82423899647048,
+      "binary_road_dice": 91.96237835225217,
+      "background_dice": 98.34249505804061,
+      "direct_dice": 89.43213623703417,
+      "alternative_dice": 80.07010621800245,
+      "three_class_macro_dice": 89.28157917102574
+    }
+  },
+  "dataset": "650 validation images",
+  "final_test_evaluated": false
+}

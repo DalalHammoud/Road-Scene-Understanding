@@ -1,0 +1,3559 @@
+{
+  "model_checkpoint": "resnet34_augmented_best_road_iou.pth",
+  "original_validation": {
+    "background_iou": 0.9686040925588073,
+    "direct_iou": 0.8086941156968791,
+    "alternative_iou": 0.7249447053275504,
+    "road_miou": 0.7668194105122148,
+    "image_count": 50,
+    "confusion_matrix": [
+      [
+        3488108,
+        24365,
+        17436
+      ],
+      [
+        43265,
+        443948,
+        3004
+      ],
+      [
+        27996,
+        34387,
+        218291
+      ]
+    ],
+    "image_records": [
+      {
+        "index": 0,
+        "image_id": "009215e2-d6d2d61b",
+        "shard": "original_val",
+        "alternative_pixels": 11014,
+        "alternative_iou": 0.4666050381326554,
+        "alternative_brightness": 0.04196399077773094,
+        "alternative_as_direct_percent": 0.009079353550027237,
+        "incorrect_pixels_percent": 8.312406994047619
+      },
+      {
+        "index": 1,
+        "image_id": "00afa6b9-4efe0141",
+        "shard": "original_val",
+        "alternative_pixels": 14558,
+        "alternative_iou": 0.9085393698219062,
+        "alternative_brightness": 0.10563535243272781,
+        "alternative_as_direct_percent": 0.08242890506937767,
+        "incorrect_pixels_percent": 2.405366443452381
+      },
+      {
+        "index": 2,
+        "image_id": "01bfe142-6e234db0",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": 0.0,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 6.298828125
+      },
+      {
+        "index": 3,
+        "image_id": "01ef5ee9-5fb62089",
+        "shard": "original_val",
+        "alternative_pixels": 7113,
+        "alternative_iou": 0.6252889737662076,
+        "alternative_brightness": 0.6563218832015991,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 5.640811011904762
+      },
+      {
+        "index": 4,
+        "image_id": "02c26e9d-e59d7856",
+        "shard": "original_val",
+        "alternative_pixels": 14024,
+        "alternative_iou": 0.8138396857123165,
+        "alternative_brightness": 0.5728618502616882,
+        "alternative_as_direct_percent": 6.2606959498003425,
+        "incorrect_pixels_percent": 3.9341517857142856
+      },
+      {
+        "index": 5,
+        "image_id": "02d478d1-937f841f",
+        "shard": "original_val",
+        "alternative_pixels": 10009,
+        "alternative_iou": 0.0,
+        "alternative_brightness": 0.08536328375339508,
+        "alternative_as_direct_percent": 79.37855929663303,
+        "incorrect_pixels_percent": 19.084821428571427
+      },
+      {
+        "index": 6,
+        "image_id": "02d5e1be-7ec9c0bd",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": 0.0,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 3.2133556547619047
+      },
+      {
+        "index": 7,
+        "image_id": "03700615-8ffdb01d",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": 0.0,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.0707310267857142
+      },
+      {
+        "index": 8,
+        "image_id": "0373026a-6b400710",
+        "shard": "original_val",
+        "alternative_pixels": 5927,
+        "alternative_iou": 0.8725474807722493,
+        "alternative_brightness": 0.37203675508499146,
+        "alternative_as_direct_percent": 1.8727855576176817,
+        "incorrect_pixels_percent": 1.9740513392857144
+      },
+      {
+        "index": 9,
+        "image_id": "03ab1996-72301852",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.953125
+      },
+      {
+        "index": 10,
+        "image_id": "0493b187-7be8efea",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 0.975399925595238
+      },
+      {
+        "index": 11,
+        "image_id": "04a8e132-2df6a0e0",
+        "shard": "original_val",
+        "alternative_pixels": 3755,
+        "alternative_iou": 0.8154558751828377,
+        "alternative_brightness": 0.29932424426078796,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.1928013392857142
+      },
+      {
+        "index": 12,
+        "image_id": "05391f8a-f5bcb964",
+        "shard": "original_val",
+        "alternative_pixels": 10796,
+        "alternative_iou": 0.9384560969139624,
+        "alternative_brightness": 0.08161313086748123,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.146298363095238
+      },
+      {
+        "index": 13,
+        "image_id": "05d30a18-19032166",
+        "shard": "original_val",
+        "alternative_pixels": 11506,
+        "alternative_iou": 0.0,
+        "alternative_brightness": 0.10594041645526886,
+        "alternative_as_direct_percent": 95.68920563184426,
+        "incorrect_pixels_percent": 14.735630580357142
+      },
+      {
+        "index": 14,
+        "image_id": "05fa6494-2fad5381",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.805478050595238
+      },
+      {
+        "index": 15,
+        "image_id": "06337e19-dc23566a",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.1728515625
+      },
+      {
+        "index": 16,
+        "image_id": "0683345e-353c53d1",
+        "shard": "original_val",
+        "alternative_pixels": 3613,
+        "alternative_iou": 0.9183060109289618,
+        "alternative_brightness": 0.545492947101593,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 0.7556733630952381
+      },
+      {
+        "index": 17,
+        "image_id": "06d26329-d698820c",
+        "shard": "original_val",
+        "alternative_pixels": 8396,
+        "alternative_iou": 0.0020447696943607404,
+        "alternative_brightness": 0.23672281205654144,
+        "alternative_as_direct_percent": 96.2005717008099,
+        "incorrect_pixels_percent": 11.815243675595239
+      },
+      {
+        "index": 18,
+        "image_id": "073b77c8-d1906f40",
+        "shard": "original_val",
+        "alternative_pixels": 7710,
+        "alternative_iou": 0.782448377581121,
+        "alternative_brightness": 0.25921016931533813,
+        "alternative_as_direct_percent": 0.6744487678339819,
+        "incorrect_pixels_percent": 3.005254836309524
+      },
+      {
+        "index": 19,
+        "image_id": "07b81207-a3df5700",
+        "shard": "original_val",
+        "alternative_pixels": 9294,
+        "alternative_iou": 0.9262018985403695,
+        "alternative_brightness": 0.371249794960022,
+        "alternative_as_direct_percent": 0.2797503765870454,
+        "incorrect_pixels_percent": 1.3916015625
+      },
+      {
+        "index": 20,
+        "image_id": "0856b548-b7f1836f",
+        "shard": "original_val",
+        "alternative_pixels": 11194,
+        "alternative_iou": 0.9492982456140351,
+        "alternative_brightness": 0.1328602433204651,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.257905505952381
+      },
+      {
+        "index": 21,
+        "image_id": "087c75b9-aac5409a",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.4485677083333335
+      },
+      {
+        "index": 22,
+        "image_id": "088640c6-4e79f9b9",
+        "shard": "original_val",
+        "alternative_pixels": 9599,
+        "alternative_iou": 0.9198670966480993,
+        "alternative_brightness": 0.04194163903594017,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.5043712797619049
+      },
+      {
+        "index": 23,
+        "image_id": "08892113-a931622d",
+        "shard": "original_val",
+        "alternative_pixels": 5797,
+        "alternative_iou": 0.9517426273458445,
+        "alternative_brightness": 0.05355151742696762,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 0.8277529761904762
+      },
+      {
+        "index": 24,
+        "image_id": "088d61b7-a4ec6aaf",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.821568080357143
+      },
+      {
+        "index": 25,
+        "image_id": "0914efe4-1c1737e9",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 4.232933407738095
+      },
+      {
+        "index": 26,
+        "image_id": "09ab861b-a5ca8254",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.0474795386904763
+      },
+      {
+        "index": 27,
+        "image_id": "0a34cf13-82e0dce3",
+        "shard": "original_val",
+        "alternative_pixels": 14100,
+        "alternative_iou": 0.9674853965796326,
+        "alternative_brightness": 0.14374922215938568,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.4462425595238095
+      },
+      {
+        "index": 28,
+        "image_id": "0b22ff59-8165acd1",
+        "shard": "original_val",
+        "alternative_pixels": 6295,
+        "alternative_iou": 0.8495562130177515,
+        "alternative_brightness": 0.14377838373184204,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.6438802083333333
+      },
+      {
+        "index": 29,
+        "image_id": "0bdf6421-f3bb4d89",
+        "shard": "original_val",
+        "alternative_pixels": 6903,
+        "alternative_iou": 0.1767969424238688,
+        "alternative_brightness": 0.1373467743396759,
+        "alternative_as_direct_percent": 8.271765898884542,
+        "incorrect_pixels_percent": 8.154296875
+      },
+      {
+        "index": 30,
+        "image_id": "0c3407af-25f7b68a",
+        "shard": "original_val",
+        "alternative_pixels": 19975,
+        "alternative_iou": 0.8977133623855457,
+        "alternative_brightness": 0.42857879400253296,
+        "alternative_as_direct_percent": 0.15519399249061328,
+        "incorrect_pixels_percent": 3.0610584077380953
+      },
+      {
+        "index": 31,
+        "image_id": "0dfe4bc6-7c2b7a85",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 5.2606491815476195
+      },
+      {
+        "index": 32,
+        "image_id": "0ead45b1-17291835",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 0.0
+      },
+      {
+        "index": 33,
+        "image_id": "0eb82d73-a107d78c",
+        "shard": "original_val",
+        "alternative_pixels": 6266,
+        "alternative_iou": 0.04512836868123107,
+        "alternative_brightness": 0.17681340873241425,
+        "alternative_as_direct_percent": 90.20108522183212,
+        "incorrect_pixels_percent": 8.834402901785714
+      },
+      {
+        "index": 34,
+        "image_id": "0f11e283-d7a8b97f",
+        "shard": "original_val",
+        "alternative_pixels": 5799,
+        "alternative_iou": 0.8878225298930145,
+        "alternative_brightness": 0.4233953654766083,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 0.828915550595238
+      },
+      {
+        "index": 35,
+        "image_id": "0f1892c7-6da5a6cb",
+        "shard": "original_val",
+        "alternative_pixels": 9174,
+        "alternative_iou": 0.8833220273282295,
+        "alternative_brightness": 0.15944543480873108,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.9473121279761905
+      },
+      {
+        "index": 36,
+        "image_id": "0fca1a6c-2239dfe0",
+        "shard": "original_val",
+        "alternative_pixels": 9245,
+        "alternative_iou": 0.8915338439246533,
+        "alternative_brightness": 0.5470112562179565,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 3.337751116071429
+      },
+      {
+        "index": 37,
+        "image_id": "107bc4d0-a430526f",
+        "shard": "original_val",
+        "alternative_pixels": 12067,
+        "alternative_iou": 0.9320159388468732,
+        "alternative_brightness": 0.4828989803791046,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 0.9719122023809524
+      },
+      {
+        "index": 38,
+        "image_id": "10a99d63-6b137451",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 4.306175595238095
+      },
+      {
+        "index": 39,
+        "image_id": "10c13e86-e98c7d46",
+        "shard": "original_val",
+        "alternative_pixels": 18909,
+        "alternative_iou": 0.8964598209795837,
+        "alternative_brightness": 0.0808185487985611,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.9610770089285716
+      },
+      {
+        "index": 40,
+        "image_id": "10ced427-af655277",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 7.154482886904762
+      },
+      {
+        "index": 41,
+        "image_id": "11b47a8a-24a77ef8",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.112397693452381
+      },
+      {
+        "index": 42,
+        "image_id": "12459369-f53365ba",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.034505208333333
+      },
+      {
+        "index": 43,
+        "image_id": "12682475-ca256fbc",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 0.7359095982142857
+      },
+      {
+        "index": 44,
+        "image_id": "12c86870-0709a59d",
+        "shard": "original_val",
+        "alternative_pixels": 9918,
+        "alternative_iou": 0.7227703984819734,
+        "alternative_brightness": 0.5940360426902771,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 4.160853794642857
+      },
+      {
+        "index": 45,
+        "image_id": "1314451a-c985e0fd",
+        "shard": "original_val",
+        "alternative_pixels": 9310,
+        "alternative_iou": 0.8061169928349909,
+        "alternative_brightness": 0.36062923073768616,
+        "alternative_as_direct_percent": 0.22556390977443608,
+        "incorrect_pixels_percent": 2.449544270833333
+      },
+      {
+        "index": 46,
+        "image_id": "13288932-6c2af1b1",
+        "shard": "original_val",
+        "alternative_pixels": 1172,
+        "alternative_iou": 0.5780866721177432,
+        "alternative_brightness": 0.6335394978523254,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.1288597470238095
+      },
+      {
+        "index": 47,
+        "image_id": "1404fa63-e46ab039",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": 0.0,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.351888020833333
+      },
+      {
+        "index": 48,
+        "image_id": "141285d5-4c3e4c1c",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.878720238095238
+      },
+      {
+        "index": 49,
+        "image_id": "143da8e5-7d779154",
+        "shard": "original_val",
+        "alternative_pixels": 7236,
+        "alternative_iou": 0.8204731898704078,
+        "alternative_brightness": 0.13327641785144806,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.1275111607142856
+      }
+    ]
+  },
+  "additional_validation": {
+    "background_iou": 0.9658123168117793,
+    "direct_iou": 0.8173883782241957,
+    "alternative_iou": 0.7124168420078386,
+    "road_miou": 0.7649026101160172,
+    "image_count": 300,
+    "confusion_matrix": [
+      [
+        20954519,
+        276938,
+        123804
+      ],
+      [
+        236116,
+        2997458,
+        63661
+      ],
+      [
+        104887,
+        92943,
+        954474
+      ]
+    ],
+    "image_records": [
+      {
+        "index": 0,
+        "image_id": "28c472d9-9b6eb8c3",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 0.9695870535714286
+      },
+      {
+        "index": 1,
+        "image_id": "47811fab-b0059f83",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.9147600446428572
+      },
+      {
+        "index": 2,
+        "image_id": "41b83f10-0b2476e5",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.685546875
+      },
+      {
+        "index": 3,
+        "image_id": "5ea36eb1-2ea08575",
+        "shard": "original_val",
+        "alternative_pixels": 17148,
+        "alternative_iou": 0.8550127730566707,
+        "alternative_brightness": 0.2775843143463135,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 3.600492931547619
+      },
+      {
+        "index": 4,
+        "image_id": "570d2fa7-13a5ef52",
+        "shard": "original_val",
+        "alternative_pixels": 444,
+        "alternative_iou": 0.0,
+        "alternative_brightness": 0.5397745966911316,
+        "alternative_as_direct_percent": 80.4054054054054,
+        "incorrect_pixels_percent": 1.1928013392857142
+      },
+      {
+        "index": 5,
+        "image_id": "3d71b60a-e4bc9c06",
+        "shard": "original_val",
+        "alternative_pixels": 5050,
+        "alternative_iou": 0.8916779301023363,
+        "alternative_brightness": 0.06388430297374725,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.0463169642857142
+      },
+      {
+        "index": 6,
+        "image_id": "4662a688-c1342666",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.4822823660714286
+      },
+      {
+        "index": 7,
+        "image_id": "3b9ac10d-8fd2c815",
+        "shard": "original_val",
+        "alternative_pixels": 11818,
+        "alternative_iou": 0.5689261233815689,
+        "alternative_brightness": 0.11069614440202713,
+        "alternative_as_direct_percent": 17.10103232357421,
+        "incorrect_pixels_percent": 7.684616815476191
+      },
+      {
+        "index": 8,
+        "image_id": "4fac42d1-f01cb54a",
+        "shard": "original_val",
+        "alternative_pixels": 13112,
+        "alternative_iou": 0.5919669669669669,
+        "alternative_brightness": 0.4328491985797882,
+        "alternative_as_direct_percent": 2.4328859060402683,
+        "incorrect_pixels_percent": 7.218424479166667
+      },
+      {
+        "index": 9,
+        "image_id": "52c9126e-bca29cb8",
+        "shard": "original_val",
+        "alternative_pixels": 10805,
+        "alternative_iou": 0.3568596968519238,
+        "alternative_brightness": 0.1385781466960907,
+        "alternative_as_direct_percent": 25.978713558537713,
+        "incorrect_pixels_percent": 16.206287202380953
+      },
+      {
+        "index": 10,
+        "image_id": "4482a0cc-9660d7cf",
+        "shard": "original_val",
+        "alternative_pixels": 1458,
+        "alternative_iou": 0.0009402914903620122,
+        "alternative_brightness": 0.4675751030445099,
+        "alternative_as_direct_percent": 91.42661179698217,
+        "incorrect_pixels_percent": 3.7876674107142856
+      },
+      {
+        "index": 11,
+        "image_id": "4be6c79f-2b4ad573",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.3381231398809523
+      },
+      {
+        "index": 12,
+        "image_id": "35ab4051-1eb410c1",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": 0.0,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 10.436430431547619
+      },
+      {
+        "index": 13,
+        "image_id": "56238ddd-d35f5a4b",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": 0.0,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 4.437546502976191
+      },
+      {
+        "index": 14,
+        "image_id": "4dfd44b3-e9b3e379",
+        "shard": "original_val",
+        "alternative_pixels": 3481,
+        "alternative_iou": 0.0,
+        "alternative_brightness": 0.07976719737052917,
+        "alternative_as_direct_percent": 16.23096811261132,
+        "incorrect_pixels_percent": 5.989583333333334
+      },
+      {
+        "index": 15,
+        "image_id": "527f03fc-87d38b41",
+        "shard": "original_val",
+        "alternative_pixels": 8607,
+        "alternative_iou": 0.9258383974791807,
+        "alternative_brightness": 0.14858809113502502,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.0684058779761905
+      },
+      {
+        "index": 16,
+        "image_id": "32cb8c9f-c49395ea",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 6.293015252976191
+      },
+      {
+        "index": 17,
+        "image_id": "3e5ff538-e45df608",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.4915829613095237
+      },
+      {
+        "index": 18,
+        "image_id": "52799e9e-8c8673f3",
+        "shard": "original_val",
+        "alternative_pixels": 13359,
+        "alternative_iou": 0.8337255478746874,
+        "alternative_brightness": 0.3921493887901306,
+        "alternative_as_direct_percent": 0.007485590238790329,
+        "incorrect_pixels_percent": 3.3098493303571432
+      },
+      {
+        "index": 19,
+        "image_id": "310af181-3fa0e93b",
+        "shard": "original_val",
+        "alternative_pixels": 3441,
+        "alternative_iou": 0.0,
+        "alternative_brightness": 0.7383744716644287,
+        "alternative_as_direct_percent": 36.06509735541994,
+        "incorrect_pixels_percent": 6.826636904761904
+      },
+      {
+        "index": 20,
+        "image_id": "5177b749-af7d199e",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": 0.0,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 11.697823660714286
+      },
+      {
+        "index": 21,
+        "image_id": "42197106-9a5d7df1",
+        "shard": "original_val",
+        "alternative_pixels": 13948,
+        "alternative_iou": 0.8472620681052763,
+        "alternative_brightness": 0.3668249249458313,
+        "alternative_as_direct_percent": 0.7743045597935188,
+        "incorrect_pixels_percent": 3.2389322916666665
+      },
+      {
+        "index": 22,
+        "image_id": "41c573c3-c09232b9",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 0.0
+      },
+      {
+        "index": 23,
+        "image_id": "29959e83-a75b18f8",
+        "shard": "original_val",
+        "alternative_pixels": 8948,
+        "alternative_iou": 0.9270507201001879,
+        "alternative_brightness": 0.35786476731300354,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.5671502976190477
+      },
+      {
+        "index": 24,
+        "image_id": "5afedacd-0c1812c2",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 6.959170386904762
+      },
+      {
+        "index": 25,
+        "image_id": "5ab679fe-93503414",
+        "shard": "original_val",
+        "alternative_pixels": 10826,
+        "alternative_iou": 0.8388593025253392,
+        "alternative_brightness": 0.44327062368392944,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.8111049107142856
+      },
+      {
+        "index": 26,
+        "image_id": "58c77712-74d05e2e",
+        "shard": "original_val",
+        "alternative_pixels": 7520,
+        "alternative_iou": 0.8995891735137748,
+        "alternative_brightness": 0.5202741026878357,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.3916015625
+      },
+      {
+        "index": 27,
+        "image_id": "37f51009-f2c5a4a5",
+        "shard": "original_val",
+        "alternative_pixels": 10073,
+        "alternative_iou": 0.945948531522051,
+        "alternative_brightness": 0.0948672741651535,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.0637555803571428
+      },
+      {
+        "index": 28,
+        "image_id": "529762d9-240c2be2",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.4927455357142858
+      },
+      {
+        "index": 29,
+        "image_id": "5de7f4c3-bb2da907",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 0.8998325892857142
+      },
+      {
+        "index": 30,
+        "image_id": "2821e9df-a98eabbb",
+        "shard": "original_val",
+        "alternative_pixels": 13908,
+        "alternative_iou": 0.8723246235905746,
+        "alternative_brightness": 0.22303229570388794,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.406529017857143
+      },
+      {
+        "index": 31,
+        "image_id": "5250cae5-a9dd933f",
+        "shard": "original_val",
+        "alternative_pixels": 6445,
+        "alternative_iou": 0.9388880379843774,
+        "alternative_brightness": 0.22160407900810242,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 3.7458147321428568
+      },
+      {
+        "index": 32,
+        "image_id": "4e15edbf-9e0aff6e",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.1986142113095237
+      },
+      {
+        "index": 33,
+        "image_id": "47406510-0f63ac41",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 0.2453031994047619
+      },
+      {
+        "index": 34,
+        "image_id": "45578511-13d3a2de",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.6217912946428572
+      },
+      {
+        "index": 35,
+        "image_id": "4f58b7db-1e618456",
+        "shard": "original_val",
+        "alternative_pixels": 10293,
+        "alternative_iou": 0.9654680365296804,
+        "alternative_brightness": 0.11193741858005524,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 0.6894066220238095
+      },
+      {
+        "index": 36,
+        "image_id": "4eb84057-ffe89417",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": 0.0,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.3856026785714284
+      },
+      {
+        "index": 37,
+        "image_id": "4eac556d-b50b9f54",
+        "shard": "original_val",
+        "alternative_pixels": 6347,
+        "alternative_iou": 0.8100064143681848,
+        "alternative_brightness": 0.4236595034599304,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 5.897739955357143
+      },
+      {
+        "index": 38,
+        "image_id": "5130ac4f-21fd9c36",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.769438244047619
+      },
+      {
+        "index": 39,
+        "image_id": "4bbb77fe-a7572b29",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": 0.0,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 0.6882440476190476
+      },
+      {
+        "index": 40,
+        "image_id": "2d31065f-de478cdf",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 3.315662202380952
+      },
+      {
+        "index": 41,
+        "image_id": "45c976d5-56cb9bbb",
+        "shard": "original_val",
+        "alternative_pixels": 11475,
+        "alternative_iou": 0.8932054616384916,
+        "alternative_brightness": 0.11026226729154587,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.5276227678571428
+      },
+      {
+        "index": 42,
+        "image_id": "5cfa08aa-b68844d7",
+        "shard": "original_val",
+        "alternative_pixels": 14019,
+        "alternative_iou": 0.9083061446438282,
+        "alternative_brightness": 0.11373911798000336,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.3681640625
+      },
+      {
+        "index": 43,
+        "image_id": "364b9828-c29981ae",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": 0.0,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.5357607886904763
+      },
+      {
+        "index": 44,
+        "image_id": "5944da89-b437a8bf",
+        "shard": "original_val",
+        "alternative_pixels": 4755,
+        "alternative_iou": 0.7389262795429644,
+        "alternative_brightness": 0.38113415241241455,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.9506138392857144
+      },
+      {
+        "index": 45,
+        "image_id": "5b86c8ea-f982c987",
+        "shard": "original_val",
+        "alternative_pixels": 6772,
+        "alternative_iou": 0.9308435103663731,
+        "alternative_brightness": 0.3387834131717682,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.2765066964285714
+      },
+      {
+        "index": 46,
+        "image_id": "431ed61f-62ff71c6",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.3823009672619049
+      },
+      {
+        "index": 47,
+        "image_id": "542d9006-5e72b2ea",
+        "shard": "original_val",
+        "alternative_pixels": 5406,
+        "alternative_iou": 0.7260588657573582,
+        "alternative_brightness": 0.07867048680782318,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.553013392857143
+      },
+      {
+        "index": 48,
+        "image_id": "5835c3b1-8a792cef",
+        "shard": "original_val",
+        "alternative_pixels": 4803,
+        "alternative_iou": 0.8696883852691218,
+        "alternative_brightness": 0.11544761061668396,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.3846261160714286
+      },
+      {
+        "index": 49,
+        "image_id": "427bd442-d9491090",
+        "shard": "original_val",
+        "alternative_pixels": 6892,
+        "alternative_iou": 0.7447782546494993,
+        "alternative_brightness": 0.2653033435344696,
+        "alternative_as_direct_percent": 17.222867092280904,
+        "incorrect_pixels_percent": 3.633045014880952
+      },
+      {
+        "index": 50,
+        "image_id": "46c026a2-fc21c4d2",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": 0.0,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 5.266462053571429
+      },
+      {
+        "index": 51,
+        "image_id": "6293d2da-6c3c04e1",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.186802455357143
+      },
+      {
+        "index": 52,
+        "image_id": "5aa9afdf-a92d307d",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 0.6394159226190476
+      },
+      {
+        "index": 53,
+        "image_id": "32539b10-cdfb7ebf",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.476469494047619
+      },
+      {
+        "index": 54,
+        "image_id": "341e1634-69370a05",
+        "shard": "original_val",
+        "alternative_pixels": 19235,
+        "alternative_iou": 0.9331120755680368,
+        "alternative_brightness": 0.05601391941308975,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 3.193591889880952
+      },
+      {
+        "index": 55,
+        "image_id": "2ad1aa4b-6f70ba50",
+        "shard": "original_val",
+        "alternative_pixels": 10344,
+        "alternative_iou": 0.8951135712922313,
+        "alternative_brightness": 0.5946084260940552,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.720610119047619
+      },
+      {
+        "index": 56,
+        "image_id": "45a5fbad-903fbd5c",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.0498046875
+      },
+      {
+        "index": 57,
+        "image_id": "41f4b87c-3a17da1e",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 4.9676804315476195
+      },
+      {
+        "index": 58,
+        "image_id": "5ed9ce9c-c88de7d8",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.3857886904761905
+      },
+      {
+        "index": 59,
+        "image_id": "3b17a0f4-18ce0375",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 3.2319568452380953
+      },
+      {
+        "index": 60,
+        "image_id": "5432f7e3-3c308bb4",
+        "shard": "original_val",
+        "alternative_pixels": 9331,
+        "alternative_iou": 0.7292467948717949,
+        "alternative_brightness": 0.2584415078163147,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 4.717726934523809
+      },
+      {
+        "index": 61,
+        "image_id": "3d686c2e-79d080a3",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": 0.0,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.6206287202380951
+      },
+      {
+        "index": 62,
+        "image_id": "2e02cb78-9346628a",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 6.830124627976191
+      },
+      {
+        "index": 63,
+        "image_id": "55496a29-f2cbfccb",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.6148158482142856
+      },
+      {
+        "index": 64,
+        "image_id": "4c48747c-4bcad08e",
+        "shard": "original_val",
+        "alternative_pixels": 6255,
+        "alternative_iou": 0.8335834129041059,
+        "alternative_brightness": 0.1423758864402771,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.854306175595238
+      },
+      {
+        "index": 65,
+        "image_id": "399974c0-86f992d5",
+        "shard": "original_val",
+        "alternative_pixels": 8329,
+        "alternative_iou": 0.620336669699727,
+        "alternative_brightness": 0.40625113248825073,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 6.097702752976191
+      },
+      {
+        "index": 66,
+        "image_id": "61e598db-2c867544",
+        "shard": "original_val",
+        "alternative_pixels": 5561,
+        "alternative_iou": 0.6389735176939302,
+        "alternative_brightness": 0.6417855620384216,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 5.172293526785714
+      },
+      {
+        "index": 67,
+        "image_id": "2b0e3b93-4ff262b7",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.414853050595238
+      },
+      {
+        "index": 68,
+        "image_id": "4a971f0c-f636e9b9",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.146298363095238
+      },
+      {
+        "index": 69,
+        "image_id": "3676a637-8cfb29c0",
+        "shard": "original_val",
+        "alternative_pixels": 7859,
+        "alternative_iou": 0.0,
+        "alternative_brightness": 0.059010185301303864,
+        "alternative_as_direct_percent": 70.70874157017433,
+        "incorrect_pixels_percent": 9.211077008928571
+      },
+      {
+        "index": 70,
+        "image_id": "5f1006e5-47c8e024",
+        "shard": "original_val",
+        "alternative_pixels": 6766,
+        "alternative_iou": 0.9080058224163028,
+        "alternative_brightness": 0.15099769830703735,
+        "alternative_as_direct_percent": 0.7242092817026308,
+        "incorrect_pixels_percent": 1.2648809523809523
+      },
+      {
+        "index": 71,
+        "image_id": "5a383c9e-92c5a843",
+        "shard": "original_val",
+        "alternative_pixels": 4118,
+        "alternative_iou": 0.9265709578724406,
+        "alternative_brightness": 0.7347633242607117,
+        "alternative_as_direct_percent": 0.09713453132588636,
+        "incorrect_pixels_percent": 0.7847377232142858
+      },
+      {
+        "index": 72,
+        "image_id": "3a3a571c-133c3823",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.5437127976190474
+      },
+      {
+        "index": 73,
+        "image_id": "31c69d2b-b472321a",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": 0.0,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 6.1151413690476195
+      },
+      {
+        "index": 74,
+        "image_id": "2918fa70-e102a693",
+        "shard": "original_val",
+        "alternative_pixels": 4363,
+        "alternative_iou": 0.8660492432798735,
+        "alternative_brightness": 0.26608338952064514,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.5764508928571428
+      },
+      {
+        "index": 75,
+        "image_id": "56070b32-c46db6a2",
+        "shard": "original_val",
+        "alternative_pixels": 9578,
+        "alternative_iou": 0.0,
+        "alternative_brightness": 0.5095329284667969,
+        "alternative_as_direct_percent": 95.92816871998329,
+        "incorrect_pixels_percent": 17.310732886904763
+      },
+      {
+        "index": 76,
+        "image_id": "5b4a8f75-53ec36da",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 4.929315476190476
+      },
+      {
+        "index": 77,
+        "image_id": "494cd7c0-934e9597",
+        "shard": "original_val",
+        "alternative_pixels": 4453,
+        "alternative_iou": 0.8914214670534604,
+        "alternative_brightness": 0.36116573214530945,
+        "alternative_as_direct_percent": 0.022456770716370984,
+        "incorrect_pixels_percent": 2.6169549851190474
+      },
+      {
+        "index": 78,
+        "image_id": "3c65d2b4-971e2255",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.779901413690476
+      },
+      {
+        "index": 79,
+        "image_id": "39f0c0e4-bbdbdeb9",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.6020275297619049
+      },
+      {
+        "index": 80,
+        "image_id": "3eec8bf2-caba7f7c",
+        "shard": "original_val",
+        "alternative_pixels": 14205,
+        "alternative_iou": 0.8732102234711628,
+        "alternative_brightness": 0.12945178151130676,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.3286365327380953
+      },
+      {
+        "index": 81,
+        "image_id": "606d46c9-7da67e93",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.6636439732142856
+      },
+      {
+        "index": 82,
+        "image_id": "6037c2ed-181f8a66",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.0300409226190477
+      },
+      {
+        "index": 83,
+        "image_id": "2d0864e0-33aada7f",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": 0.0,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.9738653273809526
+      },
+      {
+        "index": 84,
+        "image_id": "48814754-fd974cd2",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.0033017113095237
+      },
+      {
+        "index": 85,
+        "image_id": "322452f4-c0f6a937",
+        "shard": "original_val",
+        "alternative_pixels": 10473,
+        "alternative_iou": 0.923881144534116,
+        "alternative_brightness": 0.23193389177322388,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.1683872767857142
+      },
+      {
+        "index": 86,
+        "image_id": "4c0dee56-c311cb85",
+        "shard": "original_val",
+        "alternative_pixels": 6545,
+        "alternative_iou": 0.46695970695970695,
+        "alternative_brightness": 0.558779239654541,
+        "alternative_as_direct_percent": 0.5653170359052712,
+        "incorrect_pixels_percent": 9.554036458333332
+      },
+      {
+        "index": 87,
+        "image_id": "32deaadb-00125e43",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.4937220982142856
+      },
+      {
+        "index": 88,
+        "image_id": "51cbbdc0-0a24f95f",
+        "shard": "original_val",
+        "alternative_pixels": 7286,
+        "alternative_iou": 0.6975019090214901,
+        "alternative_brightness": 0.1291632056236267,
+        "alternative_as_direct_percent": 3.788086741696404,
+        "incorrect_pixels_percent": 5.142066592261905
+      },
+      {
+        "index": 89,
+        "image_id": "55509923-204f1832",
+        "shard": "original_val",
+        "alternative_pixels": 9944,
+        "alternative_iou": 0.9077259336691058,
+        "alternative_brightness": 0.4534555673599243,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.6996837797619049
+      },
+      {
+        "index": 90,
+        "image_id": "4dea1c07-40cffd5e",
+        "shard": "original_val",
+        "alternative_pixels": 10597,
+        "alternative_iou": 0.9531003800166836,
+        "alternative_brightness": 0.33168938755989075,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 0.940522693452381
+      },
+      {
+        "index": 91,
+        "image_id": "5050a2ca-9c083e1a",
+        "shard": "original_val",
+        "alternative_pixels": 11415,
+        "alternative_iou": 0.791609667122663,
+        "alternative_brightness": 0.09074462950229645,
+        "alternative_as_direct_percent": 0.10512483574244415,
+        "incorrect_pixels_percent": 4.025995163690476
+      },
+      {
+        "index": 92,
+        "image_id": "5194b3c5-657d6edd",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 9.122721354166668
+      },
+      {
+        "index": 93,
+        "image_id": "44ef3a83-58c1e5a2",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": 0.0,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 5.281575520833334
+      },
+      {
+        "index": 94,
+        "image_id": "371ccc7d-0aff493c",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 3.886486235119048
+      },
+      {
+        "index": 95,
+        "image_id": "5e05a518-a915c486",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 3.937639508928571
+      },
+      {
+        "index": 96,
+        "image_id": "4096a71c-7dd395ab",
+        "shard": "original_val",
+        "alternative_pixels": 10996,
+        "alternative_iou": 0.875766602418083,
+        "alternative_brightness": 0.34544703364372253,
+        "alternative_as_direct_percent": 0.336485994907239,
+        "incorrect_pixels_percent": 3.1354631696428568
+      },
+      {
+        "index": 97,
+        "image_id": "5296af04-cf31007c",
+        "shard": "original_val",
+        "alternative_pixels": 7574,
+        "alternative_iou": 0.8964437766090658,
+        "alternative_brightness": 0.10060002654790878,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.452055431547619
+      },
+      {
+        "index": 98,
+        "image_id": "33fbca34-1f18826d",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 3.065708705357143
+      },
+      {
+        "index": 99,
+        "image_id": "4254b062-a019ccd0",
+        "shard": "original_val",
+        "alternative_pixels": 9633,
+        "alternative_iou": 0.0,
+        "alternative_brightness": 0.26879703998565674,
+        "alternative_as_direct_percent": 90.59483027094363,
+        "incorrect_pixels_percent": 11.96870349702381
+      },
+      {
+        "index": 100,
+        "image_id": "5ff99bb6-667c52d9",
+        "shard": "original_val",
+        "alternative_pixels": 9178,
+        "alternative_iou": 0.8058343789209536,
+        "alternative_brightness": 0.09675619006156921,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.158900669642857
+      },
+      {
+        "index": 101,
+        "image_id": "5faac982-d3593957",
+        "shard": "original_val",
+        "alternative_pixels": 9565,
+        "alternative_iou": 0.8329199963258933,
+        "alternative_brightness": 0.08055242151021957,
+        "alternative_as_direct_percent": 0.7527443805541035,
+        "incorrect_pixels_percent": 3.1191871279761902
+      },
+      {
+        "index": 102,
+        "image_id": "41cc0108-aec78b26",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 3.4912109375
+      },
+      {
+        "index": 103,
+        "image_id": "59eaccd9-659fc1a8",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.880859375
+      },
+      {
+        "index": 104,
+        "image_id": "316fc6f3-fa31acf1",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 4.486374627976191
+      },
+      {
+        "index": 105,
+        "image_id": "282f55fa-655317bf",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 0.22437686011904762
+      },
+      {
+        "index": 106,
+        "image_id": "4a419a05-34d1473a",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": 0.0,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 7.991536458333333
+      },
+      {
+        "index": 107,
+        "image_id": "2c90dfd5-140baca2",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.1902901785714284
+      },
+      {
+        "index": 108,
+        "image_id": "2e40dcb9-6c47cec9",
+        "shard": "original_val",
+        "alternative_pixels": 8330,
+        "alternative_iou": 0.8239130434782609,
+        "alternative_brightness": 0.22756995260715485,
+        "alternative_as_direct_percent": 2.1848739495798317,
+        "incorrect_pixels_percent": 2.8122674851190474
+      },
+      {
+        "index": 109,
+        "image_id": "3d38ec06-5a60fdbf",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 3.5365513392857144
+      },
+      {
+        "index": 110,
+        "image_id": "50a73a8f-f1bdaa97",
+        "shard": "original_val",
+        "alternative_pixels": 3132,
+        "alternative_iou": 0.9068702290076336,
+        "alternative_brightness": 0.2125808149576187,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.6206287202380951
+      },
+      {
+        "index": 111,
+        "image_id": "5ef35655-862feafe",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 0.7800874255952381
+      },
+      {
+        "index": 112,
+        "image_id": "3f11ef2f-4fe76b64",
+        "shard": "original_val",
+        "alternative_pixels": 1199,
+        "alternative_iou": 0.7646662171274443,
+        "alternative_brightness": 0.3614049553871155,
+        "alternative_as_direct_percent": 2.1684737281067554,
+        "incorrect_pixels_percent": 3.2807849702380953
+      },
+      {
+        "index": 113,
+        "image_id": "54884cd4-52719577",
+        "shard": "original_val",
+        "alternative_pixels": 3662,
+        "alternative_iou": 0.6841263494602159,
+        "alternative_brightness": 0.08351696282625198,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.344912574404762
+      },
+      {
+        "index": 114,
+        "image_id": "53d82b1f-2c2bfff8",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 4.507300967261905
+      },
+      {
+        "index": 115,
+        "image_id": "33d5507a-8bb17e6d",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": 0.0,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 0.4196893601190476
+      },
+      {
+        "index": 116,
+        "image_id": "616c6563-1c09ef58",
+        "shard": "original_val",
+        "alternative_pixels": 3957,
+        "alternative_iou": 0.3423009969931951,
+        "alternative_brightness": 0.23326291143894196,
+        "alternative_as_direct_percent": 40.88956280010109,
+        "incorrect_pixels_percent": 5.002557663690476
+      },
+      {
+        "index": 117,
+        "image_id": "4b24795c-b8d6ae63",
+        "shard": "original_val",
+        "alternative_pixels": 11488,
+        "alternative_iou": 0.8723404255319149,
+        "alternative_brightness": 0.6385060548782349,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 3.1354631696428568
+      },
+      {
+        "index": 118,
+        "image_id": "4711d80b-654407d8",
+        "shard": "original_val",
+        "alternative_pixels": 7088,
+        "alternative_iou": 0.48413240894443904,
+        "alternative_brightness": 0.05911298096179962,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 6.410435267857142
+      },
+      {
+        "index": 119,
+        "image_id": "3ed89892-592c340b",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.3834635416666665
+      },
+      {
+        "index": 120,
+        "image_id": "35d7bd69-4f982a6e",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": 0.0,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 13.203357514880953
+      },
+      {
+        "index": 121,
+        "image_id": "3aeec163-564f3fbf",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.427641369047619
+      },
+      {
+        "index": 122,
+        "image_id": "2d381906-41d67a2e",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.1323474702380951
+      },
+      {
+        "index": 123,
+        "image_id": "33a093ec-1e240f9f",
+        "shard": "original_val",
+        "alternative_pixels": 2521,
+        "alternative_iou": 0.036053882725832015,
+        "alternative_brightness": 0.33079442381858826,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 3.0831473214285716
+      },
+      {
+        "index": 124,
+        "image_id": "2954b457-0e800fa3",
+        "shard": "original_val",
+        "alternative_pixels": 1976,
+        "alternative_iou": 0.7336792044963251,
+        "alternative_brightness": 0.42348340153694153,
+        "alternative_as_direct_percent": 6.174089068825911,
+        "incorrect_pixels_percent": 1.1509486607142858
+      },
+      {
+        "index": 125,
+        "image_id": "4a0d7416-609494af",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.2369791666666665
+      },
+      {
+        "index": 126,
+        "image_id": "4a2d58c5-023f87e1",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.370489211309524
+      },
+      {
+        "index": 127,
+        "image_id": "6295d550-46cd0e0a",
+        "shard": "original_val",
+        "alternative_pixels": 1295,
+        "alternative_iou": 0.7436600411240576,
+        "alternative_brightness": 0.37315380573272705,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 0.7859002976190476
+      },
+      {
+        "index": 128,
+        "image_id": "2af58da3-c04e01b3",
+        "shard": "original_val",
+        "alternative_pixels": 5315,
+        "alternative_iou": 0.7991088005941329,
+        "alternative_brightness": 0.2808089256286621,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.5543619791666665
+      },
+      {
+        "index": 129,
+        "image_id": "3a13f98f-539228c1",
+        "shard": "original_val",
+        "alternative_pixels": 9304,
+        "alternative_iou": 0.9246112929623568,
+        "alternative_brightness": 0.3491019010543823,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.598539806547619
+      },
+      {
+        "index": 130,
+        "image_id": "529762d9-d289f3c6",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.1089099702380953
+      },
+      {
+        "index": 131,
+        "image_id": "50cb34ee-6e16e753",
+        "shard": "original_val",
+        "alternative_pixels": 10779,
+        "alternative_iou": 0.8885843133787249,
+        "alternative_brightness": 0.3488686978816986,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.429780505952381
+      },
+      {
+        "index": 132,
+        "image_id": "3c2c2bd9-6ceef304",
+        "shard": "original_val",
+        "alternative_pixels": 6305,
+        "alternative_iou": 0.9641856119588913,
+        "alternative_brightness": 0.40341880917549133,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 0.963774181547619
+      },
+      {
+        "index": 133,
+        "image_id": "5dc66059-52bfaff7",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.6915457589285716
+      },
+      {
+        "index": 134,
+        "image_id": "5981fad8-afa87032",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.0637555803571428
+      },
+      {
+        "index": 135,
+        "image_id": "30e26668-cc8e6b97",
+        "shard": "original_val",
+        "alternative_pixels": 2014,
+        "alternative_iou": 0.0,
+        "alternative_brightness": 0.23236966133117676,
+        "alternative_as_direct_percent": 0.24826216484607747,
+        "incorrect_pixels_percent": 2.7099609375
+      },
+      {
+        "index": 136,
+        "image_id": "49e4aa79-2aa003e2",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.663457961309524
+      },
+      {
+        "index": 137,
+        "image_id": "2966830f-19d6521b",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.6088169642857144
+      },
+      {
+        "index": 138,
+        "image_id": "31b7487a-a01d6351",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 19.278971354166664
+      },
+      {
+        "index": 139,
+        "image_id": "3135a355-3adfcb47",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.2032645089285714
+      },
+      {
+        "index": 140,
+        "image_id": "328a2d8a-806ebec4",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": 0.0,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 3.4214564732142856
+      },
+      {
+        "index": 141,
+        "image_id": "61c0de9c-b99452c4",
+        "shard": "original_val",
+        "alternative_pixels": 10308,
+        "alternative_iou": 0.801656827270996,
+        "alternative_brightness": 0.18808767199516296,
+        "alternative_as_direct_percent": 0.019402405898331393,
+        "incorrect_pixels_percent": 4.403831845238095
+      },
+      {
+        "index": 142,
+        "image_id": "52ea375f-2b3f09d4",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 6.398809523809524
+      },
+      {
+        "index": 143,
+        "image_id": "4bd08f84-890599c5",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.490234375
+      },
+      {
+        "index": 144,
+        "image_id": "3c96951d-933e41b3",
+        "shard": "original_val",
+        "alternative_pixels": 14970,
+        "alternative_iou": 0.9027278079413881,
+        "alternative_brightness": 0.1275460571050644,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.415829613095238
+      },
+      {
+        "index": 145,
+        "image_id": "478cd859-a8dd9fe6",
+        "shard": "original_val",
+        "alternative_pixels": 13912,
+        "alternative_iou": 0.3566958698372966,
+        "alternative_brightness": 0.10477858781814575,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 12.496512276785714
+      },
+      {
+        "index": 146,
+        "image_id": "616fba62-881550ba",
+        "shard": "original_val",
+        "alternative_pixels": 8348,
+        "alternative_iou": 0.8410032213529682,
+        "alternative_brightness": 0.37371936440467834,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.5390625
+      },
+      {
+        "index": 147,
+        "image_id": "2f9a2442-aa18b5f0",
+        "shard": "original_val",
+        "alternative_pixels": 5190,
+        "alternative_iou": 0.8531759228466911,
+        "alternative_brightness": 0.04957343637943268,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.931036086309524
+      },
+      {
+        "index": 148,
+        "image_id": "497a29ed-31758b15",
+        "shard": "original_val",
+        "alternative_pixels": 13608,
+        "alternative_iou": 0.00024280095177973098,
+        "alternative_brightness": 0.037588827311992645,
+        "alternative_as_direct_percent": 98.50088183421516,
+        "incorrect_pixels_percent": 25.574311755952383
+      },
+      {
+        "index": 149,
+        "image_id": "29dac8e2-e5573169",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 3.211030505952381
+      },
+      {
+        "index": 150,
+        "image_id": "44dd2cdd-9f4e13fe",
+        "shard": "original_val",
+        "alternative_pixels": 6705,
+        "alternative_iou": 0.9281991893456861,
+        "alternative_brightness": 0.10296343266963959,
+        "alternative_as_direct_percent": 0.44742729306487694,
+        "incorrect_pixels_percent": 2.5088355654761902
+      },
+      {
+        "index": 151,
+        "image_id": "5250cae5-289702e0",
+        "shard": "original_val",
+        "alternative_pixels": 13804,
+        "alternative_iou": 0.9168101370429034,
+        "alternative_brightness": 0.543272078037262,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.2216796875
+      },
+      {
+        "index": 152,
+        "image_id": "444a7892-987d4e24",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": 0.0,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.2170293898809526
+      },
+      {
+        "index": 153,
+        "image_id": "2d5aa536-8ae7b333",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.233305431547619
+      },
+      {
+        "index": 154,
+        "image_id": "33ade6d3-d0b34950",
+        "shard": "original_val",
+        "alternative_pixels": 5269,
+        "alternative_iou": 0.7227624855777155,
+        "alternative_brightness": 0.5039023756980896,
+        "alternative_as_direct_percent": 11.12165496299108,
+        "incorrect_pixels_percent": 3.8434709821428568
+      },
+      {
+        "index": 155,
+        "image_id": "37af6424-0e9ac280",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 5.196707589285714
+      },
+      {
+        "index": 156,
+        "image_id": "3997f923-459693f7",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 3.264508928571429
+      },
+      {
+        "index": 157,
+        "image_id": "37f64b1f-e06c528c",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 0.5161830357142857
+      },
+      {
+        "index": 158,
+        "image_id": "5b35242d-b90cd5e7",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.0416666666666665
+      },
+      {
+        "index": 159,
+        "image_id": "5c662be9-442b30ef",
+        "shard": "original_val",
+        "alternative_pixels": 16951,
+        "alternative_iou": 0.8901037599018186,
+        "alternative_brightness": 0.10862290114164352,
+        "alternative_as_direct_percent": 0.00589935697009026,
+        "incorrect_pixels_percent": 3.905087425595238
+      },
+      {
+        "index": 160,
+        "image_id": "3682f59f-54361188",
+        "shard": "original_val",
+        "alternative_pixels": 11144,
+        "alternative_iou": 0.6864489795918367,
+        "alternative_brightness": 0.09477946907281876,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 4.897925967261905
+      },
+      {
+        "index": 161,
+        "image_id": "353c68ef-1e225e29",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.945963541666667
+      },
+      {
+        "index": 162,
+        "image_id": "3bfe7892-1d89aa18",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.8752325148809523
+      },
+      {
+        "index": 163,
+        "image_id": "3842e612-4066ac68",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 0.0
+      },
+      {
+        "index": 164,
+        "image_id": "38e5e93f-0cf312d6",
+        "shard": "original_val",
+        "alternative_pixels": 5383,
+        "alternative_iou": 0.5336503291880029,
+        "alternative_brightness": 0.27145150303840637,
+        "alternative_as_direct_percent": 25.171837265465353,
+        "incorrect_pixels_percent": 3.9155505952380953
+      },
+      {
+        "index": 165,
+        "image_id": "4147ffb6-9dd26a89",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": 0.0,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 11.323474702380953
+      },
+      {
+        "index": 166,
+        "image_id": "58c02a66-35f846f9",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.115885416666667
+      },
+      {
+        "index": 167,
+        "image_id": "2a76dd2f-c873a00a",
+        "shard": "original_val",
+        "alternative_pixels": 8048,
+        "alternative_iou": 0.9045673969550687,
+        "alternative_brightness": 0.31745216250419617,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.6694568452380951
+      },
+      {
+        "index": 168,
+        "image_id": "58ed0b31-162840a0",
+        "shard": "original_val",
+        "alternative_pixels": 7946,
+        "alternative_iou": 0.9380040929336704,
+        "alternative_brightness": 0.15755705535411835,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 0.9591238839285714
+      },
+      {
+        "index": 169,
+        "image_id": "601aa3d0-c51abc96",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.5055338541666665
+      },
+      {
+        "index": 170,
+        "image_id": "2a77fc58-536fcdb9",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 3.1703404017857144
+      },
+      {
+        "index": 171,
+        "image_id": "3633f8df-ad70f891",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 8.887881324404761
+      },
+      {
+        "index": 172,
+        "image_id": "4b969b37-d2b9db46",
+        "shard": "original_val",
+        "alternative_pixels": 9366,
+        "alternative_iou": 0.789881574364333,
+        "alternative_brightness": 0.4023815393447876,
+        "alternative_as_direct_percent": 0.1708306641042067,
+        "incorrect_pixels_percent": 2.943638392857143
+      },
+      {
+        "index": 173,
+        "image_id": "2d8c6118-756bfca5",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 3.200567336309524
+      },
+      {
+        "index": 174,
+        "image_id": "3b3ff454-fac8ba8f",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.2158668154761902
+      },
+      {
+        "index": 175,
+        "image_id": "48b68901-1914d9ef",
+        "shard": "original_val",
+        "alternative_pixels": 3709,
+        "alternative_iou": 0.7372121212121212,
+        "alternative_brightness": 0.3747881054878235,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.5938895089285716
+      },
+      {
+        "index": 176,
+        "image_id": "2b0b37a6-c92df4e4",
+        "shard": "original_val",
+        "alternative_pixels": 15273,
+        "alternative_iou": 0.872860020140987,
+        "alternative_brightness": 0.13076543807983398,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 3.038969494047619
+      },
+      {
+        "index": 177,
+        "image_id": "486802ec-dfdb87e2",
+        "shard": "original_val",
+        "alternative_pixels": 14581,
+        "alternative_iou": 0.0,
+        "alternative_brightness": 0.30520015954971313,
+        "alternative_as_direct_percent": 96.27597558466498,
+        "incorrect_pixels_percent": 20.048595610119047
+      },
+      {
+        "index": 178,
+        "image_id": "3acf5f29-3ea3655a",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.024228050595238
+      },
+      {
+        "index": 179,
+        "image_id": "5dd21532-1865f71d",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 3.376116071428571
+      },
+      {
+        "index": 180,
+        "image_id": "46ebc2d2-d379d628",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.270693824404762
+      },
+      {
+        "index": 181,
+        "image_id": "3737b6d2-4a6806d3",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 9.620303199404761
+      },
+      {
+        "index": 182,
+        "image_id": "40da251f-8e52d102",
+        "shard": "original_val",
+        "alternative_pixels": 8625,
+        "alternative_iou": 0.9531615925058547,
+        "alternative_brightness": 0.2377062886953354,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.110258556547619
+      },
+      {
+        "index": 183,
+        "image_id": "39215350-f5cbb441",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 8.707682291666668
+      },
+      {
+        "index": 184,
+        "image_id": "59dc35a8-2e0d3b32",
+        "shard": "original_val",
+        "alternative_pixels": 2376,
+        "alternative_iou": 0.7873443983402489,
+        "alternative_brightness": 0.49338477849960327,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.3042224702380953
+      },
+      {
+        "index": 185,
+        "image_id": "40073ccb-224d7c01",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": 0.0,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 7.786923363095238
+      },
+      {
+        "index": 186,
+        "image_id": "382b0c2b-474cd884",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": 0.0,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 4.150390625
+      },
+      {
+        "index": 187,
+        "image_id": "46c82d59-eadcd656",
+        "shard": "original_val",
+        "alternative_pixels": 5036,
+        "alternative_iou": 0.8895210130299137,
+        "alternative_brightness": 0.4808121621608734,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.1811755952380951
+      },
+      {
+        "index": 188,
+        "image_id": "4a344158-397152bc",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.878720238095238
+      },
+      {
+        "index": 189,
+        "image_id": "3c71cf91-3cc2abed",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": 0.0,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.5588262648809526
+      },
+      {
+        "index": 190,
+        "image_id": "3c2e6c27-2c694eb7",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 9.474981398809524
+      },
+      {
+        "index": 191,
+        "image_id": "3cdc84e7-d19e807a",
+        "shard": "original_val",
+        "alternative_pixels": 7986,
+        "alternative_iou": 0.9215048769159313,
+        "alternative_brightness": 0.3742961287498474,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.0033017113095237
+      },
+      {
+        "index": 192,
+        "image_id": "3ce51ba2-e4d10b6b",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 0.0
+      },
+      {
+        "index": 193,
+        "image_id": "286dedbb-e351d8ec",
+        "shard": "original_val",
+        "alternative_pixels": 4606,
+        "alternative_iou": 0.6967782691092862,
+        "alternative_brightness": 0.08871636539697647,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.2995721726190474
+      },
+      {
+        "index": 194,
+        "image_id": "580c41c0-5a9d3582",
+        "shard": "original_val",
+        "alternative_pixels": 6783,
+        "alternative_iou": 0.9032476319350473,
+        "alternative_brightness": 0.3980429768562317,
+        "alternative_as_direct_percent": 0.11794191360754828,
+        "incorrect_pixels_percent": 1.4613560267857142
+      },
+      {
+        "index": 195,
+        "image_id": "391c9b9d-52d4ce1f",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": 0.0,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.2216796875
+      },
+      {
+        "index": 196,
+        "image_id": "4147a3b6-7639dce9",
+        "shard": "original_val",
+        "alternative_pixels": 12509,
+        "alternative_iou": 0.930717164803407,
+        "alternative_brightness": 0.12614105641841888,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.3974144345238095
+      },
+      {
+        "index": 197,
+        "image_id": "5fa86d2c-43ed982e",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 0.9172712053571428
+      },
+      {
+        "index": 198,
+        "image_id": "4781d4e3-eacbe164",
+        "shard": "original_val",
+        "alternative_pixels": 4065,
+        "alternative_iou": 0.8297273907399394,
+        "alternative_brightness": 0.27730104327201843,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.6438802083333333
+      },
+      {
+        "index": 199,
+        "image_id": "3d6e4c2c-847ec6e2",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 0.9219215029761905
+      },
+      {
+        "index": 200,
+        "image_id": "43d37486-31bb6518",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.5727771577380953
+      },
+      {
+        "index": 201,
+        "image_id": "5524faf2-87ec362a",
+        "shard": "original_val",
+        "alternative_pixels": 3999,
+        "alternative_iou": 0.9222015791918253,
+        "alternative_brightness": 0.5297802686691284,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 0.6033761160714286
+      },
+      {
+        "index": 202,
+        "image_id": "59cafd79-01db3dbd",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 6.003534226190476
+      },
+      {
+        "index": 203,
+        "image_id": "4b9930a7-f36816c4",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.2892950148809523
+      },
+      {
+        "index": 204,
+        "image_id": "40c65778-1d5f5dbf",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.2904575892857142
+      },
+      {
+        "index": 205,
+        "image_id": "603275a8-71b3b557",
+        "shard": "original_val",
+        "alternative_pixels": 1025,
+        "alternative_iou": 0.0769980506822612,
+        "alternative_brightness": 0.1048378124833107,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.5904017857142856
+      },
+      {
+        "index": 206,
+        "image_id": "55c1775b-e79e8bc7",
+        "shard": "original_val",
+        "alternative_pixels": 3923,
+        "alternative_iou": 0.9485854858548586,
+        "alternative_brightness": 0.48520463705062866,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 0.6022135416666667
+      },
+      {
+        "index": 207,
+        "image_id": "47fc3912-8f8dac8c",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 0.0
+      },
+      {
+        "index": 208,
+        "image_id": "5ff99bb6-b136d9e5",
+        "shard": "original_val",
+        "alternative_pixels": 4047,
+        "alternative_iou": 0.6063326260812796,
+        "alternative_brightness": 0.10285461694002151,
+        "alternative_as_direct_percent": 0.32122559920929084,
+        "incorrect_pixels_percent": 3.5295758928571432
+      },
+      {
+        "index": 209,
+        "image_id": "56c87810-bec72b74",
+        "shard": "original_val",
+        "alternative_pixels": 10311,
+        "alternative_iou": 0.9637225500628809,
+        "alternative_brightness": 0.20901833474636078,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 0.9835379464285714
+      },
+      {
+        "index": 210,
+        "image_id": "61fe889c-f2f2d488",
+        "shard": "original_val",
+        "alternative_pixels": 7355,
+        "alternative_iou": 0.9318766066838047,
+        "alternative_brightness": 0.09991732984781265,
+        "alternative_as_direct_percent": 0.20394289598912305,
+        "incorrect_pixels_percent": 2.9854910714285716
+      },
+      {
+        "index": 211,
+        "image_id": "34cd148e-c9895f76",
+        "shard": "original_val",
+        "alternative_pixels": 13877,
+        "alternative_iou": 0.9010790161517325,
+        "alternative_brightness": 0.1201651319861412,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.244931175595238
+      },
+      {
+        "index": 212,
+        "image_id": "41a3bcff-8d71c2f6",
+        "shard": "original_val",
+        "alternative_pixels": 9577,
+        "alternative_iou": 0.922077922077922,
+        "alternative_brightness": 0.018488796427845955,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.449544270833333
+      },
+      {
+        "index": 213,
+        "image_id": "29488d99-5f98f587",
+        "shard": "original_val",
+        "alternative_pixels": 6169,
+        "alternative_iou": 0.8568510370835952,
+        "alternative_brightness": 0.18431732058525085,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.0591052827380951
+      },
+      {
+        "index": 214,
+        "image_id": "399f3b71-eb04f8f1",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.433268229166667
+      },
+      {
+        "index": 215,
+        "image_id": "4a607cf2-8ba6ceb1",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": 0.0,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.870396205357143
+      },
+      {
+        "index": 216,
+        "image_id": "4806a1c6-f1d5266b",
+        "shard": "original_val",
+        "alternative_pixels": 4511,
+        "alternative_iou": 0.03901573930392374,
+        "alternative_brightness": 0.27905645966529846,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 5.250186011904762
+      },
+      {
+        "index": 217,
+        "image_id": "50f5ee33-93407745",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.500883556547619
+      },
+      {
+        "index": 218,
+        "image_id": "5de4c788-28a6d41d",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 0.3150576636904762
+      },
+      {
+        "index": 219,
+        "image_id": "44cb7494-af4ca983",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.3344494047619047
+      },
+      {
+        "index": 220,
+        "image_id": "5c65550a-73df9e6f",
+        "shard": "original_val",
+        "alternative_pixels": 6782,
+        "alternative_iou": 0.913268236645606,
+        "alternative_brightness": 0.15246187150478363,
+        "alternative_as_direct_percent": 1.7841344736066058,
+        "incorrect_pixels_percent": 1.4102027529761905
+      },
+      {
+        "index": 221,
+        "image_id": "524c80fc-8c758b1b",
+        "shard": "original_val",
+        "alternative_pixels": 13670,
+        "alternative_iou": 0.9079862283129684,
+        "alternative_brightness": 0.0750398188829422,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.7494884672619047
+      },
+      {
+        "index": 222,
+        "image_id": "5505bec2-e7b3c111",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.2251674107142856
+      },
+      {
+        "index": 223,
+        "image_id": "4117927b-4b75dcb4",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 4.974655877976191
+      },
+      {
+        "index": 224,
+        "image_id": "3549d45e-70f216f6",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.7252604166666667
+      },
+      {
+        "index": 225,
+        "image_id": "4c004133-2f667c51",
+        "shard": "original_val",
+        "alternative_pixels": 8638,
+        "alternative_iou": 0.968497576736672,
+        "alternative_brightness": 0.02525261789560318,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 0.8324032738095238
+      },
+      {
+        "index": 226,
+        "image_id": "3ed0e937-5902fd3e",
+        "shard": "original_val",
+        "alternative_pixels": 10444,
+        "alternative_iou": 0.860655737704918,
+        "alternative_brightness": 0.43625470995903015,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.220517113095238
+      },
+      {
+        "index": 227,
+        "image_id": "31690fd0-7253eedf",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.807803199404762
+      },
+      {
+        "index": 228,
+        "image_id": "401dd0c8-55a7178c",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 0.0
+      },
+      {
+        "index": 229,
+        "image_id": "43f5b47d-ec8db1e9",
+        "shard": "original_val",
+        "alternative_pixels": 5542,
+        "alternative_iou": 0.47104810996563573,
+        "alternative_brightness": 0.4168277680873871,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 8.333333333333332
+      },
+      {
+        "index": 230,
+        "image_id": "4c80f7f2-fb2b2b99",
+        "shard": "original_val",
+        "alternative_pixels": 5443,
+        "alternative_iou": 0.8787164612037709,
+        "alternative_brightness": 0.32305270433425903,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.0881696428571428
+      },
+      {
+        "index": 231,
+        "image_id": "35b6ed07-f31278c0",
+        "shard": "original_val",
+        "alternative_pixels": 4847,
+        "alternative_iou": 0.9034888130451271,
+        "alternative_brightness": 0.10346661508083344,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 0.8382161458333334
+      },
+      {
+        "index": 232,
+        "image_id": "2ccb277f-f897409c",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.357700892857143
+      },
+      {
+        "index": 233,
+        "image_id": "322992fa-752ee4ef",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": 0.0,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 3.0970982142857144
+      },
+      {
+        "index": 234,
+        "image_id": "59d556ec-cffeccfa",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.473958333333333
+      },
+      {
+        "index": 235,
+        "image_id": "43b2bf07-362c434f",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.0717075892857144
+      },
+      {
+        "index": 236,
+        "image_id": "5eef3f45-7a252cff",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.9496372767857144
+      },
+      {
+        "index": 237,
+        "image_id": "5eb295ee-d63a361c",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": 0.0,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 4.157366071428571
+      },
+      {
+        "index": 238,
+        "image_id": "2fc9ad1e-439351d7",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": 0.0,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 18.93368675595238
+      },
+      {
+        "index": 239,
+        "image_id": "3287ed13-9edc258f",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.525111607142857
+      },
+      {
+        "index": 240,
+        "image_id": "625310d4-abcd178c",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": 0.0,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 4.185267857142857
+      },
+      {
+        "index": 241,
+        "image_id": "4b0c4449-b2662f8f",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 5.171130952380952
+      },
+      {
+        "index": 242,
+        "image_id": "3742b2ef-6aa186f7",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 4.694475446428571
+      },
+      {
+        "index": 243,
+        "image_id": "5a70bb60-b562e2f8",
+        "shard": "original_val",
+        "alternative_pixels": 8411,
+        "alternative_iou": 0.6330191892812536,
+        "alternative_brightness": 0.3456650376319885,
+        "alternative_as_direct_percent": 29.88943050766853,
+        "incorrect_pixels_percent": 7.9136439732142865
+      },
+      {
+        "index": 244,
+        "image_id": "284c1af7-05af4f0c",
+        "shard": "original_val",
+        "alternative_pixels": 4081,
+        "alternative_iou": 0.0,
+        "alternative_brightness": 0.20972585678100586,
+        "alternative_as_direct_percent": 97.86816956628277,
+        "incorrect_pixels_percent": 5.279250372023809
+      },
+      {
+        "index": 245,
+        "image_id": "4581b7e0-581eb1ad",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.1939639136904763
+      },
+      {
+        "index": 246,
+        "image_id": "300f18e4-5f0ef3a9",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.0577566964285716
+      },
+      {
+        "index": 247,
+        "image_id": "6011831b-0992e205",
+        "shard": "original_val",
+        "alternative_pixels": 16060,
+        "alternative_iou": 0.9332583205021912,
+        "alternative_brightness": 0.5581668615341187,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.989164806547619
+      },
+      {
+        "index": 248,
+        "image_id": "3b2a602d-a8a15eea",
+        "shard": "original_val",
+        "alternative_pixels": 10721,
+        "alternative_iou": 0.8683056038407416,
+        "alternative_brightness": 0.20925481617450714,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.1728515625
+      },
+      {
+        "index": 249,
+        "image_id": "284c1af7-8e15c228",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 5.721028645833334
+      },
+      {
+        "index": 250,
+        "image_id": "2bd786fc-b64938b2",
+        "shard": "original_val",
+        "alternative_pixels": 4784,
+        "alternative_iou": 0.9122366131838392,
+        "alternative_brightness": 0.3469283878803253,
+        "alternative_as_direct_percent": 0.20903010033444816,
+        "incorrect_pixels_percent": 1.6148158482142856
+      },
+      {
+        "index": 251,
+        "image_id": "38b272c8-f444ebd7",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 0.8231026785714286
+      },
+      {
+        "index": 252,
+        "image_id": "41b6e60f-5ddf5141",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": 0.0,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 3.0482700892857144
+      },
+      {
+        "index": 253,
+        "image_id": "5b4b0b07-2fb56b82",
+        "shard": "original_val",
+        "alternative_pixels": 12135,
+        "alternative_iou": 0.8982894837769425,
+        "alternative_brightness": 0.341536283493042,
+        "alternative_as_direct_percent": 0.1895344046147507,
+        "incorrect_pixels_percent": 2.990141369047619
+      },
+      {
+        "index": 254,
+        "image_id": "6032f4af-7dd023ff",
+        "shard": "original_val",
+        "alternative_pixels": 16667,
+        "alternative_iou": 0.9324738393941145,
+        "alternative_brightness": 0.09311310201883316,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.8694196428571428
+      },
+      {
+        "index": 255,
+        "image_id": "5da7112a-25a54ae7",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.0591052827380951
+      },
+      {
+        "index": 256,
+        "image_id": "3daa42c5-a33a968d",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": 0.0,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.8880208333333333
+      },
+      {
+        "index": 257,
+        "image_id": "2d62c5ed-60a381c9",
+        "shard": "original_val",
+        "alternative_pixels": 7165,
+        "alternative_iou": 0.9041994750656168,
+        "alternative_brightness": 0.18267753720283508,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.305571056547619
+      },
+      {
+        "index": 258,
+        "image_id": "5e3c7e2b-30c9bcdf",
+        "shard": "original_val",
+        "alternative_pixels": 9541,
+        "alternative_iou": 0.4489291598023064,
+        "alternative_brightness": 0.215182825922966,
+        "alternative_as_direct_percent": 47.54218635363169,
+        "incorrect_pixels_percent": 7.070777529761904
+      },
+      {
+        "index": 259,
+        "image_id": "5071728a-78bcd83e",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 3.077334449404762
+      },
+      {
+        "index": 260,
+        "image_id": "50218a94-4726124d",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 6.151181175595238
+      },
+      {
+        "index": 261,
+        "image_id": "367389d3-57fd059a",
+        "shard": "original_val",
+        "alternative_pixels": 9095,
+        "alternative_iou": 0.7429101958136395,
+        "alternative_brightness": 0.40559130907058716,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 5.067661830357143
+      },
+      {
+        "index": 262,
+        "image_id": "44c4544d-d64bdd70",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 9.422665550595239
+      },
+      {
+        "index": 263,
+        "image_id": "35be44c0-e6712573",
+        "shard": "original_val",
+        "alternative_pixels": 4513,
+        "alternative_iou": 0.8871291098636728,
+        "alternative_brightness": 0.6393911242485046,
+        "alternative_as_direct_percent": 0.022158209616662972,
+        "incorrect_pixels_percent": 1.1916387648809523
+      },
+      {
+        "index": 264,
+        "image_id": "283eaca5-663188f5",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.6357421875
+      },
+      {
+        "index": 265,
+        "image_id": "2aa3da17-7177855f",
+        "shard": "original_val",
+        "alternative_pixels": 6633,
+        "alternative_iou": 0.8890723919625654,
+        "alternative_brightness": 0.13994114100933075,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.2765066964285714
+      },
+      {
+        "index": 266,
+        "image_id": "3228edd0-e3f3f820",
+        "shard": "original_val",
+        "alternative_pixels": 8583,
+        "alternative_iou": 0.8969796814936848,
+        "alternative_brightness": 0.07885710895061493,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.706659226190476
+      },
+      {
+        "index": 267,
+        "image_id": "2b116403-bac8c9f8",
+        "shard": "original_val",
+        "alternative_pixels": 9532,
+        "alternative_iou": 0.9109087309443674,
+        "alternative_brightness": 0.09545101225376129,
+        "alternative_as_direct_percent": 0.7763323541754091,
+        "incorrect_pixels_percent": 2.0658947172619047
+      },
+      {
+        "index": 268,
+        "image_id": "36f3f4bc-a074741e",
+        "shard": "original_val",
+        "alternative_pixels": 5317,
+        "alternative_iou": 0.8326929793922458,
+        "alternative_brightness": 0.1712716519832611,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.027529761904762
+      },
+      {
+        "index": 269,
+        "image_id": "2c6c3bf2-3714044b",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": 0.0,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.8147786458333333
+      },
+      {
+        "index": 270,
+        "image_id": "4cd12fde-f361ad13",
+        "shard": "original_val",
+        "alternative_pixels": 7012,
+        "alternative_iou": 0.7036157297439958,
+        "alternative_brightness": 0.05134344846010208,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 4.050409226190476
+      },
+      {
+        "index": 271,
+        "image_id": "4b9930a7-53e1e6c4",
+        "shard": "original_val",
+        "alternative_pixels": 4002,
+        "alternative_iou": 0.9515655577299413,
+        "alternative_brightness": 0.19386455416679382,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 0.7219587053571429
+      },
+      {
+        "index": 272,
+        "image_id": "614ecada-16b0f8b6",
+        "shard": "original_val",
+        "alternative_pixels": 17136,
+        "alternative_iou": 0.9625295375267244,
+        "alternative_brightness": 0.4584902226924896,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.1207217261904763
+      },
+      {
+        "index": 273,
+        "image_id": "569d591a-def07fe1",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.845982142857143
+      },
+      {
+        "index": 274,
+        "image_id": "35d30d8b-6d902d60",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 7.325381324404762
+      },
+      {
+        "index": 275,
+        "image_id": "2ab2bbc9-7f6143cc",
+        "shard": "original_val",
+        "alternative_pixels": 4135,
+        "alternative_iou": 0.8719526627218935,
+        "alternative_brightness": 0.07569929957389832,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.270693824404762
+      },
+      {
+        "index": 276,
+        "image_id": "3aafde60-5ef6a947",
+        "shard": "original_val",
+        "alternative_pixels": 9061,
+        "alternative_iou": 0.8791185947406714,
+        "alternative_brightness": 0.5658136010169983,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.9380115327380951
+      },
+      {
+        "index": 277,
+        "image_id": "5345f275-9066b20a",
+        "shard": "original_val",
+        "alternative_pixels": 5659,
+        "alternative_iou": 0.8799749294891883,
+        "alternative_brightness": 0.19887836277484894,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.2183779761904763
+      },
+      {
+        "index": 278,
+        "image_id": "2d8ea452-b64971bb",
+        "shard": "original_val",
+        "alternative_pixels": 15564,
+        "alternative_iou": 0.03484119345524543,
+        "alternative_brightness": 0.28944382071495056,
+        "alternative_as_direct_percent": 92.07144692881008,
+        "incorrect_pixels_percent": 18.458193824404763
+      },
+      {
+        "index": 279,
+        "image_id": "3c771a3d-1cd15880",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": 0.0,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 13.897414434523808
+      },
+      {
+        "index": 280,
+        "image_id": "58b0a3d1-f836f10b",
+        "shard": "original_val",
+        "alternative_pixels": 5096,
+        "alternative_iou": 0.8014829794405123,
+        "alternative_brightness": 0.15472033619880676,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.0228794642857144
+      },
+      {
+        "index": 281,
+        "image_id": "3e8726da-b9dd198c",
+        "shard": "original_val",
+        "alternative_pixels": 1863,
+        "alternative_iou": 0.7276150627615062,
+        "alternative_brightness": 0.390100359916687,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.1183965773809523
+      },
+      {
+        "index": 282,
+        "image_id": "53482c46-0c1026c5",
+        "shard": "original_val",
+        "alternative_pixels": 4309,
+        "alternative_iou": 0.8426966292134831,
+        "alternative_brightness": 0.5270166993141174,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.257905505952381
+      },
+      {
+        "index": 283,
+        "image_id": "45626753-4b03ad95",
+        "shard": "original_val",
+        "alternative_pixels": 13358,
+        "alternative_iou": 0.8463247304802353,
+        "alternative_brightness": 0.11552080512046814,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 3.2168433779761902
+      },
+      {
+        "index": 284,
+        "image_id": "3ff4025b-2b03d168",
+        "shard": "original_val",
+        "alternative_pixels": 13523,
+        "alternative_iou": 0.4700885208452313,
+        "alternative_brightness": 0.3579021096229553,
+        "alternative_as_direct_percent": 14.3237447311987,
+        "incorrect_pixels_percent": 9.227353050595239
+      },
+      {
+        "index": 285,
+        "image_id": "2859107a-a16b97b7",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 5.410621279761905
+      },
+      {
+        "index": 286,
+        "image_id": "542f0851-f1a56a53",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 0.0
+      },
+      {
+        "index": 287,
+        "image_id": "2aff6e36-8b6c52e8",
+        "shard": "original_val",
+        "alternative_pixels": 15918,
+        "alternative_iou": 0.8891823748349141,
+        "alternative_brightness": 0.33326900005340576,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 2.722749255952381
+      },
+      {
+        "index": 288,
+        "image_id": "4fca2c1a-307576f5",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": 0.0,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 12.520926339285715
+      },
+      {
+        "index": 289,
+        "image_id": "61a24219-6e0408b1",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 5.609421502976191
+      },
+      {
+        "index": 290,
+        "image_id": "395197a7-ab28e593",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 3.7876674107142856
+      },
+      {
+        "index": 291,
+        "image_id": "41800d30-86529fa9",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 13.96484375
+      },
+      {
+        "index": 292,
+        "image_id": "50fb3f62-d7bc140c",
+        "shard": "original_val",
+        "alternative_pixels": 1228,
+        "alternative_iou": 0.6463576158940397,
+        "alternative_brightness": 0.1290867030620575,
+        "alternative_as_direct_percent": 5.374592833876221,
+        "incorrect_pixels_percent": 0.7312593005952381
+      },
+      {
+        "index": 293,
+        "image_id": "42051142-94908b47",
+        "shard": "original_val",
+        "alternative_pixels": 2601,
+        "alternative_iou": 0.9028790786948176,
+        "alternative_brightness": 0.4169750213623047,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 0.2941313244047619
+      },
+      {
+        "index": 294,
+        "image_id": "587ffd20-cf1dab85",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": 0.0,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 8.951822916666668
+      },
+      {
+        "index": 295,
+        "image_id": "604b5b3e-05e40352",
+        "shard": "original_val",
+        "alternative_pixels": 8079,
+        "alternative_iou": 0.9362379145759393,
+        "alternative_brightness": 0.3328355550765991,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.2776692708333335
+      },
+      {
+        "index": 296,
+        "image_id": "51614b4d-cf941485",
+        "shard": "original_val",
+        "alternative_pixels": 1427,
+        "alternative_iou": 0.7406905890318213,
+        "alternative_brightness": 0.19125308096408844,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.038178943452381
+      },
+      {
+        "index": 297,
+        "image_id": "3c39180d-1da26c42",
+        "shard": "original_val",
+        "alternative_pixels": 9313,
+        "alternative_iou": 0.5900318133616119,
+        "alternative_brightness": 0.08109292387962341,
+        "alternative_as_direct_percent": 0.18254053473638998,
+        "incorrect_pixels_percent": 5.447823660714286
+      },
+      {
+        "index": 298,
+        "image_id": "59991f70-b32d4192",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.8368675595238095
+      },
+      {
+        "index": 299,
+        "image_id": "2c763f6f-dd07c9c3",
+        "shard": "original_val",
+        "alternative_pixels": 0,
+        "alternative_iou": null,
+        "alternative_brightness": null,
+        "alternative_as_direct_percent": 0.0,
+        "incorrect_pixels_percent": 1.5811011904761905
+      }
+    ],
+    "bootstrap_95_percent_interval": [
+      0.7305785740939348,
+      0.8005787867916759
+    ]
+  }
+}
